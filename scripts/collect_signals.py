@@ -87,8 +87,8 @@ def parse_feed(payload: bytes) -> list[dict]:
     except ET.ParseError:
         # Some public feeds contain bare ampersands or invalid XML control bytes.
         text = payload.decode("utf-8", errors="replace")
-        text = re.sub(r"[\\x00-\\x08\\x0B\\x0C\\x0E-\\x1F]", "", text)
-        text = re.sub(r"&(?!#\\d+;|#x[0-9a-fA-F]+;|amp;|lt;|gt;|apos;|quot;)", "&amp;", text)
+        text = re.sub(r"[\x00-\x08\x0B\x0C\x0E-\x1F]", "", text)
+        text = re.sub(r"&(?!#\d+;|#x[0-9a-fA-F]+;|amp;|lt;|gt;|apos;|quot;)", "&amp;", text)
         root = ET.fromstring(text)
     result = []
     for node in root.iter():
