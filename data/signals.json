@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:38:56+00:00",
+  "generatedAt": "2026-12-23T13:14:05+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -11,8 +11,9 @@
     },
     {
       "feed": "PIB India · regional feed",
-      "status": "error",
-      "error": "The read operation timed out"
+      "status": "ok",
+      "itemsRead": 0,
+      "newItems": 0
     },
     {
       "feed": "RBI press releases",
@@ -47,7 +48,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 0
+      "newItems": 1
     },
     {
       "feed": "ET Government · policy",
@@ -87,6 +88,25 @@
     }
   ],
   "items": [
+    {
+      "id": "3067f190bdaeb443",
+      "title": "Delhi govt working on shifting Tihar jail to outskirts, work on Narela prison 20% completed: CM",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/delhi-govt-working-on-shifting-tihar-jail-to-outskirts-work-on-narela-prison-20-completed-cm/136983922",
+      "summary": "\"Tihar jail will be shifted to the outskirts of Delhi. It's currently in a residential area in Janakpuri, which causes problems for residents. There have been several complaints. The government plans to construct another jail, for which a DPR is being prepared,\" Chief Minister Rekha Gupta said.",
+      "publishedAt": "2026-12-23T12:39:48+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T13:14:05+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "9056bb68696b35a9",
       "title": "Exemption Order in the matter of Naga Dhunseri Group Limited",
