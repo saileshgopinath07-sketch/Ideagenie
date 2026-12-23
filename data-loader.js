@@ -1,4 +1,4 @@
-/* Load the research records in bounded JSON shards, then let app.js consume one array. */
+/* Load opportunity cards and full dossiers, then combine them into one record array. */
 (() => {
   const originalFetch = window.fetch.bind(window);
   const opportunityPath = /(?:^|\/)data\/opportunities\.json(?:[?#]|$)/;
@@ -6,21 +6,36 @@
     const requestUrl = typeof input === "string" ? input : input?.url || "";
     if (!opportunityPath.test(requestUrl)) return originalFetch(input, init);
     try {
-      const names = ["opportunities-01.json", "opportunities-02.json", "opportunities-03.json", "opportunities-04.json"];
-      const batches = await Promise.all(names.map(async name => {
+      const cardFiles = ["opportunities-01.json", "opportunities-02.json", "opportunities-03.json", "opportunities-04.json"];
+      const detailFiles = ["opportunity-details-01.json", "opportunity-details-02.json", "opportunity-details-03.json", "opportunity-details-04.json"];
+      const loadJson = async (name) => {
         const response = await originalFetch("data/" + name, { cache: "no-store" });
         if (!response.ok) throw new Error("Could not load " + name + " (" + response.status + ")");
-        const json = await response.json();
-        if (!Array.isArray(json)) throw new Error(name + " is not a JSON array");
-        return json;
-      }));
-      const all = batches.flat();
-      const seen = new Set();
-      for (const item of all) {
-        if (!item.id || seen.has(item.id)) throw new Error("Duplicate or missing research record ID");
-        seen.add(item.id);
+        return response.json();
+      };
+      const [cards, details] = await Promise.all([
+        Promise.all(cardFiles.map(loadJson)),
+        Promise.all(detailFiles.map(loadJson))
+      ]);
+      const allCards = cards.flat();
+      const allDetails = details.flat();
+      const cardById = new Map();
+      for (const card of allCards) {
+        if (!card.id || cardById.has(card.id)) throw new Error("Duplicate or missing research record ID");
+        cardById.set(card.id, card);
       }
-      return new Response(JSON.stringify(all), {
+      const detailIds = new Set();
+      for (const detail of allDetails) {
+        if (!detail.id || detailIds.has(detail.id)) throw new Error("Duplicate or missing dossier ID");
+        detailIds.add(detail.id);
+        const card = cardById.get(detail.id);
+        if (!card) throw new Error("Dossier has no matching opportunity card: " + detail.id);
+        Object.assign(card, detail);
+      }
+      if (cardById.size !== 19 || detailIds.size !== cardById.size) {
+        throw new Error("Research card/dossier count mismatch");
+      }
+      return new Response(JSON.stringify(allCards), {
         status: 200,
         headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" }
       });
