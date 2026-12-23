@@ -1,0 +1,16 @@
+[
+  {"name":"PIB India · English press releases","publisher":"Press Information Bureau, Government of India","sourceType":"Government press release","sourceTier":"primary","url":"https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1"},
+  {"name":"PIB India · regional feed","publisher":"Press Information Bureau, Government of India","sourceType":"Government press release","sourceTier":"primary","url":"https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=17"},
+  {"name":"RBI press releases","publisher":"Reserve Bank of India","sourceType":"Regulator release","sourceTier":"primary","url":"https://www.rbi.org.in/pressreleases_rss.xml"},
+  {"name":"RBI notifications","publisher":"Reserve Bank of India","sourceType":"Regulator notification","sourceTier":"primary","url":"https://www.rbi.org.in/notifications_rss.xml"},
+  {"name":"SEBI releases, circulars and orders","publisher":"Securities and Exchange Board of India","sourceType":"Regulator update","sourceTier":"primary","url":"https://www.sebi.gov.in/sebirss.xml"},
+  {"name":"Income Tax press releases","publisher":"Income Tax Department, Government of India","sourceType":"Government press release","sourceTier":"primary","url":"https://wm.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/rss"},
+  {"name":"Income Tax tenders","publisher":"Income Tax Department, Government of India","sourceType":"Government tender","sourceTier":"primary","url":"https://wm.incometaxindia.gov.in/rss-tenders"},
+  {"name":"ET Government · recent stories","publisher":"ET Government","sourceType":"Business and policy news","sourceTier":"secondary","url":"https://government.economictimes.indiatimes.com/rss/recentstories"},
+  {"name":"ET Government · policy","publisher":"ET Government","sourceType":"Business and policy news","sourceTier":"secondary","url":"https://government.economictimes.indiatimes.com/rss/policy"},
+  {"name":"ET Government · technology","publisher":"ET Government","sourceType":"Business and technology news","sourceTier":"secondary","url":"https://government.economictimes.indiatimes.com/rss/technology"},
+  {"name":"ET Government · healthcare","publisher":"ET Government","sourceType":"Business and healthcare news","sourceTier":"secondary","url":"https://government.economictimes.indiatimes.com/rss/healthcare"},
+  {"name":"ET Government · smart infrastructure","publisher":"ET Government","sourceType":"Business and infrastructure news","sourceTier":"secondary","url":"https://government.economictimes.indiatimes.com/rss/smart-infra"},
+  {"name":"ET Government · mobility","publisher":"ET Government","sourceType":"Business and mobility news","sourceTier":"secondary","url":"https://government.economictimes.indiatimes.com/rss/mobility"},
+  {"name":"ET Government · PSU","publisher":"ET Government","sourceType":"Company and public-sector news","sourceTier":"secondary","url":"https://government.economictimes.indiatimes.com/rss/psu"}
+]
