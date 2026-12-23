@@ -1,7 +1,3627 @@
 {
-  "generatedAt": null,
-  "runMode": "not-run-yet",
-  "coverageNote": "The scheduled collector has not run yet. Only configured public RSS feeds will be monitored.",
-  "fetchLog": [],
-  "items": []
+  "generatedAt": "2026-12-23T12:36:53+00:00",
+  "runMode": "scheduled-rss-collection",
+  "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
+  "fetchLog": [
+    {
+      "feed": "PIB India · English press releases",
+      "status": "ok",
+      "itemsRead": 0,
+      "newItems": 0
+    },
+    {
+      "feed": "PIB India · regional feed",
+      "status": "ok",
+      "itemsRead": 0,
+      "newItems": 0
+    },
+    {
+      "feed": "RBI press releases",
+      "status": "ok",
+      "itemsRead": 10,
+      "newItems": 1
+    },
+    {
+      "feed": "RBI notifications",
+      "status": "ok",
+      "itemsRead": 10,
+      "newItems": 1
+    },
+    {
+      "feed": "SEBI releases, circulars and orders",
+      "status": "ok",
+      "itemsRead": 30,
+      "newItems": 30
+    },
+    {
+      "feed": "Income Tax press releases",
+      "status": "ok",
+      "itemsRead": 10,
+      "newItems": 10
+    },
+    {
+      "feed": "Income Tax tenders",
+      "status": "error",
+      "error": "not well-formed (invalid token): line 148, column 4819"
+    },
+    {
+      "feed": "ET Government · recent stories",
+      "status": "ok",
+      "itemsRead": 20,
+      "newItems": 20
+    },
+    {
+      "feed": "ET Government · policy",
+      "status": "ok",
+      "itemsRead": 20,
+      "newItems": 18
+    },
+    {
+      "feed": "ET Government · technology",
+      "status": "ok",
+      "itemsRead": 20,
+      "newItems": 19
+    },
+    {
+      "feed": "ET Government · healthcare",
+      "status": "ok",
+      "itemsRead": 20,
+      "newItems": 19
+    },
+    {
+      "feed": "ET Government · smart infrastructure",
+      "status": "ok",
+      "itemsRead": 20,
+      "newItems": 20
+    },
+    {
+      "feed": "ET Government · mobility",
+      "status": "ok",
+      "itemsRead": 20,
+      "newItems": 20
+    },
+    {
+      "feed": "ET Government · PSU",
+      "status": "ok",
+      "itemsRead": 20,
+      "newItems": 19
+    }
+  ],
+  "items": [
+    {
+      "id": "9056bb68696b35a9",
+      "title": "Exemption Order in the matter of Naga Dhunseri Group Limited",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
+      "summary": "Exemption Order in the matter of Naga Dhunseri Group Limited",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "688182e138d71b1b",
+      "title": "Framework for deployment of funds by Clearing Corporations",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+      "summary": "Framework for deployment of funds by Clearing Corporations",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [
+        "deployment"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f05059498d9c35a4",
+      "title": "Order in the matter of certain Investment Advisers and Research Analysts",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-the-matter-of-certain-investment-advisers-and-research-analysts_106451.html",
+      "summary": "Order in the matter of certain Investment Advisers and Research Analysts",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [
+        "investment",
+        "order"
+      ],
+      "triageScore": 32,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "feb06409fed6d07b",
+      "title": "Ex-Parte Interim Order in the matter of Infinity Software Solution and others",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-in-the-matter-of-infinity-software-solution-and-others_106449.html",
+      "summary": "Ex-Parte Interim Order in the matter of Infinity Software Solution and others",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "1e85572a789d4f37",
+      "title": "Release Order dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106444.html",
+      "summary": "Release Order dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "9b0f3636f48be3d3",
+      "title": "Notice of Completion of Recovery Certificate dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
+      "summary": "Notice of Completion of Recovery Certificate dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "91d25da88c28400f",
+      "title": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 4048 of 2021 drawn against Shankeshwar Metals Private Limited in the matter of Presha Metallurgical Limited",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-4048-of-2021-drawn-against-shankeshwar-metals-private-limited-in-the-matter-of-presha-metallurgical-limited_106427.html",
+      "summary": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 4048 of 2021 drawn against Shankeshwar Metals Private Limited in the matter of Presha Metallurgical Limited",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance",
+        "Government"
+      ],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 49,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "a170719567bce20d",
+      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
+      "summary": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7752 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance",
+        "Government",
+        "Services"
+      ],
+      "signalTerms": [
+        "investment",
+        "order"
+      ],
+      "triageScore": 56,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "090f4850a6d1f104",
+      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No. 4048 of 2021 against Shankeshwar Metals Pvt. Ltd.in the matter of Presha Metallurgical Limited.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-4048-of-2021-against-shankeshwar-metals-pvt-ltd-in-the-matter-of-presha-metallurgical-limited-_106423.html",
+      "summary": "SEBI Order for Compliance – Completion Order for Recovery Certificate No. 4048 of 2021 against Shankeshwar Metals Pvt. Ltd.in the matter of Presha Metallurgical Limited.",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance",
+        "Government"
+      ],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 49,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "714ee652cea64e4c",
+      "title": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/key-decisions-taken-in-the-sebi-board-meeting-dated-22nd-december-2026_106422.html",
+      "summary": "Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance"
+      ],
+      "signalTerms": [],
+      "triageScore": 42,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f9724fd9f0899d4b",
+      "title": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 7752 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-7752-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106420.html",
+      "summary": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 7752 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance",
+        "Government",
+        "Services"
+      ],
+      "signalTerms": [
+        "investment",
+        "order"
+      ],
+      "triageScore": 56,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "01a13ee4f90a9a3e",
+      "title": "Adjudication Order in the matter of inspection of SMC Global Securities Limited",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-inspection-of-smc-global-securities-limited_106417.html",
+      "summary": "Adjudication Order in the matter of inspection of SMC Global Securities Limited",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f053318bd2a0eecf",
+      "title": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15937 & 15938 of 2026 dated December 21, 2026 against Tirumala Lakshmi Venkata Ramesh (PAN: ADMPT9962D) [Defaulter] In the matter of Shares Bazaar Pvt Ltd.- Research Analyst. under Recovery Certificate No. 9330 of 2026",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15937-and-15938-of-2026-dated-december-21-2026-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-defaulter-in-the-matter-_106453.html",
+      "summary": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15937 & 15938 of 2026 dated December 21, 2026 against Tirumala Lakshmi Venkata Ramesh (PAN: ADMPT9962D) [Defaulter] In the matter of Shares Bazaar Pvt Ltd.- Research Analyst. under Recovery Certificate No. 9330 of 2026",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance"
+      ],
+      "signalTerms": [],
+      "triageScore": 42,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "25a0ea860e384586",
+      "title": "Appeal No. 7205 of 2026 filed by Nitin Goel",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7205-of-2026-filed-by-nitin-goel_106401.html",
+      "summary": "Appeal No. 7205 of 2026 filed by Nitin Goel",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3e2a2666eade3186",
+      "title": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html",
+      "summary": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "173dfa7380562c3f",
+      "title": "Appeal No. 7203 of 2026 filed by Utkarsh Chheda",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7203-of-2026-filed-by-utkarsh-chheda_106397.html",
+      "summary": "Appeal No. 7203 of 2026 filed by Utkarsh Chheda",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3f7b84d2b1254349",
+      "title": "General Remittance dated 21.12.2026 against Rajesh Nath (PAN: EDRPR4810K) and Shubham Rai (PAN: DXSPR9776L) [“Defaulters”] in the matter of Unregistered Investment Advisory under Recovery Certificate No. 7544 of 2024",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-rajesh-nath-pan-edrpr4810k-and-shubham-rai-pan-dxspr9776l-defaulters-in-the-matter-of-unregistered-investment-advisory-under-recovery-certificate-_106395.html",
+      "summary": "General Remittance dated 21.12.2026 against Rajesh Nath (PAN: EDRPR4810K) and Shubham Rai (PAN: DXSPR9776L) [“Defaulters”] in the matter of Unregistered Investment Advisory under Recovery Certificate No. 7544 of 2024",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [
+        "investment"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "092aaa34f4a2f8dc",
+      "title": "General Remittance dated 21.12.2026 against Niranjan D Agarwal (PAN: ADFPA1858G) [“Defaulter”] in the matter of Kalahridhaan Trendz Limited under Recovery Certificate No. 9308 of 2026",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-niranjan-d-agarwal-pan-adfpa1858g-defaulter-in-the-matter-of-kalahridhaan-trendz-limited-under-recovery-certificate-no-9308-of-2026_106393.html",
+      "summary": "General Remittance dated 21.12.2026 against Niranjan D Agarwal (PAN: ADFPA1858G) [“Defaulter”] in the matter of Kalahridhaan Trendz Limited under Recovery Certificate No. 9308 of 2026",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "5d0cc81ce9b180b0",
+      "title": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
+      "summary": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3be455d1ab14fb8d",
+      "title": "General Remittance Order against Kaushtubh Credit and Holdings Pvt Ltd in the matter of Alka India Ltd under Recovery Certificate no.9003 of 2026",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-kaushtubh-credit-and-holdings-pvt-ltd-in-the-matter-of-alka-india-ltd-under-recovery-certificate-no-9003-of-2026_106418.html",
+      "summary": "General Remittance Order against Kaushtubh Credit and Holdings Pvt Ltd in the matter of Alka India Ltd under Recovery Certificate no.9003 of 2026",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance"
+      ],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 49,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "1daf00c3f70a7e58",
+      "title": "Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 35 of 2015 – SEBI v Prakash Fotran Softech Ltd and Anr.",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-35-of-2015-sebi-v-prakash-fotran-softech-ltd-and-anr-_106403.html",
+      "summary": "Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 35 of 2015 – SEBI v Prakash Fotran Softech Ltd and Anr.",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance"
+      ],
+      "signalTerms": [],
+      "triageScore": 90,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "735ab3d39647f040",
+      "title": "Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 58 of 2016 - SEBI v. Prakash Ceramics Limited & Anr.",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-58-of-2016-sebi-v-prakash-ceramics-limited-and-anr-_106390.html",
+      "summary": "Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 58 of 2016 - SEBI v. Prakash Ceramics Limited & Anr.",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance"
+      ],
+      "signalTerms": [],
+      "triageScore": 90,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "fc23e817254818b4",
+      "title": "Settlement order in the matter of Suumaya Industries Limited",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html",
+      "summary": "Settlement order in the matter of Suumaya Industries Limited",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b9bf33d17be7a061",
+      "title": "Appeal No. 7202 of 2026 filed by V KAMATCHISUNDARAM",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7202-of-2026-filed-by-v-kamatchisundaram_106374.html",
+      "summary": "Appeal No. 7202 of 2026 filed by V KAMATCHISUNDARAM",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7acfc33f46e4899f",
+      "title": "Appeal No. 7200 & 7201 of 2026 filed by Haribhajan Meena",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7200-and-7201-of-2026-filed-by-haribhajan-meena_106373.html",
+      "summary": "Appeal No. 7200 & 7201 of 2026 filed by Haribhajan Meena",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "e0d60c9ca50d05fe",
+      "title": "Appeal No. 7199 of 2026 filed by MANOJ JAIN",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7199-of-2026-filed-by-manoj-jain_106372.html",
+      "summary": "Appeal No. 7199 of 2026 filed by MANOJ JAIN",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "adf9c73da492f5cc",
+      "title": "Appeal No. 7198 of 2026 filed by Sanjaykumar Laxmanbhai Prajapati",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7198-of-2026-filed-by-sanjaykumar-laxmanbhai-prajapati_106371.html",
+      "summary": "Appeal No. 7198 of 2026 filed by Sanjaykumar Laxmanbhai Prajapati",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "75e86bfb0f83ce68",
+      "title": "Appeal No. 7197 of 2026 filed by Sanjaykumar Laxmanbhai Prajapati",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7197-of-2026-filed-by-sanjaykumar-laxmanbhai-prajapati_106369.html",
+      "summary": "Appeal No. 7197 of 2026 filed by Sanjaykumar Laxmanbhai Prajapati",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "49a7fded4b5fca06",
+      "title": "Appeal No. 7196 of 2026 filed by Pulkit Prashant",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7196-of-2026-filed-by-pulkit-prashant_106367.html",
+      "summary": "Appeal No. 7196 of 2026 filed by Pulkit Prashant",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "9021c9ec9da89c22",
+      "title": "Appeal No. 7190 of 2026 filed by Praveen Kumar Jain",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7190-of-2026-filed-by-praveen-kumar-jain_106363.html",
+      "summary": "Appeal No. 7190 of 2026 filed by Praveen Kumar Jain",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "c3e08f5e2bcee096",
+      "title": "Andhra CM lays foundation for ₹5,194 cr green steel plant in Vizianagaram",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/andhra-cm-lays-foundation-for-5194-cr-green-steel-plant-in-vizianagaram/136983767",
+      "summary": "Naidu laid the foundation stone for Steel Exchange India’s green steel plant in Vizianagaram on Wednesday. The ₹5,194-crore facility will produce one million tonnes yearly, with expansion to 1.5 million planned by 2029-30.",
+      "publishedAt": "2026-12-23T12:19:24+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Manufacturing"
+      ],
+      "signalTerms": [
+        "expansion",
+        "plant"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3f7adc3a62499bed",
+      "title": "Parliament to adjourn early on Christmas Eve, no holiday: Govt sources",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/parliament-to-adjourn-early-on-christmas-eve-no-holiday-govt-sources/136982739",
+      "summary": "Several opposition MPs have been demanding that Parliament should not function on December 24 to enable members to participate in Christmas festivities.",
+      "publishedAt": "2026-12-23T12:00:01+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d7764731c80aa29b",
+      "title": "One lakh households being solarised every 5 days under PM Surya Ghar: Joshi",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/one-lakh-households-being-solarised-every-5-days-under-pm-surya-ghar-joshi/136979273",
+      "summary": "PM Surya Ghar’s rooftop solar rollout has gathered pace, now reaching 100,000 households every five days, compared with 118 days for the first 100,000 after its February 2024 launch.",
+      "publishedAt": "2026-12-23T10:34:24+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Energy"
+      ],
+      "signalTerms": [
+        "launch"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "2b7b14e45fb56e82",
+      "title": "Amit Shah inaugurates 'Hutatma Smarak' in Ayodhya to honour those killed during Ram temple movement",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/amit-shah-inaugurates-hutatma-smarak-in-ayodhya-to-honour-those-killed-during-ram-temple-movement/136977194",
+      "summary": "Union Home Minister Amit Shah inaugurated an 11-metre Hutatma Smarak at the Ram Janmabhoomi complex in Ayodhya on Wednesday. Built by the temple trust, the memorial honours those who died during the Ram temple movement.",
+      "publishedAt": "2026-12-23T09:34:41+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "bc375a24572988ff",
+      "title": "Odisha clears ₹84,614 crore projects in power, metals, technology and textiles",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/odisha-clears-84614-crore-projects-in-power-metals-technology-and-textiles/136977214",
+      "summary": "Approvals include projects in power, metals, textiles, chemicals and semiconductors, with an estimated employment potential of 39,095 across 15 districts.",
+      "publishedAt": "2026-12-23T09:30:11+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Energy",
+        "AI & Technology",
+        "Labour"
+      ],
+      "signalTerms": [
+        "approval",
+        "technology"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d98d8cd455194eb3",
+      "title": "Gauhati HC orders ₹2 lakh compensation to woman, son wrongly detained for 33 days",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/gauhati-hc-orders-2-lakh-compensation-to-woman-son-wrongly-detained-for-33-days/136975991",
+      "summary": "A division bench of Justices Robin Phukan and Mridul Kumar Kalita rejected the police's claim of mistaken identity, observing that the authorities had failed to establish that the detention was the result of a bona fide error.",
+      "publishedAt": "2026-12-23T09:00:01+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 7,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ebaeaf5fc249ac94",
+      "title": "Overcrowding in Sabarimala due to unprecedented rush; no lapse in arrangements: Keralam CM",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/overcrowding-in-sabarimala-due-to-unprecedented-rush-no-lapse-in-arrangements-keralam-cm/136975577",
+      "summary": "Keralam Chief Minister V D Satheesan said that the government had not expected such a huge crowd, which had amazed him too, but based on its experience this year, \"we will prepare for a much higher crowd projection\" next year.",
+      "publishedAt": "2026-12-23T08:41:25+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "e4f25bd2cc1e3847",
+      "title": "NDA Parliamentary Party meeting on Thursday",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/nda-parliamentary-party-meeting-on-thursday/136973639",
+      "summary": "The NDA Parliamentary Party is scheduled to meet at Parliament House on Thursday, where Prime Minister Narendra Modi is expected to be felicitated.",
+      "publishedAt": "2026-12-23T07:18:24+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "497c41ce24a21b76",
+      "title": "Proceedings begin in both Houses of Parliament; GST Bills, Delhi legislation on agenda",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/proceedings-begin-in-both-houses-of-parliament-gst-bills-delhi-legislation-on-agenda/136973298",
+      "summary": "Proceedings in both Houses of Parliament began at 11 am on Wednesday, the third day of the Winter Session, with the government set to take up key legislative and other business amid Opposition demands for discussions on issues concerning tribal communities and other matters.",
+      "publishedAt": "2026-12-23T07:05:53+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "a046e4ccf875cd4a",
+      "title": "Haryana to drive innovation, startups; roadmap to be prepared to turn youth ideas into reality: CM",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/haryana-to-drive-innovation-startups-roadmap-to-be-prepared-to-turn-youth-ideas-into-reality-cm/136972111",
+      "summary": "Haryana Chief Minister Nayab Singh Saini said skill training can prepare young people for careers and strengthen the state workforce. The mission has trained 114,254 youths, and the Ideathon drew 47,904 student ideas.",
+      "publishedAt": "2026-12-23T06:25:24+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Infrastructure",
+        "Labour",
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "75fa5bec76818890",
+      "title": "Centre does not maintain data on caste discrimination complaints by SC/ST students: Govt",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/centre-does-not-maintain-data-on-caste-discrimination-complaints-by-sc/st-students-govt/136971755",
+      "summary": "The government does not centrally compile complaints by SC and ST students in higher education institutions, Minister Ramdas Athawale told the Lok Sabha. The Social Justice Department keeps no such records.",
+      "publishedAt": "2026-12-23T06:06:12+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "1f8b70c4df42dd4f",
+      "title": "Uttarakhand chief secretary puts state's anti-drug drive on 'mission mode'",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/uttarakhand-chief-secretary-puts-states-anti-drug-drive-on-mission-mode/136971553",
+      "summary": "Uttarakhand Chief Secretary Anand Bardhan has called for coordinated action across departments to intensify the state’s anti-drug campaign. He directed officials to prepare three-year plans through 2029 addressing supply, demand and harm reduction in every district.",
+      "publishedAt": "2026-12-23T06:02:11+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3ec1b4fd4135c9c2",
+      "title": "Bills on prison services, public safety and financial responsibility tabled in Delhi Assembly",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/bills-on-prison-services-public-safety-and-financial-responsibility-tabled-in-delhi-assembly/136971451",
+      "summary": "Delhi Assembly members introduced fiscal responsibility, prison and public safety bills on Tuesday. The fiscal measure would cap annual deficits at 3% of Delhi’s gross state domestic product.",
+      "publishedAt": "2026-12-23T05:58:25+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "73e86dbefd271937",
+      "title": "MoD inks ₹440 cr contract to procure Shakti electronic warfare systems for Navy",
+      "url": "https://government.economictimes.indiatimes.com/news/defence/mod-inks-440-cr-contract-to-procure-shakti-electronic-warfare-systems-for-navy/136971353",
+      "summary": "The defence ministry signed a nearly ₹440 crore contract with Bharat Electronics Limited in Hyderabad to procure two Shakti systems. The agreement was signed in New Delhi in the presence of Defence Secretary Rajesh Kumar Singh, officials said.",
+      "publishedAt": "2026-12-23T05:54:58+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Defence",
+        "Government",
+        "Manufacturing"
+      ],
+      "signalTerms": [
+        "contract"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "13cd6f7597bcf160",
+      "title": "Govt to open 2027 IT hardware import authorisation window from Wednesday",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/govt-to-open-2027-it-hardware-import-authorisation-window-from-wednesday/136971180",
+      "summary": "Importers may apply from December 23, 2026, to December 15, 2027, for authorisation to import IT hardware. The permits cover laptops, tablets, servers and computers, and remain valid throughout 2027.",
+      "publishedAt": "2026-12-23T05:48:40+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Logistics",
+        "Energy"
+      ],
+      "signalTerms": [
+        "import"
+      ],
+      "triageScore": 43,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "a87f862adbc185f0",
+      "title": "From AI to space: Parliamentary panel calls for a unified technology diplomacy strategy for India",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/from-ai-to-space-parliamentary-panel-calls-for-a-unified-technology-diplomacy-strategy-for-india/136967432",
+      "summary": "A parliamentary panel has called for an integrated technology diplomacy strategy, highlighting the need for institutional coordination, technological sovereignty and stronger international partnerships.",
+      "publishedAt": "2026-12-23T02:38:27+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology"
+      ],
+      "signalTerms": [
+        "technology",
+        "partnership"
+      ],
+      "triageScore": 50,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8043ba3d79a8fe5a",
+      "title": "TRAI ends ceiling tariffs for leased circuits: What it means for India’s digital infrastructure",
+      "url": "https://government.economictimes.indiatimes.com/news/digital-india/trai-ends-ceiling-tariffs-for-leased-circuits-what-it-means-for-indias-digital-infrastructure/136967346",
+      "summary": "TRAI’s removal of leased circuit tariff ceilings could strengthen competition, reduce connectivity costs and support digital governance, banking and cloud infrastructure, but regional disparities remain a concern.",
+      "publishedAt": "2026-12-23T02:34:36+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology",
+        "Infrastructure",
+        "Finance"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b10430b34f9e5d57",
+      "title": "Result of Yield/Price Based Auction of State Government Securities",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
+      "summary": "Sr. No State/UT Amount to be raised (₹ Crore) Amount Accepted (₹ Crore) Cut off Price (₹)/ Yield (%) Tenor (Year) 1. Assam* 700 648.045 97.77/7.9996 Re-issue of 7.66% Assam SGS 2036, issued on June 17, 2026 800 800 97.57/8.0787 Re-issue of 7.83% Assam SGS 2046, issued on April 29, 2026 2. Bihar 2000 2000 100.71/8.0635 Re-issue of 8.18% Bihar SGS 2035, issued on October 28, 2026 1600 1600 97.80/8.1002 Re-issue of 7.84% Bihar SGS 2041, issued on May 27, 2026 3. Chhattisgarh # 1000 1000 98.79/8.0387 Re-issue of 7.88% Chhattisgarh SGS 2038, issued on September 16, 2026 800 501.058 98.69/8.1197 Re-issue of 7.99% Chhattisgarh SGS 2047, issued on September 16, 2026 4. Gujarat 1000 1000 99.30/7.9215",
+      "publishedAt": "2026-12-22T15:50:00+00:00",
+      "publisher": "Reserve Bank of India",
+      "sourceType": "Regulator release",
+      "sourceTier": "primary",
+      "feedName": "RBI press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 30,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3662b42cb14a3646",
+      "title": "Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx",
+      "summary": "RBI/DOR/2026-27/340 DOR.HGG.GOV.No.284/29.67.001/2026-27 December 22, 2026 Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026 The Reserve Bank had issued the Reserve Bank of India (Small Finance Banks - Governance) Directions, 2025 on November 28, 2025 . 2. At present, the regulatory instructions with respect to control functions viz. risk management, compliance and internal audit are contained in various directions. With a view to strengthening the governance framework for these functions and ensuring greater clarity, consistency and harmonisation in the instructions pertaining to these functions, it has been decided to review, and consolidate them un",
+      "publishedAt": "2026-12-22T15:35:00+00:00",
+      "publisher": "Reserve Bank of India",
+      "sourceType": "Regulator notification",
+      "sourceTier": "primary",
+      "feedName": "RBI notifications",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance",
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 100,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ce69a07bd6a33ffc",
+      "title": "Arunachal CM Khandu stresses preservation of tribal heritage",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/arunachal-cm-khandu-stresses-preservation-of-tribal-heritage/136955486",
+      "summary": "Chief Minister Pema Khandu said Arunachal Pradesh has 26 major tribes, each with its distinct language, culture, customs and identity, and preserving this diversity was primarily the responsibility of the respective communities.",
+      "publishedAt": "2026-12-22T14:59:41+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "5042e60a1f7f4cc9",
+      "title": "Constitution keeps us human amid technological advances: Haryana CM",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/constitution-keeps-us-human-amid-technological-advances-haryana-cm/136955121",
+      "summary": "\"While rights are our strength, duties define our identity. To build a strong democracy, awareness of rights must go hand in hand with commitment towards duties,\" Haryana Chief Minister Nayab Singh Saini said.",
+      "publishedAt": "2026-12-22T14:48:38+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "85b48281828f4480",
+      "title": "Delhi recorded 2.43 lakh cases of acute respiratory & influenza-like illnesses since October 2023: Nadda",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/delhi-recorded-2-43-lakh-cases-of-acute-respiratory-influenza-like-illnesses-since-october-2023-nadda/136954969",
+      "summary": "Replying to a starred question in the Rajya Sabha, Union Health Minister J P Nadda said the data was compiled through the Integrated Health Information Platform (IHIP) under the Integrated Disease Surveillance Programme (IDSP), managed by the National Centre for Disease Control (NCDC).",
+      "publishedAt": "2026-12-22T14:35:44+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Healthcare"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "06ae375350c90d20",
+      "title": "CM Samrat reviews major infrastructure projects under Bihar Gati, calls for faster completion",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/cm-samrat-reviews-major-infrastructure-projects-under-bihar-gati-calls-for-faster-completion/136953185",
+      "summary": "CM Samrat Choudhary further asked district magistrates (DMs) and the industries department to speed up the creation of a land bank to ensure land availability for future development projects.",
+      "publishedAt": "2026-12-22T13:24:49+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance",
+        "Infrastructure"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "74ecab4c10e80df0",
+      "title": "Govt clears ₹638 crore for smart traffic management on 2,447 km of highways in Rajasthan",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/govt-clears-638-crore-for-smart-traffic-management-on-2447-km-of-highways-in-rajasthan/136950529",
+      "summary": "The project will use AI-enabled incident detection systems and 25 local control centres to support round-the-clock surveillance and faster emergency response.",
+      "publishedAt": "2026-12-22T11:53:00+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Infrastructure",
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "19ac1f1a2a2ee334",
+      "title": "Tenure of joint panel on FCRA Bill extended till last week of Budget session",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/tenure-of-joint-panel-on-fcra-bill-extended-till-last-week-of-budget-session/136947526",
+      "summary": "The parliamentary committee reviewing the Foreign Contribution Regulation Amendment Bill has been granted additional time, with its report now expected during the 2027 Budget session.",
+      "publishedAt": "2026-12-22T10:14:45+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "grant"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "1c66e44680ec3483",
+      "title": "Amaravati to become global manufacturing hub for quantum tech products: Official",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/amaravati-to-become-global-manufacturing-hub-for-quantum-tech-products-official/136944161",
+      "summary": "Amaravati Quantum Valley will connect researchers, startups, laboratories and industries, accelerating innovation and product development. The event will feature 17 initiatives and 24 agreements, including a 10-qubit superconducting quantum processor.",
+      "publishedAt": "2026-12-22T08:01:03+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Labour",
+        "Manufacturing",
+        "Services"
+      ],
+      "signalTerms": [
+        "manufacturing"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "6e0052dbf78096c9",
+      "title": "UP's identity changed from 'one mafia per district' to 'one medical college per district': Yogi",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/ups-identity-changed-from-one-mafia-per-district-to-one-medical-college-per-district-yogi/136942290",
+      "summary": "Adityanath said Uttar Pradesh had shifted from district-level mafias to expanding medical colleges across districts. On Tuesday, Modi inaugurated Varanasi’s eye hospital, joined by Governor Anandiben Patel and Adityanath.",
+      "publishedAt": "2026-12-22T06:55:54+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Healthcare"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7e86255f37a927ae",
+      "title": "Beyond the grid: Building AI-ready, resilient and future-ready power utilities for Viksit Bharat",
+      "url": "https://government.economictimes.indiatimes.com/news/news/beyond-the-grid-building-ai-ready-resilient-and-future-ready-power-utilities-for-viksit-bharat/136940177",
+      "summary": "India’s changing energy landscape is bringing new demands for power utilities. At Power Confluence, leading voices from the power sector and technology industry leaders discussed how AI, integrated data architectures and stronger cybersecurity can help utilities navigate the challenges of renewable integration, grid stability, operational efficiency, managing AT&C losses, and becoming future-ready.",
+      "publishedAt": "2026-12-22T05:45:43+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Energy",
+        "AI & Technology"
+      ],
+      "signalTerms": [
+        "technology"
+      ],
+      "triageScore": 79,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "531e162434f4ccae",
+      "title": "Bombay HC junks Maharashtra law allowing homoeopaths to practise allopathy after 1-year certificate course",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/bombay-hc-junks-maharashtra-law-allowing-homoeopaths-to-practise-allopathy-after-1-year-certificate-course/136926668",
+      "summary": "A division bench of Justices R I Chagla and Farhan P Dubash declared Sections 2 to 5 of the Maharashtra Homoeopathic Practitioners' and the Maharashtra Medical Council (Amendment) Act, 2014, \"ultra vires the legislative competence of the State Legislature\".",
+      "publishedAt": "2026-12-21T15:11:51+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b3382259d46f63d7",
+      "title": "India needs AI-led tourism push, seamless payments to attract more foreign visitors: Visa report",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/india-needs-ai-led-tourism-push-seamless-payments-to-attract-more-foreign-visitors-visa-report/136923042",
+      "summary": "The report, AI for Tourism: Supporting India's Inbound Travel Economy, prepared by FTI Consulting, identifies gaps across the international visitor journey, from discovering and booking experiences to making payments and navigating entry procedures.",
+      "publishedAt": "2026-12-21T12:54:04+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Logistics",
+        "Finance",
+        "AI & Technology"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "67cba2e820405ea0",
+      "title": "J&K govt approves new nuclear medicine, radiation oncology dept at GMC in Srinagar",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/jk-govt-approves-new-nuclear-medicine-radiation-oncology-dept-at-gmc-in-srinagar/136916332",
+      "summary": "The government has also given its nod for the creation of 13 faculty and technical posts to strengthen specialised cancer care in Jammu and Kashmir, Chief Minister Omar Abdullah announced on X on Monday.",
+      "publishedAt": "2026-12-21T09:07:44+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "dbc24463beb895fa",
+      "title": "IRFC presents ₹1,245 crore dividend cheque to FM Sitharaman",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/irfc-presents-1245-crore-dividend-cheque-to-fm-sitharaman/136893640",
+      "summary": "The railway financing PSU becomes India's 15th Maharatna CPSE and the first under the Ministry of Railways, 21 months after attaining Navratna status.",
+      "publishedAt": "2026-12-20T10:04:15+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f42cfa672cb3cb0f",
+      "title": "The Green Revolution was a sovereignty gain, not merely a scientific experiment: Priyambada Jayakumar",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/the-green-revolution-was-a-sovereignty-gain-not-merely-a-scientific-experiment-priyambada-jayakumar/136888405",
+      "summary": "Priyambada Jayakumar explores Dr. M.S. Swaminathan’s legacy, linking the Green Revolution with national sovereignty, scientific diplomacy, sustainable agriculture and the economic empowerment of farmers.",
+      "publishedAt": "2026-12-20T02:35:22+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Agriculture",
+        "Energy"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "482d7e4ea47f65ab",
+      "title": "Nadda urges AIIMS graduates to join newer institutes and strengthen medical education",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/nadda-urges-aiims-graduates-to-join-newer-institutes-and-strengthen-medical-education/136871919",
+      "summary": "Nadda encouraged AIIMS Delhi graduates to serve at newer institutes and help uphold the standards that made the institution a national benchmark. With the AIIMS network now spanning 23 institutions, he stressed the need for consistent education, research and patient care.",
+      "publishedAt": "2026-12-19T08:04:38+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "44f722ff2dd0a5e6",
+      "title": "Ashwini Vaishnaw launches Design Pillar under Semicon 2.0 to boost indigenous chip design",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/ashwini-vaishnaw-launches-design-pillar-under-semicon-2-0-to-boost-indigenous-chip-design/136871605",
+      "summary": "Ashwini Vaishnaw launched Semicon 2.0's Design Pillar, setting targets for India's chip-design workforce and companies. The programme aims for India to hold 40 per cent of global chip-design jobs by 2032. It also seeks an Indian chip-design company among the world's five largest by 2037, according to MeitY.",
+      "publishedAt": "2026-12-19T07:39:25+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Labour"
+      ],
+      "signalTerms": [
+        "launch",
+        "jobs"
+      ],
+      "triageScore": 26,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "5fa50fb35afb2981",
+      "title": "Delhi govt halts new traffic challan system implementation after meeting advocates",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/delhi-govt-halts-new-traffic-challan-system-implementation-after-meeting-advocates/136869944",
+      "summary": "Delhi has paused its revised traffic-challan process after lawyers challenged provisions introduced under the amended Motor Vehicles Act.",
+      "publishedAt": "2026-12-19T05:56:25+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "66ced82eda650247",
+      "title": "Maharashtra has 60% of India's data centre capacity, aims to emerge as global hub: CM Fadnavis",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/maharashtra-has-60-of-indias-data-centre-capacity-aims-to-emerge-as-global-hub-cm-fadnavis/136855698",
+      "summary": "\"Data is no longer merely a commodity to be stored. Data sovereignty has become important, as data is now being weaponised. Misuse of data could disrupt aviation and banking systems and enable individual profiling and targeted manipulation through social media,\" the CM said.",
+      "publishedAt": "2026-12-18T14:49:41+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology",
+        "Finance",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "capacity",
+        "import"
+      ],
+      "triageScore": 26,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7ab6d40e513cb40c",
+      "title": "AIGGPA, MPSEDC hold consultation on making Madhya Pradesh a product-led technology hub",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/aiggpa-mpsedc-hold-consultation-on-making-madhya-pradesh-a-product-led-technology-hub/136855469",
+      "summary": "The consultation brought together leading IT and technology organisations, emerging startups and academic institutions to deliberate opportunities to strengthen Madhya Pradesh’s technology and innovation ecosystem.",
+      "publishedAt": "2026-12-18T14:30:27+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology",
+        "Logistics",
+        "Services"
+      ],
+      "signalTerms": [
+        "technology"
+      ],
+      "triageScore": 43,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8d89a97255569363",
+      "title": "Uttar Pradesh cabinet approves Lucknow metro land transfer, ₹2,268 crore Kanpur loop line",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/uttar-pradesh-cabinet-approves-lucknow-metro-land-transfer-2268-crore-kanpur-loop-line/136853015",
+      "summary": "The identified locations include Chowk Metro Station, Medical Chauraha, Charbagh, Gautam Buddha Marg Metro Station and Jal Nigam Thakurganj Metro Station, among others.",
+      "publishedAt": "2026-12-18T12:53:03+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Infrastructure"
+      ],
+      "signalTerms": [],
+      "triageScore": 48,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "54521ec6f6fb57db",
+      "title": "Bullet 'speed' ambitions: Before B28 hits the tracks, Vaishnaw asks engineers to fast-track 350 kmph B35 development",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/bullet-speed-ambitions-before-b28-hits-the-tracks-vaishnaw-asks-engineers-to-fast-track-350-kmph-b35-development/136846802",
+      "summary": "Railway Minister Ashwini Vaishnaw has directed officials to begin designing and manufacturing the proposed B35, an indigenous train built to run at 350 kmph.",
+      "publishedAt": "2026-12-18T09:19:47+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Manufacturing"
+      ],
+      "signalTerms": [
+        "manufacturing"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ca7ad6e901a7a627",
+      "title": "Beyond maps and satellites: The economics of India’s emerging geospatial technology industry",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/beyond-maps-and-satellites-the-economics-of-indias-emerging-geospatial-technology-industry/136844098",
+      "summary": "India’s space and geospatial sectors need an integrated industrial strategy, indigenous technology development and effective policy implementation to achieve self-reliance and global competitiveness.",
+      "publishedAt": "2026-12-18T08:07:44+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology",
+        "Government",
+        "Manufacturing"
+      ],
+      "signalTerms": [
+        "policy",
+        "technology"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "445c121aba1bb65e",
+      "title": "Odisha targets faster industrial growth with plug-and-play parks, MSME support, port-led manufacturing",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/odisha-targets-faster-industrial-growth-with-plug-and-play-parks-msme-support-port-led-manufacturing/136837637",
+      "summary": "\"Odisha has made significant progress in converting investment proposals and MoUs into actual investments. Going forward, we will need to accelerate the development of plug-and-play industrial facilities to sustain this momentum and attract a larger share of manufacturing investments.\"",
+      "publishedAt": "2026-12-18T02:31:48+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Manufacturing",
+        "Logistics",
+        "Services"
+      ],
+      "signalTerms": [
+        "investment",
+        "manufacturing"
+      ],
+      "triageScore": 62,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8441ed58e6913f70",
+      "title": "Himachal CM Sukhu kickstarts projects worth over ₹35 crore in Kangra district",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/himachal-cm-sukhu-kickstarts-projects-worth-over-35-crore-in-kangra-district/136825466",
+      "summary": "Himachal Pradesh Chief Minister Sukhvinder Singh Sukhu said a state-of-the-art milk processing plant is under construction at Dagwar in Kangra district for ₹300 crore, as he urged people to sell their milk to the government through cooperative societies.",
+      "publishedAt": "2026-12-17T15:10:27+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government",
+        "Infrastructure",
+        "Manufacturing"
+      ],
+      "signalTerms": [
+        "plant"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "2e5d695f503e0e5d",
+      "title": "Minister Mons Joseph unveils Keralam Water Conclave 2027 logo, outlines policy roadmap",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/minister-mons-joseph-unveils-keralam-water-conclave-2027-logo-outlines-policy-roadmap/136825049",
+      "summary": "Co-hosted with ETGovernment in Kochi in February 2027 under the theme “Reimagining Actionable Sustainability,” the conclave builds toward a new state water policy ahead of World Water Day.",
+      "publishedAt": "2026-12-17T14:28:19+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Infrastructure",
+        "Government"
+      ],
+      "signalTerms": [
+        "policy"
+      ],
+      "triageScore": 55,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "370571823daeba15",
+      "title": "Kerala turns 44 rivers and dams into economic engines under new water policy",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/kerala-turns-44-rivers-and-dams-into-economic-engines-under-new-water-policy/136824815",
+      "summary": "Chief Minister V D Satheesan emphasised that Kerala’s 600-km coastline, 44 rivers, and network of lakes represent immense economic and social capital that must be preserved, maintained, and modernised.",
+      "publishedAt": "2026-12-17T14:16:52+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government",
+        "Infrastructure"
+      ],
+      "signalTerms": [
+        "policy"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "950a918a1a3e5154",
+      "title": "Union Health Minister J P Nadda inspects Madurai AIIMS, Tamil Nadu pushes for early completion",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/union-health-minister-j-p-nadda-inspects-madurai-aiims-tamil-nadu-pushes-for-early-completion/136820096",
+      "summary": "Accompanied by Tamil Nadu Health Minister Arunraj, Union Health Minister J P Nadda reviewed the progress of the construction work and instructed officials to expedite the remaining work.",
+      "publishedAt": "2026-12-17T12:04:27+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Healthcare",
+        "Infrastructure"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "77574938872ccad2",
+      "title": "New policy soon in Assam, certain categories to be made ineligible for govt land allocation: CM",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/new-policy-soon-in-assam-certain-categories-to-be-made-ineligible-for-govt-land-allocation-cm/136814438",
+      "summary": "Assam Chief Minister Himanta Biswa Sarma said the administration would strictly abide by the law in case of eviction and allotment of government land, following the recent attack on officials by a mob in Nellie in Morigaon district.",
+      "publishedAt": "2026-12-17T08:28:39+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [
+        "policy"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3f603849f27f77c0",
+      "title": "Karnataka Minister calls for cross-platform intelligence sharing to counter AI-enabled job scams",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/karnataka-minister-calls-for-cross-platform-intelligence-sharing-to-counter-ai-enabled-job-scams/136812063",
+      "summary": "Karnataka minister Priyank Kharge urged platforms and police to share intelligence against AI-enabled deceptive recruitment. He cited reports of a network using more than 60 digital platforms across 20 countries to recruit jobseekers.",
+      "publishedAt": "2026-12-17T06:45:19+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "jobs"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "e805cd4b8d3596da",
+      "title": "Eastern India must emerge as a major engine of economic growth: Vice-President Radhakrishnan",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/eastern-india-must-emerge-as-a-major-engine-of-economic-growth-vice-president-radhakrishnan/136807770",
+      "summary": "Vice-President C. P. Radhakrishnan called for Eastern India’s industrial transformation, stronger industry-government partnerships, local enterprise development and industry-aligned skill development.",
+      "publishedAt": "2026-12-17T03:03:18+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government",
+        "Manufacturing"
+      ],
+      "signalTerms": [
+        "partnership"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "be21bdc9e9b2d327",
+      "title": "Space and geospatial convergence critical to building India’s intelligent infrastructure",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/space-and-geospatial-convergence-critical-to-building-indias-intelligent-infrastructure/136782944",
+      "summary": "Senior government officials and industry leaders at GeoSmart India 2026 called for space and geospatial convergence, integrated data infrastructure and wider commercial adoption of spatial intelligence.",
+      "publishedAt": "2026-12-16T08:14:49+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Infrastructure",
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "103add2f0ab18f00",
+      "title": "Odisha bets on rare earths, critical minerals and advanced manufacturing to drive industrial growth: Hemant Sharma",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/odisha-bets-on-rare-earths-critical-minerals-and-advanced-manufacturing-to-drive-industrial-growth-hemant-sharma/136775352",
+      "summary": "Hemant Sharma outlines Odisha’s strategy to attract investments, develop rare earth and mineral-based industries, strengthen manufacturing, expand MSME participation and leverage technology for sustainable economic growth.",
+      "publishedAt": "2026-12-16T02:05:27+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Manufacturing",
+        "AI & Technology",
+        "Services"
+      ],
+      "signalTerms": [
+        "investment",
+        "manufacturing",
+        "technology"
+      ],
+      "triageScore": 57,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "cc1093004d6d8bf4",
+      "title": "Rajasthan Police to deploy AI-integrated drones in Jaipur range under Mission Garuda",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/rajasthan-police-to-deploy-ai-integrated-drones-in-jaipur-range-under-mission-garuda/136754484",
+      "summary": "Jaipur Range Police will introduce Mission Garuda on January 26, using drones to enhance public safety and crime prevention. The fleet will start with 25 aircraft, grow to 100 within six months and reach 160 by year-end.",
+      "publishedAt": "2026-12-15T10:25:50+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Defence"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ddd6aa28d2e745c9",
+      "title": "MoRTH proposes Battery Aadhaar rollout from April 2028, includes electric three-wheelers",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/morth-proposes-battery-aadhaar-rollout-from-april-2028-includes-electric-three-wheelers/136751950",
+      "summary": "The proposed three-phase framework will introduce unique battery identification numbers and QR codes in 2028, followed by material composition disclosures in 2029 and carbon footprint reporting in 2030, despite SIAM seeking a delay until 2034.",
+      "publishedAt": "2026-12-15T08:46:55+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Energy",
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "58256278144cd066",
+      "title": "Union Minister Nitin Gadkari inspects construction work of 4-lane elevated corridor in Jodhpur",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/union-minister-nitin-gadkari-inspects-construction-work-of-4-lane-elevated-corridor-in-jodhpur/136748430",
+      "summary": "Union Minister for Road Transport and Highways Nitin Gadkari, accompanied by Union Minister Gajendra Singh Shekhawat and Member of Parliament P. P. Chaudhary, inspected the construction work of a 7.63 km-long, 4-lane elevated corridor in Jodhpur, Rajasthan.",
+      "publishedAt": "2026-12-15T06:07:17+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Infrastructure",
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 48,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d65bb851fc463cc8",
+      "title": "SC asks Centre to apprise it of basis for age restrictions for stem cell therapy for ASD patients",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/sc-asks-centre-to-apprise-it-of-basis-for-age-restrictions-for-stem-cell-therapy-for-asd-patients/136731749",
+      "summary": "A bench of Justices J B Pardiwala and R Mahadevan also asked the government to provide details of the time frame for which children suffering from ASD will be subjected to undergo stem-cell therapy.",
+      "publishedAt": "2026-12-14T14:35:31+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f086501bb81d4861",
+      "title": "Mahatransco wins four national awards for corporate communication",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/mahatransco-wins-four-national-awards-for-corporate-communication/136731240",
+      "summary": "The Maharashtra power transmission company was recognised by PRCI for its house journal, wall calendar, diary and corporate communication initiatives.",
+      "publishedAt": "2026-12-14T14:19:16+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Energy"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "986bce6b6ac275ca",
+      "title": "Rajasthan steps up focus on battery storage, grid infrastructure to boost renewables",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/rajasthan-steps-up-focus-on-battery-storage-grid-infrastructure-to-boost-renewables/136729440",
+      "summary": "State targets 125 GW of clean energy by 2030 and plans 6,000 MW of battery storage capacity as transmission constraints and renewable energy curtailment pose challenges to expansion.",
+      "publishedAt": "2026-12-14T14:05:05+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Energy",
+        "Infrastructure"
+      ],
+      "signalTerms": [
+        "capacity",
+        "expansion"
+      ],
+      "triageScore": 86,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7be4000e70e24f58",
+      "title": "Rajasthan banks on storage, policy incentives to accelerate renewable energy growth",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/rajasthan-banks-on-storage-policy-incentives-to-accelerate-renewable-energy-growth/136729116",
+      "summary": "State targets 10 GW of energy storage by 2030 as it rolls out incentives for developers and addresses transmission bottlenecks, land conversion hurdles and discom debt.",
+      "publishedAt": "2026-12-14T13:01:30+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Energy",
+        "Government",
+        "Finance"
+      ],
+      "signalTerms": [
+        "incentive",
+        "policy"
+      ],
+      "triageScore": 50,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ba79d5449fc7c08e",
+      "title": "Rajasthan commissions 7 grid substations, lines up 5 more for December",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/rajasthan-commissions-7-grid-substations-lines-up-5-more-for-december/136728777",
+      "summary": "RVPNL estimates annual transmission loss reduction of over 725 lakh units, translating into savings of ₹59.74 crore; new substations to strengthen power supply across industrial and residential areas.",
+      "publishedAt": "2026-12-14T12:49:53+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Energy",
+        "Manufacturing"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "e90fbc74b1e10bc0",
+      "title": "Maharashtra allocates ₹50 crore to restore stepwells across drought-hit regions: Shelar",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/maharashtra-allocates-50-crore-to-restore-stepwells-across-drought-hit-regions-shelar/136722569",
+      "summary": "The Cultural Affairs Department will implement the programme through the Directorate of Archaeology and Museums.",
+      "publishedAt": "2026-12-14T09:23:32+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "1d384901b011ccb5",
+      "title": "Keralam health minister urges doctors to call off proposed strike from December 18",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/keralam-health-minister-urges-doctors-to-call-off-proposed-strike-from-december-18/136701353",
+      "summary": "Talking to reporters, Health Minister K Muraleedharan said the government agreed with the doctors' demands for an increase in stipend and more senior residency posts and has already taken up the matter with the Finance Department and the chief minister.",
+      "publishedAt": "2026-12-13T12:53:00+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Healthcare",
+        "Finance",
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "e41a77ed9ad7d26c",
+      "title": "AI literacy, human judgement key to preparing India’s future workforce, say experts at ET Skill Conclave 2026",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/ai-literacy-human-judgement-key-to-preparing-indias-future-workforce-say-experts-at-et-skill-conclave-2026/136680089",
+      "summary": "At the ET Skill Conclave 2026, held in Jodhpur, leaders from education, medical research, footwear design and hospitality called for stronger subject knowledge, sector-specific training and responsible use of AI.",
+      "publishedAt": "2026-12-12T12:06:47+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology",
+        "Healthcare",
+        "Labour"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d16888a5adff1809",
+      "title": "WhatsApp, Telegram won’t stop working on January 1 over SIM-binding rule",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/whatsapp-telegram-wont-stop-working-on-january-1-over-sim-binding-rule/136676041",
+      "summary": "DoT has asked messaging platforms to introduce SIM-binding checks gradually, with notifications and assistance before possible restrictions.",
+      "publishedAt": "2026-12-12T08:23:44+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b76b6752cc903eb8",
+      "title": "Jaishankar highlights potential of responsible AI at Canada-India hackathon",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/jaishankar-highlights-potential-of-responsible-ai-at-canada-india-hackathon/136674867",
+      "summary": "At a Canada-India hackathon in Toronto, Jaishankar spotlighted how responsible AI can expand healthcare access and reduce inequality.",
+      "publishedAt": "2026-12-12T07:16:58+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology",
+        "Healthcare"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "0288b34f7deac068",
+      "title": "Healthcare is a right, not a privilege: Keralam CM",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/healthcare-is-a-right-not-a-privilege-keralam-cm/136674159",
+      "summary": "He stressed that healthcare is a fundamental right, not a privilege, and that universal coverage should go further than insurance, delivering accessible, affordable, high-quality services to all.",
+      "publishedAt": "2026-12-12T06:29:35+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Healthcare",
+        "Finance",
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "c08c76ab1a913993",
+      "title": "Social media addiction leading to physical damage to brain cells is a real problem: Vaishnaw",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/social-media-addiction-leading-to-physical-damage-to-brain-cells-is-a-real-problem-vaishnaw/136672574",
+      "summary": "Ashwini Vaishnaw warned that social media algorithms can foster addiction and potentially harm brain cells. He said platforms must take responsibility for deepfakes, privacy violations, trafficking, and content that undermines trust in institutions.",
+      "publishedAt": "2026-12-12T04:47:54+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "72ba4bc38db4f5ab",
+      "title": "India is no longer the prize but the protagonist of the New Great Game: Gianni Vernetti",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/india-is-no-longer-the-prize-but-the-protagonist-of-the-new-great-game-gianni-vernetti/136671057",
+      "summary": "Gianni Vernetti discusses India’s rise as a global power, its strategic partnership with Europe, defence cooperation with Italy, the future of IMEC and his proposal to expand the G7 to include India.",
+      "publishedAt": "2026-12-12T02:44:34+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Defence",
+        "Energy"
+      ],
+      "signalTerms": [
+        "partnership"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "84a9dd79c91773c3",
+      "title": "Maharashtra identifies 25 talukas as severely affected by fodder shortage amid drought",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/maharashtra-identifies-25-talukas-as-severely-affected-by-fodder-shortage-amid-drought/136657823",
+      "summary": "Six talukas from Kolhapur and Raigad districts were added to the list of drought-hit on Sunday, taking their total number to 316 (out of 358).",
+      "publishedAt": "2026-12-11T15:04:11+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "06b39f49fe44a9f1",
+      "title": "Sancode Semi, Odisha government sign MoU for semiconductor packaging centre",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/sancode-semi-odisha-government-sign-mou-for-semiconductor-packaging-centre/136654838",
+      "summary": "The facility will focus on chiplet integration, 2.5D and 3D packaging, with plans to train 3,000 engineers, create 500 jobs and support 50 startups over five years.",
+      "publishedAt": "2026-12-11T12:12:15+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Packaging",
+        "Government",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "jobs"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "44bab6c3f6ebcfc3",
+      "title": "Global University Foundation plans ₹2,700 crore research and healthcare hub in Hyderabad",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/global-university-foundation-plans-2700-crore-research-and-healthcare-hub-in-hyderabad/136652012",
+      "summary": "The 50-acre project will include a research and innovation university and a super-specialty hospital with a planned capacity of 1,000-1,200 beds, and is expected to generate over 11,000 jobs.",
+      "publishedAt": "2026-12-11T10:47:14+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Healthcare"
+      ],
+      "signalTerms": [
+        "capacity",
+        "jobs"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d79f69a600488e9b",
+      "title": "Bengal govt to notify rules for 3 remaining labour codes after cabinet nod: Minister",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/bengal-govt-to-notify-rules-for-3-remaining-labour-codes-after-cabinet-nod-minister/136646837",
+      "summary": "The West Bengal government is on the verge of finalizing regulations for three central labour codes. A cabinet approval is anticipated shortly, following the initial draft publication on November 27.",
+      "publishedAt": "2026-12-11T07:27:54+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Labour",
+        "Government"
+      ],
+      "signalTerms": [
+        "approval"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "e5b3ca79e03da454",
+      "title": "Mizoram govt plans ₹13,500 crore Peace City township project in Thenzawl",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/mizoram-govt-plans-13500-crore-peace-city-township-project-in-thenzawl/136627007",
+      "summary": "Planned as Mizoram's first greenfield modern township, Thenzawl Peace City aims to reduce the growing pressure on Aizawl while providing accommodation for around 5 lakh people by 2045.",
+      "publishedAt": "2026-12-10T14:29:58+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "5cf1c13c87fdf4d9",
+      "title": "Uttar Pradesh to evaluate five AI solutions for deployment across state departments",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/uttar-pradesh-to-evaluate-five-ai-solutions-for-deployment-across-state-departments/136624762",
+      "summary": "The winning prototypes address agriculture, grievance redressal, child nutrition, access to government schemes and tourism monitoring.",
+      "publishedAt": "2026-12-10T13:03:26+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Agriculture",
+        "Government",
+        "AI & Technology"
+      ],
+      "signalTerms": [
+        "deployment",
+        "scheme"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "6ab9c1ab4a691ef7",
+      "title": "Green Gas targets 1 lakh billed PNG connections in Lucknow by March 2027",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/green-gas-targets-1-lakh-billed-png-connections-in-lucknow-by-march-2027/136624440",
+      "summary": "The company has invested ₹777 crore in city gas distribution infrastructure in the city; seeks VAT rationalisation to improve affordability and adoption of natural gas.",
+      "publishedAt": "2026-12-10T12:56:27+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Infrastructure"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "47e135b35342f6cc",
+      "title": "MLFF implementation on NHs to add ₹15,000 crore to NHAI's kitty: Gadkari",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/mlff-implementation-on-nhs-to-add-15000-crore-to-nhais-kitty-gadkari/136625786",
+      "summary": "The Union Minister of Road Transport and Highways has revealed the launch of a multi-lane free flow tolling system, which is projected to raise an impressive ₹15,000 crore in annual revenue for the NHAI.",
+      "publishedAt": "2026-12-10T10:12:28+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Infrastructure",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "launch"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "11b26d4007c4a456",
+      "title": "Bengaluru North steps up road development, maps 2,800 km plus network using AI",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/bengaluru-north-steps-up-road-development-maps-2800-km-plus-network-using-ai/136582736",
+      "summary": "BNCC's AI-led survey identifies around 13,000 potholes, over 100 km of dug-up roads and 100 km of undeveloped stretches",
+      "publishedAt": "2026-12-09T06:32:58+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Infrastructure",
+        "AI & Technology"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8406ace0dbafefc8",
+      "title": "Beyond borders: Why India’s digital trade ambitions require international legal cooperation",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/beyond-borders-why-indias-digital-trade-ambitions-require-international-legal-cooperation/136581485",
+      "summary": "India’s digital trade ambitions depend on cross-border legal recognition and technological interoperability, offering the next UN Secretary-General an opportunity to advance international cooperation.",
+      "publishedAt": "2026-12-09T05:46:15+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "92fe664e73721b24",
+      "title": "Keralam CM announces special package to prevent infant deaths in Attappadi",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/keralam-cm-announces-special-package-to-prevent-infant-deaths-in-attappadi/136580541",
+      "summary": "Keralam Chief Minister V D Satheesan announced a special package to prevent infant deaths in Attappadi. This initiative will address the longstanding concern regarding infant mortality in the region.",
+      "publishedAt": "2026-12-09T05:04:43+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b5400779f99aae84",
+      "title": "Mizoram CM Lalduhoma pushes for tourism to boost livelihoods",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/mizoram-cm-lalduhoma-pushes-for-tourism-to-boost-livelihoods/136564522",
+      "summary": "Mizoram Chief Minister Lalduhoma said the state government is promoting the Culture, Adventure and Nature (CAN) Tourism and adopting a community-based approach so that tourism-generated income reaches local people.",
+      "publishedAt": "2026-12-08T15:23:50+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "115b376e94eaa75b",
+      "title": "Andhra CM asks officials to step up precautions after Nipah detection in Telangana",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/andhra-cm-asks-officials-to-step-up-precautions-after-nipah-detection-in-telangana/136564664",
+      "summary": "Andhra Pradesh Chief Minister N Chandrababu Naidu instructed the departments of Health and Medical, Panchayat Raj, Municipal Administration and Urban Development, and Animal Husbandry to work in close coordination to prevent the spread of the virus.",
+      "publishedAt": "2026-12-08T14:38:32+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Healthcare",
+        "Infrastructure"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "91c84cf44f27ff0b",
+      "title": "Kurukshetra to be developed as international religious, spiritual and cultural tourism hub, says CM Saini",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/kurukshetra-to-be-developed-as-international-religious-spiritual-and-cultural-tourism-hub-says-cm-saini/136531694",
+      "summary": "Haryana Chief Minister Nayab Singh Saini said that Kurukshetra is not only a major spiritual centre of Haryana but also an important centre of India's spiritual consciousness and 'Sanatan' culture.",
+      "publishedAt": "2026-12-07T13:54:09+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [
+        "import"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b18f7316216c4eea",
+      "title": "Telangana govt issues public advisory against Nipah virus",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/telangana-govt-issues-public-advisory-against-nipah-virus/136518553",
+      "summary": "Nipah is a zoonotic infection naturally carried by fruit bats. When the bats feed on date palm and palmyra trees across rural areas and orchards, their secretions such as saliva or urine can contaminate the sap collection pots.",
+      "publishedAt": "2026-12-07T07:24:48+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "0a37ae71415f8db7",
+      "title": "AB PM-JAY Scheme crosses milestone of 50 crore Ayushman cards",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/ab-pm-jay-scheme-crosses-milestone-of-50-crore-ayushman-cards/136497228",
+      "summary": "Uttar Pradesh leads among larger states with over 6.15 crore cards, followed by West Bengal (4.75 crore), Madhya Pradesh (4.55 crore), Maharashtra (4.46 crore) and Bihar (4.01 crore).",
+      "publishedAt": "2026-12-06T10:00:11+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [
+        "scheme"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ad401223bea7f58e",
+      "title": "Glass industry seeks assured natural gas supply and stronger pipeline connectivity from Centre",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/glass-industry-seeks-assured-natural-gas-supply-and-stronger-pipeline-connectivity-from-centre/136494975",
+      "summary": "Union Petroleum Minister Hardeep Singh Puri met HNGIL executives to discuss assured natural gas supplies, competitive fuel pricing and expanded pipeline connectivity for energy-intensive manufacturing.",
+      "publishedAt": "2026-12-06T06:49:02+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Energy",
+        "Government",
+        "Manufacturing"
+      ],
+      "signalTerms": [
+        "manufacturing"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "e56010ad1466ce21",
+      "title": "FDA suspends licences of 12 e-commerce food outlets in Pune over safety lapses",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/fda-suspends-licences-of-12-e-commerce-food-outlets-in-pune-over-safety-lapses/136477075",
+      "summary": "The FDA recently suspended licences of twelve e-commerce food establishments in Pune for violating food safety regulations. Inspections revealed serious hygiene lapses, including improper food storage and poor temperature control. Companies such as Blinkit, Swiggy, and BigBasket are among those affected by the suspensions. Following immediate hearings, one outlet received a stop-business notice while others were issued improvement notices.",
+      "publishedAt": "2026-12-05T10:20:21+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "1b1926d48a93fb1f",
+      "title": "Keralam doubles monthly financial aid for cancer patients",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/keralam-doubles-monthly-financial-aid-for-cancer-patients/136474575",
+      "summary": "The Keralam government has sanctioned an additional ₹44.16 crore for enhanced financial assistance to cancer patients.",
+      "publishedAt": "2026-12-05T08:00:24+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "c85f4df5730f9121",
+      "title": "Affordable housing, rising capital costs and the need for structural reforms in real estate",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/affordable-housing-rising-capital-costs-and-the-need-for-structural-reforms-in-real-estate/136473460",
+      "summary": "Ravi Reddy discusses NAREDCO NextGen’s policy advocacy, alternatives to blanket construction bans, affordable housing challenges, rising capital costs, technology adoption and sustainable development.",
+      "publishedAt": "2026-12-05T06:57:19+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology",
+        "Government",
+        "Infrastructure"
+      ],
+      "signalTerms": [
+        "policy",
+        "technology"
+      ],
+      "triageScore": 26,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "e4203090ecda66a1",
+      "title": "Assam CM claims all government delivery points are free of active bacterial growth",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/assam-cm-claims-all-government-delivery-points-are-free-of-active-bacterial-growth/136472795",
+      "summary": "Assam has achieved a significant milestone by ensuring that all government hospitals are free from active bacterial growth. Chief Minister Himanta Biswa Sarma announced this accomplishment through a social media post.",
+      "publishedAt": "2026-12-05T06:16:12+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government",
+        "Healthcare"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "74dbfb65a91edbe6",
+      "title": "National PSU Residential Summit 2026: Charting the future of AI-ready public enterprises",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/national-psu-residential-summit-2026-charting-the-future-of-ai-ready-public-enterprises/136469246",
+      "summary": "The National PSU Residential Summit in Kochi will explore AI adoption, digital sovereignty, cyber resilience, infrastructure modernisation and workforce transformation to build future-ready public enterprises.",
+      "publishedAt": "2026-12-05T02:37:25+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology",
+        "Infrastructure",
+        "Labour"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "51b7652b59a6aaf4",
+      "title": "Mumbai to be in 'rebuilding phase' till 2035, says CM Fadnavis; promises 'sustainable city'",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/mumbai-to-be-in-rebuilding-phase-till-2035-says-cm-fadnavis-promises-sustainable-city/136462243",
+      "summary": "The government is focusing on both the redevelopment of the city and the creation of new infrastructure through new urban centres like 'Mumbai 3.0' and 'Mumbai 4.0', Maharashtra Chief Minister Devendra Fadnavis said.",
+      "publishedAt": "2026-12-04T17:50:05+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government",
+        "Infrastructure"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "308d96d54e5caf96",
+      "title": "Assam CM inaugurates 10,000 litres per day milk processing unit in Bajali",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/assam-cm-inaugurates-10000-litres-per-day-milk-processing-unit-in-bajali/136461795",
+      "summary": "\"Our dairy farmers in Bajali and the Lower Assam region now don't have to travel to Guwahati to process their dairy. They will get it right next door, ensuring quality milk to consumers and reduced costs for farmers,\" Assam Chief Minister Himanta Biswa Sarma said.",
+      "publishedAt": "2026-12-04T17:38:25+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Agriculture",
+        "FMCG"
+      ],
+      "signalTerms": [],
+      "triageScore": 48,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "c6968776ab59b6e6",
+      "title": "Uttarakhand to leverage AI for local jobs, better governance, curb migration: CM Dhami",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/uttarakhand-to-leverage-ai-for-local-jobs-better-governance-curb-migration-cm-dhami/136459422",
+      "summary": "Addressing the 'Uttarakhand AI-Viksit Bharat Summit 2047' virtually, Uttarakhand Chief Minister Pushkar Singh Dhami said AI should not be limited to technological advancement but used to improve the lives of ordinary citizens, simplify government services and generate new avenues of employment.",
+      "publishedAt": "2026-12-04T17:13:19+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology",
+        "Government",
+        "Labour"
+      ],
+      "signalTerms": [
+        "jobs"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d0e2cd6035c543fa",
+      "title": "Himachal to launch home-based healthcare scheme for elderly, patients on December 11: CM Sukhu",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/himachal-to-launch-home-based-healthcare-scheme-for-elderly-patients-on-december-11-cm-sukhu/136423901",
+      "summary": "Himachal Pradesh Chief Minister Sukhvinder Singh Sukhu said the Health Department had already identified more than 17,000 potential beneficiaries during the scheme's initial phase and directed the department to ensure no eligible person or patient suffering from a serious illness is left out.",
+      "publishedAt": "2026-12-03T15:38:02+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government",
+        "Healthcare"
+      ],
+      "signalTerms": [
+        "launch",
+        "scheme"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "4411d481d52f0af1",
+      "title": "Govt to ensure free dialysis supplies in hospitals, recruit staff for new units: Minister",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/govt-to-ensure-free-dialysis-supplies-in-hospitals-recruit-staff-for-new-units-minister/136407987",
+      "summary": "The Keralam government is pledging to provide free dialysis supplies in all government hospitals by 2026-27. Health Minister K Muraleedharan revealed that funds will be allocated for local initiatives, and efforts to enhance dialysis facilities are in progress.",
+      "publishedAt": "2026-12-03T07:52:32+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government",
+        "Healthcare"
+      ],
+      "signalTerms": [],
+      "triageScore": 48,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d9f022754bc55f5e",
+      "title": "Rising land prices, regulatory hurdles and the challenge of affordable housing in Gurugram",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/rising-land-prices-regulatory-hurdles-and-the-challenge-of-affordable-housing-in-gurugram/136406683",
+      "summary": "Rising land prices, restrictive density norms and high financing costs are limiting affordable housing in Gurugram, while construction restrictions and skilled labour shortages pose wider industry challenges.",
+      "publishedAt": "2026-12-03T07:27:54+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Infrastructure",
+        "Labour"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "14f81455b94fe305",
+      "title": "India must leverage its diversity, talent and scale in global tech race: Jaishankar",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/india-must-leverage-its-diversity-talent-and-scale-in-global-tech-race-jaishankar/136406284",
+      "summary": "External Affairs Minister S Jaishankar addressed the Global Technology Summit, emphasizing India's need to adapt to technological changes. He highlighted the importance of reliable supply chains and trusted partnerships in a dynamic global environment.",
+      "publishedAt": "2026-12-03T07:08:07+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Logistics",
+        "AI & Technology"
+      ],
+      "signalTerms": [
+        "import",
+        "technology",
+        "partnership"
+      ],
+      "triageScore": 45,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "acd0b9e61b1f23a0",
+      "title": "Govt proposes allowing wholesale dealers to distribute homoeopathic medicines",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/govt-proposes-allowing-wholesale-dealers-to-distribute-homoeopathic-medicines/136315483",
+      "summary": "The government has proposed an amendment to allow licensed allopathic wholesale dealers to stock homoeopathic medicines. This amendment aims to improve the distribution and supply of these medicines across India.",
+      "publishedAt": "2026-12-01T05:46:57+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f117280853a59b37",
+      "title": "Jharkhand CM bats for AI, digital laboratories to deal with cybercrime cases",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/jharkhand-cm-bats-for-ai-digital-laboratories-to-deal-with-cybercrime-cases/136301365",
+      "summary": "Jharkhand Chief Minister Hemant Soren emphasized the critical role of cutting-edge technology in combating the surge of cybercrime. He urged the police to integrate artificial intelligence and sophisticated forensic techniques into their operations.",
+      "publishedAt": "2026-11-30T16:10:19+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology",
+        "Labour"
+      ],
+      "signalTerms": [
+        "technology"
+      ],
+      "triageScore": 67,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "cebf62f433f3a131",
+      "title": "Gujarat govt to train 5 lakh youth in AI skills in one year",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/gujarat-govt-to-train-5-lakh-youth-in-ai-skills-in-one-year/136300281",
+      "summary": "The Gujarat IT/ITeS Policy 2022-27 emphasises developing skilled IT manpower and enhancing skills in emerging technologies, with capacity building being one of the six foundational pillars of the state's AI Action Plan.",
+      "publishedAt": "2026-11-30T15:15:57+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology",
+        "Energy",
+        "Government"
+      ],
+      "signalTerms": [
+        "capacity",
+        "policy"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "2d39c3f968ad426b",
+      "title": "From headcount to talent density: How AI is reshaping India's technology and services industry",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/from-headcount-to-talent-density-how-ai-is-reshaping-indias-technology-and-services-industry/136280809",
+      "summary": "AI is reshaping workforce dynamics, enterprise leadership and business models, making talent density, domain expertise and technological adaptability central to India's global economic competitiveness.",
+      "publishedAt": "2026-11-30T03:54:00+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology",
+        "Labour",
+        "Services"
+      ],
+      "signalTerms": [
+        "technology"
+      ],
+      "triageScore": 43,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "99792a9f53d48d02",
+      "title": "Bihar CM flags off first direct Gaya-Bangkok flight",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/bihar-cm-flags-off-first-direct-gaya-bangkok-flight/135213552",
+      "summary": "The new route is expected to boost tourism, cultural exchange and economic activities, particularly in the Magadh region, while strengthening Bihar's international air connectivity, Bihar Chief Minister Samrat Choudhary said.",
+      "publishedAt": "2026-10-26T14:41:55+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "386db47d1a7614a6",
+      "title": "Delhi airport passenger traffic rises 5% to 38.5 million in H1 FY27",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/delhi-airport-passenger-traffic-rises-5-to-38-5-million-in-h1-fy27/135072022",
+      "summary": "Latest data provided by GMR Airports showed that Air Traffic Movements (ATMs) at the airport also jumped 6.9 per cent to 2,33,331 in the first half of the ongoing 2026-27 fiscal year.",
+      "publishedAt": "2026-10-20T14:40:10+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d54b5c758ad478c6",
+      "title": "NTPC partners with Africa50 to develop power projects across Africa",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/ntpc-partners-with-africa50-to-develop-power-projects-across-africa/134970291",
+      "summary": "The cooperation agreement will combine NTPC’s engineering and operational expertise with Africa50’s project development and financing capabilities to advance power generation and cross-border electricity trade.",
+      "publishedAt": "2026-10-15T14:26:42+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Energy"
+      ],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "63c29a89c75059d9",
+      "title": "BIS Lucknow celebrates World Standards Day with ‘Manak Mahotsav 2026’, highlights standards for sustainable energy",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/bis-lucknow-celebrates-world-standards-day-with-manak-mahotsav-2026-highlights-standards-for-sustainable-energy/134945403",
+      "summary": "The Bureau of Indian Standards proudly hosted Manak Mahotsav 2026, an event dedicated to promoting product quality and sustainability. This festival underscored the significance of standards in achieving Sustainable Development Goal 7, focusing on energy initiatives. Industry leaders discussed solar energy and energy-efficient products, highlighting the importance of standards in these sectors.",
+      "publishedAt": "2026-10-14T14:50:04+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Energy",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "import"
+      ],
+      "triageScore": 67,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "4e7b30fc111563da",
+      "title": "NTPC arm NVVN to start commercial operations for 500 MWh battery storage soon",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/ntpc-arm-nvvn-to-start-commercial-operations-for-500-mwh-battery-storage-soon/134787791",
+      "summary": "NVVN plans to commission another 500 MWh by the end of FY27 under a government-backed 3,000 MWh scheme, supporting peak power management and renewable energy integration.",
+      "publishedAt": "2026-10-08T10:44:11+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Energy",
+        "Government",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "scheme"
+      ],
+      "triageScore": 55,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "36e00fdee8787402",
+      "title": "NTPC identifies three sites for nuclear plants, targets 30 GW capacity by 2047",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/ntpc-identifies-three-sites-for-nuclear-plants-targets-30-gw-capacity-by-2047/134780867",
+      "summary": "The power producer has submitted feasibility reports for sites in Madhya Pradesh, Bihar and Odisha and is exploring technology tie-ups with global nuclear companies for 2-4 GW projects at each location.",
+      "publishedAt": "2026-10-08T05:19:11+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology",
+        "Energy",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "capacity",
+        "plant",
+        "technology"
+      ],
+      "triageScore": 33,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ed3421ed8bc7d5fd",
+      "title": "BPCL plans $3 billion bond sale to fund Brazil oil bet",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/bpcl-plans-3-billion-bond-sale-to-fund-brazil-oil-bet/134701459",
+      "summary": "India’s second-largest state-owned refiner is preparing a multi-tranche international bond issue, with most proceeds expected to fund its $2.8 billion contribution to the SEAP-I offshore project in Brazil.",
+      "publishedAt": "2026-10-05T11:03:12+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "2c074c33c625c339",
+      "title": "Nalco scouts 4,000 acres in Andhra Pradesh for proposed 0.5 MTPA Srikakulam smelter",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/nalco-scouts-4000-acres-in-andhra-pradesh-for-proposed-0-5-mtpa-srikakulam-smelter/134671689",
+      "summary": "According to sources, the proposed smelter complex could involve an investment of around ₹18,000 crore, with 1.3 lakh tonnes of aluminium proposed to be exported. A central team is expected to visit the Naupada salt lands soon to assess their suitability for the project.",
+      "publishedAt": "2026-10-04T07:52:45+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [
+        "investment",
+        "export"
+      ],
+      "triageScore": 26,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "76d3f794893ec00b",
+      "title": "HAL to fully acquire Hatsoff Helicopter Training from CAE",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/hal-to-fully-acquire-hatsoff-helicopter-training-from-cae/134652654",
+      "summary": "The acquisition will make Hatsoff a wholly owned subsidiary of HAL, giving the defence PSU full management control over its simulator-based military and civil helicopter pilot training business.",
+      "publishedAt": "2026-10-03T05:21:52+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Defence"
+      ],
+      "signalTerms": [
+        "pilot"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3e19f0803ecbdce1",
+      "title": "Delhi makes Pink Saheli cards mandatory for women's free bus travel from today",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/delhi-makes-pink-saheli-cards-mandatory-for-womens-free-bus-travel-from-today/134638912",
+      "summary": "\"For the next 10 days, we will run an intensive awareness campaign asking women commuters to get Pink Saheli cards for free bus travel. Till that time, we will ensure that there is no inconvenience to travellers,\" a senior DTC official said.",
+      "publishedAt": "2026-10-02T12:02:16+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "49696af1ab9785bd",
+      "title": "Akhilesh Pathak assumes charge as Director (Projects), POWERGRID",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/akhilesh-pathak-assumes-charge-as-director-projects-powergrid/134621211",
+      "summary": "Pathak joined POWERGRID as an executive trainee in 1993 and brings more than 32 years of experience in power-sector project management and execution.",
+      "publishedAt": "2026-10-01T13:50:53+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Energy"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "721601b154addf1e",
+      "title": "NTPC power generation rises 13% to 117.9 billion units in Q2",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/ntpc-power-generation-rises-13-to-117-9-billion-units-in-q2/134620731",
+      "summary": "Power generation increased from 104.4 billion units a year earlier, while coal dispatch rose 28.45% and power trading volume grew 22% during the July-September quarter.",
+      "publishedAt": "2026-10-01T13:28:38+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Energy"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f1395ee9d9a5dba0",
+      "title": "SAIL flies in Mongolian coking coal as it seeks new supplies, sources say",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/sail-flies-in-mongolian-coking-coal-as-it-seeks-new-supplies-sources-say/134593477",
+      "summary": "The 1-tonne sample will be tested for steelmaking suitability as India seeks to reduce its dependence on Australia, though logistics and transport costs could complicate long-term supplies from the landlocked nation.",
+      "publishedAt": "2026-09-30T11:55:43+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government",
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "74f3346893c70b47",
+      "title": "HAL, SkyPulse sign MoU for ₹2,491 crore helicopter leasing programme",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/hal-skypulse-sign-mou-for-2491-crore-helicopter-leasing-programme/134536366",
+      "summary": "SkyPulse plans to acquire up to 30 HAL-made helicopters in phases, with initial induction targeted for FY28.",
+      "publishedAt": "2026-09-28T08:09:48+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7d269cb8e89a1e50",
+      "title": "Indian Oil hires super tanker at ₹458 crore to ship crude from East Coast Mexico to Paradip",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/indian-oil-hires-super-tanker-at-458-crore-to-ship-crude-from-east-coast-mexico-to-paradip/134464325",
+      "summary": "The deal marks a new high for tanker hiring rates involving India-bound crude cargo as the blockade in the Strait of Hormuz pushes freight to never-seen-before levels.",
+      "publishedAt": "2026-09-24T13:52:18+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "e3775cfed8ae0729",
+      "title": "ONGC appoints Bhaskar Chowdary Nettem as Director (Production)",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/ongc-appoints-bhaskar-chowdary-nettem-as-director-production/134389905",
+      "summary": "Nettem will hold the position until his superannuation on September 30, 2029, or until further orders, whichever is earlier.",
+      "publishedAt": "2026-09-21T12:36:14+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Manufacturing"
+      ],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "71c28d2ac716892d",
+      "title": "IndianOil approves ₹2,449 crore Kochi-Kanyakumari-Thoothukudi gas pipeline",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/indianoil-approves-2449-crore-kochi-kanyakumari-thoothukudi-gas-pipeline/134387688",
+      "summary": "The 424.65-km pipeline will carry up to 6.84 MMSCMD of gas, strengthening connectivity and supporting industrial, power and city gas demand across southern India.",
+      "publishedAt": "2026-09-21T10:52:04+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Energy",
+        "Logistics",
+        "Manufacturing"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "102e89b989f5bc1b",
+      "title": "NMDC targets 60 MT iron ore production in FY27: CMD Amitava Mukherjee",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/nmdc-targets-60-mt-iron-ore-production-in-fy27-cmd-amitava-mukherjee/134365813",
+      "summary": "The miner is scaling up operations and pursuing clearances for new deposits as it works towards its long-term production expansion plans.",
+      "publishedAt": "2026-09-20T08:53:06+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Manufacturing"
+      ],
+      "signalTerms": [
+        "expansion"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "712da79e782cbca8",
+      "title": "NLMC recommends ₹5,000 crore-plus assets for monetisation",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/nlmc-recommends-5000-crore-plus-assets-for-monetisation/134349969",
+      "summary": "The corporation's board pushed for faster monetisation of surplus land and buildings held by CPSEs and government entities.",
+      "publishedAt": "2026-09-19T07:23:45+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7ecddf5a4a16dc17",
+      "title": "GAIL appoints Manoj Kumar Sharma as Director (Projects)",
+      "url": "https://government.economictimes.indiatimes.com/news/psu/gail-appoints-manoj-kumar-sharma-as-director-projects/134329832",
+      "summary": "Sharma, who has over three decades of experience in the oil and gas sector, joins GAIL after serving as Executive Director and Regional Head of Eastern Region Pipelines at Indian Oil.",
+      "publishedAt": "2026-09-18T08:50:39+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Company and public-sector news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · PSU",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "80cd2135c5ba2fbc",
+      "title": "India in talks with Argentina for five more lithium blocks amid EV demand",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/india-in-talks-with-argentina-for-five-more-lithium-blocks-amid-ev-demand/134190927",
+      "summary": "India is in talks to secure five more lithium blocks from Argentina while actively engaging with Australia and Chile for essential mineral resources. To bolster efforts, the government is motivating private sectors to explore foreign avenues for sourcing and processing these crucial minerals. Plans for a recycling incentive scheme directed at critical minerals retrieved from e-waste are being formulated.",
+      "publishedAt": "2026-09-13T09:16:39+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government",
+        "Packaging"
+      ],
+      "signalTerms": [
+        "incentive",
+        "scheme"
+      ],
+      "triageScore": 50,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "0f25c1388834ee0f",
+      "title": "Gujarat CM flags off 30 e-buses under PM-eBus Sewa, rides bus as passenger",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/gujarat-cm-flags-off-30-e-buses-under-pm-ebus-sewa-rides-bus-as-passenger/134183101",
+      "summary": "Chief Minister Bhupendra Patel inaugurated 30 new e-buses in Gandhinagar under the PM-eBus Sewa scheme and travelled on one of them with state officials.",
+      "publishedAt": "2026-09-13T06:23:00+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [
+        "scheme"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "a2fcf6ab71b46e72",
+      "title": "Gadkari pushes for bike taxis as Karnataka transport department opposes operations",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/gadkari-pushes-for-bike-taxis-as-karnataka-transport-department-opposes-operations/133836135",
+      "summary": "Union minister Nitin Gadkari reiterated support for bike taxis, urging states to allow private two-wheelers to operate and boost employment.",
+      "publishedAt": "2026-09-06T11:44:29+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Logistics",
+        "Labour"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ca72ec3c7fe38efd",
+      "title": "Digital borders, global movement: Why trust Is the new infrastructure",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/digital-borders-global-movement-why-trust-is-the-new-infrastructure/133791654",
+      "summary": "As global mobility becomes increasingly digital, trust, security and accountability are emerging as critical infrastructure for governments, service providers and citizens.",
+      "publishedAt": "2026-09-05T06:53:54+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "AI & Technology",
+        "Infrastructure",
+        "Government"
+      ],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "c2963d01df70b114",
+      "title": "Government reaction teams to flag 'fake info' on E20 blending",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/government-reaction-teams-to-flag-fake-info-on-e20-blending/132785962",
+      "summary": "The Centre has formed an inter-ministerial team and Quick Response Teams to counter online misinformation on E20 fuel through coordinated outreach involving government departments, vehicle manufacturers, oil companies and other stakeholders.",
+      "publishedAt": "2026-08-01T09:10:10+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government",
+        "Finance",
+        "Manufacturing"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "4ae6df1ac6dc0159",
+      "title": "Delhi govt likely to extend Pink ticket facility for women passengers till August 15",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/delhi-government-extends-pink-ticket-facility-for-women-passengers-until-august-15/132765512",
+      "summary": "The Delhi government plans to extend the pink ticket facility for women passengers until August 15. This extension provides more time for women to obtain the Pink Saheli smart card.",
+      "publishedAt": "2026-07-31T11:06:02+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d72726c0e1c3ad0f",
+      "title": "Essar’s Green Mobility Ecosystem Powering India’s Freight Transition",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/essars-green-mobility-ecosystem-powering-indias-freight-transition/131632749",
+      "summary": "As India forges ahead in economic development, the nation's highways play a vital role, and Essar is at the forefront of establishing a green logistics framework. By merging the production of LNG with electric trucks and a comprehensive network of fueling and charging stations, Essar aims to dramatically curb carbon emissions and foster sustainable transportation.",
+      "publishedAt": "2026-06-10T11:11:38+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Logistics",
+        "Energy",
+        "Infrastructure"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "db0387ce1d84cc58",
+      "title": "Egyptair marks 94 years in India with new growth plans and UNESCO cultural partnership",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/egyptair-marks-94-years-in-india-with-new-growth-plans-and-unesco-cultural-partnership/131148076",
+      "summary": "Egyptair celebrated 94 years in India with a New Delhi industry event, announcing a UNESCO collaboration and reaffirming its focus on aviation, tourism, and cultural ties between India and Egypt.",
+      "publishedAt": "2026-05-17T02:26:37+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Labour"
+      ],
+      "signalTerms": [
+        "partnership"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f76b1dda99158671",
+      "title": "Beyond electrification: India’s EV push hinges on power storage, critical minerals, and grid readiness",
+      "url": "https://government.economictimes.indiatimes.com/news/news/psu/beyond-electrification-indias-ev-push-hinges-on-power-storage-critical-minerals-and-grid-readiness/130826017",
+      "summary": "India's energy future is a hybrid, evolving ecosystem. The nation is building a layered approach to achieve its 2070 net-zero goal. This involves securing critical minerals, scaling energy storage, and strengthening the grid for rising adoption of renewables. Robust charging infrastructure for EVs is also a key focus. All these elements are interconnected, not competing, for a sustainable energy transition.",
+      "publishedAt": "2026-05-05T11:02:37+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Energy",
+        "Infrastructure"
+      ],
+      "signalTerms": [],
+      "triageScore": 60,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "739587699b84da75",
+      "title": "Andhra Police boosts road safety with real-time traveller protection app developed by MBU student",
+      "url": "https://government.economictimes.indiatimes.com/news/news/andhra-police-boosts-road-safety-with-real-time-traveller-protection-app-developed-by-mbu-student/129817619",
+      "summary": "In a groundbreaking move towards modernizing passenger safety, the Andhra Pradesh Police in NTR District have launched an innovative QR code system. This initiative offers travelers immediate access to comprehensive vehicle and driver information, while simultaneously transmitting live trip data to police, ensuring swift emergency responses.",
+      "publishedAt": "2026-03-26T06:51:24+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Infrastructure"
+      ],
+      "signalTerms": [
+        "launch"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7791a0071446f0ec",
+      "title": "Initiative to encourage taxpayers to voluntarily review deduction/exemption claims identified as potentially ineligible through risk analytics",
+      "url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/initiative-to-encourage-taxpayers-to-voluntarily-review-deduction-exemption-claims-identified-as-potentially-ineligible-through-risk-analytics",
+      "summary": "",
+      "publishedAt": "2025-12-26T05:51:00+00:00",
+      "publisher": "Income Tax Department, Government of India",
+      "sourceType": "Government press release",
+      "sourceTier": "primary",
+      "feedName": "Income Tax press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8c08eaec72fc7503",
+      "title": "CBDT launches 2nd NUDGE initiative to strengthen voluntary compliance in respect of Foreign Assets",
+      "url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-launches-2nd-nudge-initiative-to-strengthen-voluntary-compliance-in-respect-of-foreign-assets",
+      "summary": "",
+      "publishedAt": "2025-12-24T11:47:00+00:00",
+      "publisher": "Income Tax Department, Government of India",
+      "sourceType": "Government press release",
+      "sourceTier": "primary",
+      "feedName": "Income Tax press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [
+        "launch"
+      ],
+      "triageScore": 37,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d02dc16aa54069e6",
+      "title": "CBDT Chairman Shri Ravi Agrawal inaugurates Taxpayers’ Lounge at the India International Trade Fair (IITF), 2025, highlighting taxpayers as partners in nation-building",
+      "url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-chairman-shri-ravi-agrawal-inaugurates-taxpayers-lounge-at-the-india-international-trade-fair-iitf-2025-highlighting-taxpayers-as-partners-in-nation-building",
+      "summary": "",
+      "publishedAt": "2025-12-24T11:45:00+00:00",
+      "publisher": "Income Tax Department, Government of India",
+      "sourceType": "Government press release",
+      "sourceTier": "primary",
+      "feedName": "Income Tax press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "929cd6f2d4effb05",
+      "title": "CBDT extends the due date of filing of ITRs which were due for filing by 31st July 2025",
+      "url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-extends-the-due-date-of-filing-of-itrs-which-were-due-for-filing-by-31st-july-2025",
+      "summary": "",
+      "publishedAt": "2025-12-23T12:02:00+00:00",
+      "publisher": "Income Tax Department, Government of India",
+      "sourceType": "Government press release",
+      "sourceTier": "primary",
+      "feedName": "Income Tax press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "420675504d7efe24",
+      "title": "CBDT extends due date for furnishing Return of Income for the Assessment Year 2025-26 under the Income-tax Act, 1961 (the Act)",
+      "url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-extends-due-date-for-furnishing-return-of-income-for-the-assessment-year-2025-26-under-the-income-tax-act-1961-the-act-",
+      "summary": "",
+      "publishedAt": "2025-11-29T08:27:00+00:00",
+      "publisher": "Income Tax Department, Government of India",
+      "sourceType": "Government press release",
+      "sourceTier": "primary",
+      "feedName": "Income Tax press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "2486ddf2bd885f72",
+      "title": "CBDT extends specified date for filing of various reports of audit for the Assessment Year 2025-26",
+      "url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-extends-specified-date-for-filing-of-various-reports-of-audit-for-the-assessment-year-2025-26",
+      "summary": "",
+      "publishedAt": "2025-11-29T08:27:00+00:00",
+      "publisher": "Income Tax Department, Government of India",
+      "sourceType": "Government press release",
+      "sourceTier": "primary",
+      "feedName": "Income Tax press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 30,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "889821d7978134c6",
+      "title": "CBDT further extends the due date of filing of ITRs which were due for filing by 31st July 2025 (already extended to 15th September 2025)",
+      "url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-further-extends-the-due-date-of-filing-of-itrs-which-were-due-for-filing-by-31st-july-2025-already-extended-to-15th-september-2025-",
+      "summary": "",
+      "publishedAt": "2025-11-29T08:26:00+00:00",
+      "publisher": "Income Tax Department, Government of India",
+      "sourceType": "Government press release",
+      "sourceTier": "primary",
+      "feedName": "Income Tax press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "64fbbea66e0b708b",
+      "title": "Income Tax Department Cracks Down on Bogus Claims of Deductions & Exemptions",
+      "url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/income-tax-department-cracks-down-on-bogus-claims-of-deductions-exemptions",
+      "summary": "",
+      "publishedAt": "2025-11-11T13:29:00+00:00",
+      "publisher": "Income Tax Department, Government of India",
+      "sourceType": "Government press release",
+      "sourceTier": "primary",
+      "feedName": "Income Tax press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "057d63ca626323a6",
+      "title": "CBDT Signs 174 Advance Pricing Agreements in FY 2024-25",
+      "url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-signs-174-advance-pricing-agreements-in-fy-2024-25",
+      "summary": "",
+      "publishedAt": "2025-11-11T13:25:00+00:00",
+      "publisher": "Income Tax Department, Government of India",
+      "sourceType": "Government press release",
+      "sourceTier": "primary",
+      "feedName": "Income Tax press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "e114032046122a50",
+      "title": "CBDT notifies amendments in Income-tax Rules, 1962 to expand the scope of safe harbour rules",
+      "url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-notifies-amendments-in-income-tax-rules-1962-to-expand-the-scope-of-safe-harbour-rules",
+      "summary": "",
+      "publishedAt": "2025-11-11T13:25:00+00:00",
+      "publisher": "Income Tax Department, Government of India",
+      "sourceType": "Government press release",
+      "sourceTier": "primary",
+      "feedName": "Income Tax press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "44ed647b614fcf26",
+      "title": "RITES partners with iSky Transport Systems for advanced infra projects",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/rites-partners-with-isky-transport-systems-for-advanced-infra-projects/123045437",
+      "summary": "The collaboration will primarily focus on urban mobility, container logistics, and material handling solutions.",
+      "publishedAt": "2025-08-01T13:32:40+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Logistics",
+        "Labour",
+        "Packaging"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "e57d6508670be416",
+      "title": "India has 29,277 EV charging stations, Karnataka leads: Minister",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/india-has-29277-ev-charging-stations-karnataka-leads-minister/123041487",
+      "summary": "There are now a total of 29,277 electric vehicle (EV) charging stations across the country, the Parliament was informed on Friday.",
+      "publishedAt": "2025-08-01T10:09:26+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d88d1281df113d95",
+      "title": "Maharashtra govt to launch app-based transport service",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/maharashtra-government-set-to-introduce-app-based-transport-service-for-youth-employment/122972338",
+      "summary": "The State Transport Department will collaborate on the app, potentially named 'Jai Maharashtra' or similar, and aims to offer rickshaw, taxi, and e-bike services. Financial support, including interest-free loans, will be available through Mumbai Bank and various corporations to encourage vehicle purchases and employment.",
+      "publishedAt": "2025-07-29T09:11:00+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Logistics",
+        "Labour",
+        "Services"
+      ],
+      "signalTerms": [
+        "launch"
+      ],
+      "triageScore": 43,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "0544f5ac67ca5084",
+      "title": "Goa govt halts new Rent-a-Cab licenses due to rising accidents, congestion issues",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/goa-govt-halts-new-rent-a-cab-licenses-due-to-rising-accidents-congestion-issues/122881445",
+      "summary": "The Goa government has temporarily halted issuing new Rent-a-Cab licenses due to increasing safety and traffic concerns from self-driven rental vehicles. This decision follows serious road accidents involving tourists, often attributed to rash driving and driving under the influence.",
+      "publishedAt": "2025-07-24T11:15:58+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government",
+        "Infrastructure"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "87fd2b274a895cfc",
+      "title": "Delhi government extends current EV policy till March 2026 to facilitate wider public consultation",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/delhi-extends-electric-vehicle-policy-to-2026-for-public-consultation/122849306",
+      "summary": "\"Given Delhi's air pollution crisis, this participatory approach is seen as a crucial step towards framing a more effective, inclusive, and forward-looking EV policy that promotes clean and sustainable urban transport.\"",
+      "publishedAt": "2025-07-23T03:37:05+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "policy"
+      ],
+      "triageScore": 43,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "537310570a301ad5",
+      "title": "Ola, Uber services hit by driver strike in Mumbai, commuters face disruptions; Mumbai Airport issues advisory",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/mumbai-drivers-strike-disrupts-ola-and-uber-services-for-third-day/122631666",
+      "summary": "App-based cab services in Mumbai are severely disrupted for the third day due to a strike by Ola and Uber drivers demanding fare revisions and better working conditions. With nearly 90% of app-based cabs off the roads, commuters face major delays, especially at Mumbai Airport, prompting travel advisories and a shift to alternative transport.",
+      "publishedAt": "2025-07-17T09:39:45+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Logistics",
+        "Services",
+        "Infrastructure"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d456d8e59cfcc42d",
+      "title": "Meghalaya govt to make driver info display inside commercial vehicles mandatory: Tourism minister",
+      "url": "https://government.economictimes.indiatimes.com/news/mobility/meghalaya-govt-to-make-driver-info-display-inside-commercial-vehicles-mandatory-tourism-minister/122575944",
+      "summary": "All commercial vehicle owners will have to display drivers' information, including their names, licences and contact numbers and addresses, inside their cars, state Tourism Minister Paul Lyngdoh said.",
+      "publishedAt": "2025-07-16T12:22:01+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and mobility news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · mobility",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    }
+  ]
 }
