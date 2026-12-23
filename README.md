@@ -10,7 +10,7 @@ Ideagenie separates a real-world development from a viable business opportunity.
 
 - Mobile-first progressive web app with the approved navy/gold visual style.
 - Vertical feed on mobile, industry navigation, keyword search, status filters and saved items.
-- 19 curated research records, grouped into four small JSON files so the site can load them reliably.
+- 19 curated research records in four small card-data files, plus four matching dossier files containing the expanded research fields.
 - Source links, dates, evidence status, India-gap caveats, feasibility and competition notes for each record.
 - A separate raw Signal inbox that does not automatically promote unreviewed news into the opportunity feed.
 - Python RSS collector using only the standard library.
