@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:14:05+00:00",
+  "generatedAt": "2026-12-23T13:36:15+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -88,6 +88,29 @@
     }
   ],
   "items": [
+    {
+      "id": "f436af48a6a2de6c",
+      "title": "Andhra CM inaugurates MDF plant in Anakapalli, stresses skill development for local youth",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/andhra-cm-inaugurates-mdf-plant-in-anakapalli-stresses-skill-development-for-local-youth/136985322",
+      "summary": "Chief Minister N Chandrababu Naidu inaugurated Balaji Action Buildwell’s ₹1,233-crore facility in Rambilli, which began production four months early. Andhra Pradesh has received ₹32 lakh crore in proposals and plans faster approvals, youth training, investor safeguards and benefits for farmers providing land.",
+      "publishedAt": "2026-12-23T13:11:50+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T13:36:15+00:00",
+      "industries": [
+        "Manufacturing",
+        "Agriculture"
+      ],
+      "signalTerms": [
+        "approval",
+        "plant"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "3067f190bdaeb443",
       "title": "Delhi govt working on shifting Tihar jail to outskirts, work on Narela prison 20% completed: CM",
