@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:36:53+00:00",
+  "generatedAt": "2026-12-23T12:38:56+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -11,80 +11,79 @@
     },
     {
       "feed": "PIB India · regional feed",
-      "status": "ok",
-      "itemsRead": 0,
-      "newItems": 0
+      "status": "error",
+      "error": "The read operation timed out"
     },
     {
       "feed": "RBI press releases",
       "status": "ok",
       "itemsRead": 10,
-      "newItems": 1
+      "newItems": 0
     },
     {
       "feed": "RBI notifications",
       "status": "ok",
       "itemsRead": 10,
-      "newItems": 1
+      "newItems": 0
     },
     {
       "feed": "SEBI releases, circulars and orders",
       "status": "ok",
       "itemsRead": 30,
-      "newItems": 30
+      "newItems": 0
     },
     {
       "feed": "Income Tax press releases",
       "status": "ok",
       "itemsRead": 10,
-      "newItems": 10
+      "newItems": 0
     },
     {
       "feed": "Income Tax tenders",
       "status": "error",
-      "error": "not well-formed (invalid token): line 148, column 4819"
+      "error": "mismatched tag: line 1538, column 2"
     },
     {
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 20
+      "newItems": 0
     },
     {
       "feed": "ET Government · policy",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 18
+      "newItems": 0
     },
     {
       "feed": "ET Government · technology",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 19
+      "newItems": 0
     },
     {
       "feed": "ET Government · healthcare",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 19
+      "newItems": 0
     },
     {
       "feed": "ET Government · smart infrastructure",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 20
+      "newItems": 0
     },
     {
       "feed": "ET Government · mobility",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 20
+      "newItems": 0
     },
     {
       "feed": "ET Government · PSU",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 19
+      "newItems": 0
     }
   ],
   "items": [
