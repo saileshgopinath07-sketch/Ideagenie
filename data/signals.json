@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:36:15+00:00",
+  "generatedAt": "2026-12-23T19:59:27+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -48,7 +48,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 1
+      "newItems": 6
     },
     {
       "feed": "ET Government · policy",
@@ -88,6 +88,117 @@
     }
   ],
   "items": [
+    {
+      "id": "6643b66de46305c2",
+      "title": "Tamil Nadu govt declares 24 districts drought-hit, allocates ₹1,000 crore relief",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/tamil-nadu-govt-declares-24-districts-drought-hit-allocates-1000-crore-relief/136988368",
+      "summary": "The decision follows a review meeting chaired by Chief Minister C Joseph Vijay at the Secretariat, to assess the rainfall situation, water storage in dams and lakes, groundwater levels and the extent of cultivation under agricultural and horticultural crops, an official release said.",
+      "publishedAt": "2026-12-23T15:05:31+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T19:59:27+00:00",
+      "industries": [
+        "Infrastructure",
+        "Agriculture"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "277a3fd6bd7defc3",
+      "title": "Delhi Assembly passes DMC (Amendment) Bill to ease registration of doctors from other states",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/delhi-assembly-passes-dmc-amendment-bill-to-ease-registration-of-doctors-from-other-states/136988124",
+      "summary": "Under the amendment, doctors will no longer need an NOC or prior permission from their home state to register with the Delhi Medical Council. They will only have to submit a self-declaration.",
+      "publishedAt": "2026-12-23T14:57:20+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-23T19:59:27+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "1d33a4259f18e922",
+      "title": "Apology letter by Priyadarshini Mattoo case convict in poor taste: Delhi HC",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/apology-letter-by-priyadarshini-mattoo-case-convict-in-poor-taste-delhi-hc/136987824",
+      "summary": "Justice Amit Bansal said the case concerned the \"most heinous crime\" and reserved verdict on Singh's plea seeking premature release from jail.",
+      "publishedAt": "2026-12-23T14:45:23+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T19:59:27+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "0ea3e01c257e7625",
+      "title": "Gujarat CM launches Rabi Krushi Mahotsav, Sujalam Sufalam Jal Abhiyan 3.0",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/gujarat-cm-launches-rabi-krushi-mahotsav-sujalam-sufalam-jal-abhiyan-3-0/136987344",
+      "summary": "Addressing the programme at Gondal in Rajkot district, Gujarat Chief Minister Bhupendra Patel said the Krushi Mahotsav initiative, started in 2005 when Narendra Modi was Chief Minister, had helped Gujarat emerge as a leading state in agricultural development.",
+      "publishedAt": "2026-12-23T14:36:49+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-23T19:59:27+00:00",
+      "industries": [
+        "Agriculture"
+      ],
+      "signalTerms": [
+        "launch"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "e156b512ca14085a",
+      "title": "Delhi LG directs MCD to curb illegal waste dumping, strengthen sanitation in West Zone",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/delhi-lg-directs-mcd-to-curb-illegal-waste-dumping-strengthen-sanitation-in-west-zone/136987022",
+      "summary": "Lieutenant Governor Taranjit Singh Sandhu also called for expanding reduce, reuse and recycle (RRR) centres and replicating successful waste management initiatives across all 12 MCD zones, according to an official statement.",
+      "publishedAt": "2026-12-23T14:24:20+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T19:59:27+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7930598cbc6556e6",
+      "title": "Vice President calls on Gen Z to guard national interest",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/vice-president-calls-on-gen-z-to-guard-national-interest/136986784",
+      "summary": "Vice President C P Radhakrishnan emphasised the need for greater awareness among the younger generation, particularly Gen Z, about protecting national interest and countering coordinated foreign influence operations.",
+      "publishedAt": "2026-12-23T14:10:49+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-23T19:59:27+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "f436af48a6a2de6c",
       "title": "Andhra CM inaugurates MDF plant in Anakapalli, stresses skill development for local youth",
