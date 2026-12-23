@@ -1,6 +1,10 @@
 name: Ideagenie public-source signal collection
 
 on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'data/signals.json'
   workflow_dispatch:
   schedule:
     # Best-effort two-hour polling; GitHub may delay scheduled runs.
