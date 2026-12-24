@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:27:16+00:00",
+  "generatedAt": "2026-12-24T08:56:29+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -29,9 +29,8 @@
     },
     {
       "feed": "SEBI releases, circulars and orders",
-      "status": "ok",
-      "itemsRead": 30,
-      "newItems": 0
+      "status": "error",
+      "error": "The read operation timed out"
     },
     {
       "feed": "Income Tax press releases",
@@ -48,7 +47,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 0
+      "newItems": 9
     },
     {
       "feed": "ET Government · policy",
@@ -60,7 +59,7 @@
       "feed": "ET Government · technology",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 0
+      "newItems": 1
     },
     {
       "feed": "ET Government · healthcare",
@@ -88,6 +87,199 @@
     }
   ],
   "items": [
+    {
+      "id": "d24850a3558e9a23",
+      "title": "FM introduces banking reforms bill to hike FDI in PSU banks; referred to Standing Committee",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-referred-to-standing-committee/137008561",
+      "summary": "It would lift the foreign direct investment cap from 20 to 49 per cent, retain public ownership, and limit individual holdings and voting rights to five per cent without prior Reserve Bank approval.",
+      "publishedAt": "2026-12-24T08:37:40+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T08:56:29+00:00",
+      "industries": [
+        "Finance"
+      ],
+      "signalTerms": [
+        "investment",
+        "approval"
+      ],
+      "triageScore": 50,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "627a1fc5fcc71336",
+      "title": "Nabin to launch Jan Ashirwad Yatra in Uttarakhand on Vajpayee's birth anniversary",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/nabin-to-launch-jan-ashirwad-yatra-in-uttarakhand-on-vajpayees-birth-anniversary/137008261",
+      "summary": "Before a rally in Uttarkashi, the BJP leader will offer prayers at Kashi Vishwanath Temple, then join the yatra and lead a roadshow.",
+      "publishedAt": "2026-12-24T08:24:26+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T08:56:29+00:00",
+      "industries": [
+        "Infrastructure"
+      ],
+      "signalTerms": [
+        "launch"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "45bbe17dab8264b7",
+      "title": "India’s infrastructure ambitions demand better planning, smarter technology and policy reforms",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/indias-infrastructure-ambitions-demand-better-planning-smarter-technology-and-policy-reforms/137004324",
+      "summary": "AI-led engineering, procurement reforms, skilled manpower and greater private investment can help India overcome project delays, reduce cost overruns and build resilient, high-quality infrastructure.",
+      "publishedAt": "2026-12-24T05:52:53+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-24T08:56:29+00:00",
+      "industries": [
+        "Government",
+        "Infrastructure",
+        "AI & Technology"
+      ],
+      "signalTerms": [
+        "investment",
+        "procurement",
+        "policy",
+        "technology"
+      ],
+      "triageScore": 52,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "25571c96f9904299",
+      "title": "Sarnath gets UNESCO World Heritage tag as India returns to Venice Biennale after seven years",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/sarnath-gets-unesco-world-heritage-tag-as-india-returns-to-venice-biennale-after-seven-years/137003867",
+      "summary": "India’s 2026 cultural year brought major heritage milestones, including UNESCO recognition for Sarnath and henna traditions shared with sixteen other countries. A national survey recorded over 11.9 million manuscripts, with French and British partners supporting digitisation.",
+      "publishedAt": "2026-12-24T05:34:06+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T08:56:29+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b48b2429c225ddc5",
+      "title": "Delhi announces traffic curbs in south Delhi for Christmas celebrations",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/delhi-announces-traffic-curbs-in-south-delhi-for-christmas-celebrations/137003664",
+      "summary": "Delhi Police will restrict Christmas traffic near Saket and Pushp Vihar on Thursday and Friday from 2 pm. Median cuts between Sheikh Sarai and Hauz Rani will remain closed.",
+      "publishedAt": "2026-12-24T05:21:08+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T08:56:29+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d928ab6a05207118",
+      "title": "Keralam plans action plan to improve Attappadi students' health, learning",
+      "url": "https://government.economictimes.indiatimes.com/news/education/keralam-plans-action-plan-to-improve-attappadi-students-health-learning/137003510",
+      "summary": "Kerala’s department plans to launch an initiative in Attappadi to strengthen children’s health, nutrition and education. Officials will track attendance, learning and health, encourage school returns and improve student nutrition.",
+      "publishedAt": "2026-12-24T05:09:07+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T08:56:29+00:00",
+      "industries": [
+        "Healthcare"
+      ],
+      "signalTerms": [
+        "launch"
+      ],
+      "triageScore": 43,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d63d9e14e8db3fef",
+      "title": "Industries must focus on quality to benefit from growing trade opportunities: Haryana CM Saini",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/industries-must-focus-on-quality-to-benefit-from-growing-trade-opportunities-haryana-cm-saini/137003245",
+      "summary": "Saini urged Haryana industries to raise quality, packaging and standards to compete globally. He connected Made in India products with entrepreneurs’ role in national development and export growth.",
+      "publishedAt": "2026-12-24T05:02:39+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T08:56:29+00:00",
+      "industries": [
+        "Logistics",
+        "Packaging"
+      ],
+      "signalTerms": [
+        "export"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8e791d6990cf5cd3",
+      "title": "MPs felicitate PM Modi for enactment of women quota law, trade deals at NDA Parliamentary Party meet",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/mps-felicitate-pm-modi-for-enactment-of-women-quota-law-trade-deals-at-nda-parliamentary-party-meet/137003228",
+      "summary": "NDA MPs felicitated Prime Minister Narendra Modi in Parliament after the women’s reservation law was enacted, granting women 33 per cent of seats in the Lok Sabha and state assemblies.",
+      "publishedAt": "2026-12-24T04:59:43+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T08:56:29+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [
+        "grant"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "27f34d34a572e07c",
+      "title": "From geothermal energy to manufacturing, Iceland seeks strong economic ties with India: Ambassador Höskuldsson",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/from-geothermal-energy-to-manufacturing-iceland-seeks-strong-economic-ties-with-india-ambassador-hskuldsson/137000598",
+      "summary": "Iceland Ambassador Benedikt Höskuldsson discusses the India–EFTA trade pact, the implications of the India–EU FTA, geothermal energy, industrial decarbonisation and emerging investment opportunities.",
+      "publishedAt": "2026-12-24T02:01:06+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T08:56:29+00:00",
+      "industries": [
+        "Energy",
+        "Manufacturing",
+        "Government"
+      ],
+      "signalTerms": [
+        "investment",
+        "manufacturing"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "6643b66de46305c2",
       "title": "Tamil Nadu govt declares 24 districts drought-hit, allocates ₹1,000 crore relief",
@@ -925,6 +1117,25 @@
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
     {
+      "id": "b10430b34f9e5d57",
+      "title": "Money Market Operations as on December 22, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,05,688.50 6.03 1.00-8.25 I. Call Money 14,545.18 6.07 4.80-6.35 II. Triparty Repo 4,92,595.25 6.02 5.89-6.30 III. Market Repo 1,88,306.27 6.03 1.00-6.30 IV. Repo in Corporate Bond 10,241.80 6.27 6.54-8.25 B. Term Segment I. Notice Money ** 314.50 5.97 5.40-6.10 II. Term Money @@ 1,104.00 - 6.60-9.20 III. Triparty Repo 739.00 6.14 6.00-6.20 IV. Market Repo 1,155.57 6.10 6.00-6.35 V. Repo in Corporate Bond 150.00 8.25 8.25-8.25 RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current ",
+      "publishedAt": "2026-12-23T09:00:00+00:00",
+      "publisher": "Reserve Bank of India",
+      "sourceType": "Regulator release",
+      "sourceTier": "primary",
+      "feedName": "RBI press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance"
+      ],
+      "signalTerms": [],
+      "triageScore": 54,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
       "id": "ebaeaf5fc249ac94",
       "title": "Overcrowding in Sabarimala due to unprecedented rush; no lapse in arrangements: Keralam CM",
       "url": "https://government.economictimes.indiatimes.com/news/governance/overcrowding-in-sabarimala-due-to-unprecedented-rush-no-lapse-in-arrangements-keralam-cm/136975577",
@@ -1144,25 +1355,6 @@
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
     {
-      "id": "b10430b34f9e5d57",
-      "title": "Result of Yield/Price Based Auction of State Government Securities",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
-      "summary": "Sr. No State/UT Amount to be raised (₹ Crore) Amount Accepted (₹ Crore) Cut off Price (₹)/ Yield (%) Tenor (Year) 1. Assam* 700 648.045 97.77/7.9996 Re-issue of 7.66% Assam SGS 2036, issued on June 17, 2026 800 800 97.57/8.0787 Re-issue of 7.83% Assam SGS 2046, issued on April 29, 2026 2. Bihar 2000 2000 100.71/8.0635 Re-issue of 8.18% Bihar SGS 2035, issued on October 28, 2026 1600 1600 97.80/8.1002 Re-issue of 7.84% Bihar SGS 2041, issued on May 27, 2026 3. Chhattisgarh # 1000 1000 98.79/8.0387 Re-issue of 7.88% Chhattisgarh SGS 2038, issued on September 16, 2026 800 501.058 98.69/8.1197 Re-issue of 7.99% Chhattisgarh SGS 2047, issued on September 16, 2026 4. Gujarat 1000 1000 99.30/7.9215",
-      "publishedAt": "2026-12-22T15:50:00+00:00",
-      "publisher": "Reserve Bank of India",
-      "sourceType": "Regulator release",
-      "sourceTier": "primary",
-      "feedName": "RBI press releases",
-      "collectedAt": "2026-12-23T12:36:53+00:00",
-      "industries": [
-        "Government"
-      ],
-      "signalTerms": [],
-      "triageScore": 30,
-      "reviewStatus": "needs_review",
-      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
-    },
-    {
       "id": "3662b42cb14a3646",
       "title": "Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026",
       "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx",
@@ -1336,6 +1528,30 @@
       ],
       "signalTerms": [],
       "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "5816ab8e177222fa",
+      "title": "Goa launches AI-powered citizen help kiosks to simplify access to government schemes and services",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/goa-launches-ai-powered-citizen-help-kiosks-to-simplify-access-to-government-schemes-and-services/136941454",
+      "summary": "Goa has launched multilingual AI-powered citizen help kiosks and QR-based digital services to simplify access to government schemes, bridge language barriers and reduce visits to government offices.",
+      "publishedAt": "2026-12-22T06:20:18+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-24T08:56:29+00:00",
+      "industries": [
+        "Government",
+        "Energy",
+        "Services"
+      ],
+      "signalTerms": [
+        "launch",
+        "scheme"
+      ],
+      "triageScore": 98,
       "reviewStatus": "needs_review",
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
