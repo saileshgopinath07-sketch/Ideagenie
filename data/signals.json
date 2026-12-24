@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:56:29+00:00",
+  "generatedAt": "2026-12-24T17:19:06+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -29,8 +29,9 @@
     },
     {
       "feed": "SEBI releases, circulars and orders",
-      "status": "error",
-      "error": "The read operation timed out"
+      "status": "ok",
+      "itemsRead": 30,
+      "newItems": 4
     },
     {
       "feed": "Income Tax press releases",
@@ -47,7 +48,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 9
+      "newItems": 16
     },
     {
       "feed": "ET Government · policy",
@@ -59,7 +60,7 @@
       "feed": "ET Government · technology",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 1
+      "newItems": 0
     },
     {
       "feed": "ET Government · healthcare",
@@ -87,6 +88,397 @@
     }
   ],
   "items": [
+    {
+      "id": "61c71312cca3dcc5",
+      "title": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-of-magnox-infraprojects-limited_106490.html",
+      "summary": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "abbb79f993739eaf",
+      "title": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
+      "summary": "General Remittance Advice against: Fingravy Wealth Creation Services Private Limited (PAN: AADCF2427Q), Sumit Kumar (PAN: CSIPK7343G), Hemanchal Singh (PAN: FPBPS3962E), Ravindra Singh (PAN: FOIPS5131B) and Ashutosh Sharma (PAN: CBVPS2287K), jointly & severally, [Defaulters], in the matter of Fingravy Wealth Creation Services Private Limited: under Recovery Certificate No. 9299 of 2026.",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 66,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "767af731729ed810",
+      "title": "Completion of Recovery Certificate No. RC9331 of 2026 in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-rc9331-of-2026-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106484.html",
+      "summary": "Completion of Recovery Certificate No. RC9331 of 2026 in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 66,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "0700080fa9453401",
+      "title": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15939 & 15940 of 2026 dated December 23, 2026 against Saket Jalan (PAN: ABSPJ5836A) [Defaulter] In the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan. under Recovery Certificate No. 9329 of 2026",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15939-and-15940-of-2026-dated-december-23-2026-against-saket-jalan-pan-abspj5836a-defaulter-in-the-matter-of-orange-rich-finan-_106486.html",
+      "summary": "Notice of Attachment of Bank Accounts and Demat Accounts with AP No. 15939 & 15940 of 2026 dated December 23, 2026 against Saket Jalan (PAN: ABSPJ5836A) [Defaulter] In the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan. under Recovery Certificate No. 9329 of 2026",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [
+        "Finance"
+      ],
+      "signalTerms": [],
+      "triageScore": 42,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "6d0b59225bc50ea6",
+      "title": "Rajasthan Governor calls more efforts to stop drugs, TB",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/rajasthan-governor-calls-more-efforts-to-stop-drugs-tb/137020216",
+      "summary": "Addressing a review meeting with divisional and district-level officials at the Kota Collectorate, Rajasthan Governor Haribhau Bagde discussed measures for drug de-addiction, making Rajasthan tuberculosis-free and improving the quality of school education.",
+      "publishedAt": "2026-12-24T15:19:24+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "23c97d3256760173",
+      "title": "Vajpayee's vision for Assam, northeast eternal inspiration: CM Himanta",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/vajpayees-vision-for-assam-northeast-eternal-inspiration-cm-himanta/137020009",
+      "summary": "Assam Chief Minister Himanta Biswa Sarma said Vajpayee's government also conferred the Bharat Ratna on Lokpriya Gopinath Bordoloi, Assam's first chief minister, which remains a matter of immense pride for the people of the state.",
+      "publishedAt": "2026-12-24T15:08:00+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "a252d43ef3851d6f",
+      "title": "Himachal Pradesh cabinet approves filling over 2,000 posts, bans new construction in Shimla's green, core areas",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/himachal-pradesh-cabinet-approves-filling-over-2000-posts-bans-new-construction-in-shimlas-green-core-areas/137019803",
+      "summary": "Other decisions included renaming fireman posts as firefighter, opening a new PWD sub-division at Dr Radhakrishnan Government Medical College, Hamirpur, and approving the Wool Value Addition and Market Stabilisation Scheme with enhanced procurement rates.",
+      "publishedAt": "2026-12-24T15:01:51+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [
+        "Government",
+        "Infrastructure"
+      ],
+      "signalTerms": [
+        "procurement",
+        "scheme"
+      ],
+      "triageScore": 50,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "56fef6a0e3646b51",
+      "title": "Arunachal CM Khandu requests Centre to shift MoRTH regional office to Itanagar",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/arunachal-cm-khandu-requests-centre-to-shift-morth-regional-office-to-itanagar/137019391",
+      "summary": "Arunachal Pradesh Chief Minister Pema Khandu further said the presence of the regional office in the state capital would make it easier for local people and other stakeholders to approach the authorities for grievance redressal.",
+      "publishedAt": "2026-12-24T14:48:25+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "bc6696996b4cc500",
+      "title": "NGT orders probe into illegal mining, stone crusher operations in J&K's Kathua",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/ngt-orders-probe-into-illegal-mining-stone-crusher-operations-in-jks-kathua/137019217",
+      "summary": "The tribunal observed that the details indicate large-scale illegal sand mining in Kathua district and stressed the need for consistent vigilance by the authorities to prevent such activities.",
+      "publishedAt": "2026-12-24T14:40:05+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 7,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8cea76e0f39c7d7a",
+      "title": "Can India connect its digital government systems instead of making citizens navigate more portals?",
+      "url": "https://government.economictimes.indiatimes.com/blog/can-india-connect-its-digital-government-systems-instead-of-making-citizens-navigate-more-portals/137019197",
+      "summary": "Governments have digitized departments, but disconnected systems still force citizens and businesses to navigate services. Shared digital foundations like Aadhaar and UPI show how reusable infrastructure can connect public services.",
+      "publishedAt": "2026-12-24T14:37:33+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [
+        "AI & Technology",
+        "Government",
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "a33704de1f7b1888",
+      "title": "CM Suvendu asks parties, agencies to remove banners from Kolkata by December 31 ahead of big events",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/cm-suvendu-asks-parties-agencies-to-remove-banners-from-kolkata-by-december-31-ahead-of-big-events/137019001",
+      "summary": "\"I will start this work with my own party first, and other parties should also do it,\" West Bengal Chief Minister Suvendu Adhikari said at an event to unveil the logo, mascot, jersey and anthem of the World Girmitiya Games.",
+      "publishedAt": "2026-12-24T14:31:40+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "2598dac6668298b9",
+      "title": "SC stays Madras HC order on removal of encroachments in Chennai's Kolathur",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/sc-stays-madras-hc-order-on-removal-of-encroachments-in-chennais-kolathur/137018818",
+      "summary": "A bench comprising justices PS Narasimha and N Kotiswar Singh posted the matter for hearing on January 6 and said no coercive steps shall be taken against the petitioners till then.",
+      "publishedAt": "2026-12-24T14:22:00+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 7,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "cad6fbc3283156ed",
+      "title": "'Paanch Ka Punch' to guide Delhi's development agenda in coming years: CM Rekha Gupta",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/paanch-ka-punch-to-guide-delhis-development-agenda-in-coming-years-cm-rekha-gupta/137017285",
+      "summary": "Addressing a press conference along with Delhi BJP President and Union Minister Harsh Malhotra, on the eve of the birth anniversary of former prime minister Atal Bihari Vajpayee, Chief Minister Rekha Gupta highlighted achievements of her government in the last 21 months.",
+      "publishedAt": "2026-12-24T13:30:15+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3fecdf66ed6bbbc1",
+      "title": "Beyond AI pilots: Building the foundations for India's next phase of public-sector transformation",
+      "url": "https://government.economictimes.indiatimes.com/news/beyond-ai-pilots-building-the-foundations-for-indias-next-phase-of-public-sector-transformation/137006289",
+      "summary": "At an ETGovernment roundtable held in association with Microsoft, public-sector leaders explored the foundations for moving AI from pilots to enterprise-wide adoption, including data readiness, security, governance, predictable economics, sovereign choice and measurable public value. The roundtable explored how public institutions at different stages of AI maturity can scale adoption while maintaining accountability, security by design and control over their technology environments.",
+      "publishedAt": "2026-12-24T11:59:14+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [
+        "AI & Technology",
+        "Government"
+      ],
+      "signalTerms": [
+        "pilot",
+        "technology"
+      ],
+      "triageScore": 62,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "fc7a32f27c32b1e8",
+      "title": "Online platforms must move beyond traditional business models and become the voice of Indian citizens: Vaishnaw",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/online-platforms-must-move-beyond-traditional-business-models-and-become-the-voice-of-indian-citizens-vaishnaw/137014504",
+      "summary": "IT Minister Ashwini Vaishnaw calls on online service providers to take down harmful content immediately and initiate legal proceedings against perpetrators of sextortion, digital arrest, deepfakes and other cybercrimes targeting women, children and senior citizens.",
+      "publishedAt": "2026-12-24T11:53:37+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [
+        "AI & Technology",
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "4f14914cf700482e",
+      "title": "India, Japan working to improve mobility of skilled Indian workers: Jaishankar",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/india-japan-working-to-improve-mobility-of-skilled-indian-workers-jaishankar/137013091",
+      "summary": "Replying to questions related to migration and mobility partnerships with foreign countries in the Rajya Sabha, External Affairs Minister S Jaishankar also said the government makes efforts to address issues of visa delays with overseas authorities.",
+      "publishedAt": "2026-12-24T11:13:13+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [
+        "partnership"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f67fe801ee68d806",
+      "title": "Over 3.25 crore women have applied for CM Kamal: UP government",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/over-3-25-crore-women-have-applied-for-cm-kamal-up-government/137011569",
+      "summary": "More than 3.25 crore women have applied for Uttar Pradesh’s CM Kamal scheme, exceeding its first-phase target. Officials reported 3,25,35,336 applications from all 75 districts by Wednesday evening, with registration remaining open without a deadline.",
+      "publishedAt": "2026-12-24T10:29:04+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [
+        "Government",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "scheme"
+      ],
+      "triageScore": 67,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "fbf4256f79035a1e",
+      "title": "Arunachal Governor calls for outcome-oriented governance",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/arunachal-governor-calls-for-outcome-oriented-governance/137010300",
+      "summary": "Arunachal Pradesh Governor K T Parnaik said good governance must be guided by compassion, ethical leadership and environmental responsibility and called upon every government office to become an institution of public service and every government employee an agent of change.",
+      "publishedAt": "2026-12-24T09:47:20+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [
+        "Government",
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "38832b086912b151",
+      "title": "CM Vijay opens hostel buildings for 990 medical, dental students",
+      "url": "https://government.economictimes.indiatimes.com/news/education/cm-vijay-opens-hostel-buildings-for-990-medical-dental-students/137010549",
+      "summary": "Vijay inaugurated two hostels in Chennai for postgraduate medical and dental students. Together costing ₹167.14 crore, they provide accommodation for 990 students.",
+      "publishedAt": "2026-12-24T09:47:17+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "baaf1ab75a7c2a6a",
+      "title": "Allahabad HC allows UPPSC's special appeals against single-judge order",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/allahabad-hc-allows-uppscs-special-appeals-against-single-judge-order/137010306",
+      "summary": "The Allahabad High Court allowed appeals by the Uttar Pradesh Public Service Commission (UPPSC), reversing orders that had set aside three recruitment results.",
+      "publishedAt": "2026-12-24T09:38:02+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-24T17:19:06+00:00",
+      "industries": [
+        "Services"
+      ],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "d24850a3558e9a23",
       "title": "FM introduces banking reforms bill to hike FDI in PSU banks; referred to Standing Committee",
@@ -277,6 +669,23 @@
         "manufacturing"
       ],
       "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b10430b34f9e5d57",
+      "title": "Treasury Bills: Full Auction Result",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
+      "summary": "(Amount in ₹ crore) Auction Results 91-Day* 182-Day 364-Day I. Notified Amount 8,000 8,000 7,000 II. Competitive Bids Received (i) Number 140 120 119 (ii) Amount 53,366.550 27,247.590 22,149.000 III. Cut-off price (₹) / Yield 98.5001 - - (YTM: 6.1077%) - - IV. Competitive Bids Accepted (i) Number 8 - - (ii) Amount 3,225.000 - - V. Partial Allotment Percentage of Competitive Bids - - - - - - VI. Weighted Average Price (₹)/Yield 98.5019 - - (WAY: 6.1003%) - - VII. Non-Competitive Bids Received (i) Number 11 4 4 (ii) Amount 12,432.137 1,224.300 1,171.728 VIII. Non-Competitive Bids Accepted (i) Number 11 - - (ii) Amount 12,400.000 - - (iii) Partial Allotment Percentage 92.5632 - - * Partial amou",
+      "publishedAt": "2026-12-23T15:40:00+00:00",
+      "publisher": "Reserve Bank of India",
+      "sourceType": "Regulator release",
+      "sourceTier": "primary",
+      "feedName": "RBI press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
       "reviewStatus": "needs_review",
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
@@ -1117,25 +1526,6 @@
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
     {
-      "id": "b10430b34f9e5d57",
-      "title": "Money Market Operations as on December 22, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,05,688.50 6.03 1.00-8.25 I. Call Money 14,545.18 6.07 4.80-6.35 II. Triparty Repo 4,92,595.25 6.02 5.89-6.30 III. Market Repo 1,88,306.27 6.03 1.00-6.30 IV. Repo in Corporate Bond 10,241.80 6.27 6.54-8.25 B. Term Segment I. Notice Money ** 314.50 5.97 5.40-6.10 II. Term Money @@ 1,104.00 - 6.60-9.20 III. Triparty Repo 739.00 6.14 6.00-6.20 IV. Market Repo 1,155.57 6.10 6.00-6.35 V. Repo in Corporate Bond 150.00 8.25 8.25-8.25 RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current ",
-      "publishedAt": "2026-12-23T09:00:00+00:00",
-      "publisher": "Reserve Bank of India",
-      "sourceType": "Regulator release",
-      "sourceTier": "primary",
-      "feedName": "RBI press releases",
-      "collectedAt": "2026-12-23T12:36:53+00:00",
-      "industries": [
-        "Finance"
-      ],
-      "signalTerms": [],
-      "triageScore": 54,
-      "reviewStatus": "needs_review",
-      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
-    },
-    {
       "id": "ebaeaf5fc249ac94",
       "title": "Overcrowding in Sabarimala due to unprecedented rush; no lapse in arrangements: Keralam CM",
       "url": "https://government.economictimes.indiatimes.com/news/governance/overcrowding-in-sabarimala-due-to-unprecedented-rush-no-lapse-in-arrangements-keralam-cm/136975577",
@@ -1356,9 +1746,9 @@
     },
     {
       "id": "3662b42cb14a3646",
-      "title": "Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026",
+      "title": "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026",
       "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx",
-      "summary": "RBI/DOR/2026-27/340 DOR.HGG.GOV.No.284/29.67.001/2026-27 December 22, 2026 Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026 The Reserve Bank had issued the Reserve Bank of India (Small Finance Banks - Governance) Directions, 2025 on November 28, 2025 . 2. At present, the regulatory instructions with respect to control functions viz. risk management, compliance and internal audit are contained in various directions. With a view to strengthening the governance framework for these functions and ensuring greater clarity, consistency and harmonisation in the instructions pertaining to these functions, it has been decided to review, and consolidate them un",
+      "summary": "RBI/DOR/2026-27/343 DOR.HGG.GOV.No.287/29.67.001/2026-27 December 22, 2026 Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026 The Reserve Bank had issued Reserve Bank of India (Regional Rural Banks - Governance) Directions, 2025 on November 28, 2025 . 2. At present, the regulatory instructions with respect to control functions viz. risk management, compliance and internal audit are contained in various directions. With a view to strengthening the governance framework for these functions and ensuring greater clarity, consistency and harmonisation in the instructions pertaining to these functions, it has been decided to review and consolidate them under these ",
       "publishedAt": "2026-12-22T15:35:00+00:00",
       "publisher": "Reserve Bank of India",
       "sourceType": "Regulator notification",
