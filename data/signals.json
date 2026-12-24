@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:59:27+00:00",
+  "generatedAt": "2026-12-24T00:27:16+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -48,7 +48,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 6
+      "newItems": 0
     },
     {
       "feed": "ET Government · policy",
