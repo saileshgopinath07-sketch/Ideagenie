@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:00:28+00:00",
+  "generatedAt": "2026-12-25T06:15:12+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -48,7 +48,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 0
+      "newItems": 2
     },
     {
       "feed": "ET Government · policy",
@@ -88,6 +88,50 @@
     }
   ],
   "items": [
+    {
+      "id": "07603a3a1737d24b",
+      "title": "Can Indian firms become global audit and consulting leaders without fair access to government tenders?",
+      "url": "https://government.economictimes.indiatimes.com/blog/can-indian-firms-become-global-audit-and-consulting-leaders-without-fair-access-to-government-tenders/137033566",
+      "summary": "Despite Prime Minister Modi’s call for Indian businesses to compete on the world stage, audit assignments remain dominated by established networks. Reform policies promise changes to audits and procurement, but poor enforcement and demanding tender conditions blunt their impact.",
+      "publishedAt": "2026-12-25T05:56:32+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-25T06:15:12+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [
+        "tender",
+        "procurement"
+      ],
+      "triageScore": 62,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "bb831deb418cad37",
+      "title": "Banking reforms Bill: Can higher foreign investment strengthen India’s public sector banks?",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/banking-reform-bill-can-higher-foreign-investment-strengthen-indias-public-sector-banks/137030908",
+      "summary": "The Banking Corporate Governance Reforms Bill proposes raising the foreign investment ceiling in PSU banks from 20% to 49%, strengthening corporate governance while retaining government ownership and control.",
+      "publishedAt": "2026-12-25T02:08:34+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-25T06:15:12+00:00",
+      "industries": [
+        "Finance",
+        "Government"
+      ],
+      "signalTerms": [
+        "investment"
+      ],
+      "triageScore": 55,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "61c71312cca3dcc5",
       "title": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
