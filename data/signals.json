@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:15:12+00:00",
+  "generatedAt": "2026-12-25T14:02:24+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -48,7 +48,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 2
+      "newItems": 12
     },
     {
       "feed": "ET Government · policy",
@@ -88,6 +88,247 @@
     }
   ],
   "items": [
+    {
+      "id": "a173200d0f083682",
+      "title": "Cabinet approves revamped model bilateral investment treaty to boost foreign investment",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/137042119",
+      "summary": "Replacing the 2015 framework, it strengthens investment protections and is designed to resolve disputes faster. Such treaties let overseas investors seek international arbitration against host governments. India has signed nearly 90 agreements, including recent pacts with Israel, Uzbekistan and the UAE; the revamp was proposed in the 2025-26 Budget.",
+      "publishedAt": "2026-12-25T13:35:07+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-25T14:02:24+00:00",
+      "industries": [
+        "Finance",
+        "Government"
+      ],
+      "signalTerms": [
+        "investment"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f93df31c658ce9dc",
+      "title": "Andhra CM lays foundation stone for Skyroot Aerospace campus in Tirupati",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/andhra-cm-lays-foundation-stone-for-skyroot-aerospace-campus-in-tirupati/137041867",
+      "summary": "The facility is designed to produce 40 rockets a year and create about 300 jobs. Naidu said it would strengthen private space-sector growth, crediting Prime Minister Narendra Modi’s reforms and urging universities to advance research and innovation.",
+      "publishedAt": "2026-12-25T13:25:47+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-25T14:02:24+00:00",
+      "industries": [
+        "Defence",
+        "Finance"
+      ],
+      "signalTerms": [
+        "jobs"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ad646bd6f7241127",
+      "title": "Cabinet clears Railways Act changes, clears track for bullet train operations",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/cabinet-clears-railways-act-changes-clears-track-for-bullet-train-operations/137041012",
+      "summary": "Cabinet approved amendments to the Railways Act to advance India’s Ahmedabad-Mumbai bullet train project. The changes establish safety certification for high-speed trains and tracks, allowing corridors to proceed under law.",
+      "publishedAt": "2026-12-25T12:35:32+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-25T14:02:24+00:00",
+      "industries": [],
+      "signalTerms": [
+        "approved"
+      ],
+      "triageScore": 7,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "18b2cb32381b8cef",
+      "title": "Andhra CM thanks Modi, Gadkari for approving six-laning of Hyderabad-Vijayawada highway",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/andhra-cm-thanks-modi-gadkari-for-approving-six-laning-of-hyderabad-vijayawada-highway/137039551",
+      "summary": "Describing the approval as a significant step towards bringing the two Telugu states closer, the chief minister said the project would reduce travel time between the two cities from around four-and-a-half hours to three hours.",
+      "publishedAt": "2026-12-25T11:34:46+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-25T14:02:24+00:00",
+      "industries": [
+        "Infrastructure"
+      ],
+      "signalTerms": [
+        "approval"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "9a001fb80cf17277",
+      "title": "Fiscal deficit target of 4.3% achievable in FY27; may narrow to 4% in FY28: EY",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/fiscal-deficit-target-of-4-3-achievable-in-fy27-may-narrow-to-4-in-fy28-ey/137038354",
+      "summary": "The government may lower the deficit to about 4 per cent of GDP in FY28, with nominal growth and tax buoyancy supporting gross tax receipts. EY forecasts 7.2 per cent real growth and 11.5 per cent nominal growth in FY28.",
+      "publishedAt": "2026-12-25T10:36:27+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-25T14:02:24+00:00",
+      "industries": [
+        "Government",
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "892dfd5c3c5fb130",
+      "title": "DRDO's indigenous underwater vehicle clears deep-dive trials in Arabian Sea",
+      "url": "https://government.economictimes.indiatimes.com/news/defence/drdos-indigenous-underwater-vehicle-clears-deep-dive-trials-in-arabian-sea/137037545",
+      "summary": "The three-day trials demonstrated the vehicle's autonomous navigation, guidance and control systems, along with indigenous sonar capabilities for target detection and seabed mapping.",
+      "publishedAt": "2026-12-25T09:55:31+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-25T14:02:24+00:00",
+      "industries": [
+        "Infrastructure"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "cb3467f988c73c82",
+      "title": "Rajasthan CM flags off 511 new roadways buses on Good Governance Day",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/rajasthan-cm-flags-off-511-new-roadways-buses-on-good-governance-day/137037014",
+      "summary": "On Good Governance Day in Jaipur, Sharma flagged off 511 Rajasthan Roadways buses. He said the fleet had grown by 2,000 buses in three years, helping the corporation turn profitable. Staff received salaries and bonuses on time. AC sleeper services began for long-distance journeys, while electric buses are planned to link towns and villages.",
+      "publishedAt": "2026-12-25T09:35:21+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-25T14:02:24+00:00",
+      "industries": [
+        "Infrastructure",
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8251d077c9769e64",
+      "title": "Jaipur enters national top 10 in Swachh Survekshan 2025-26",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/jaipur-enters-national-top-10-in-swachh-survekshan-2025-26/137036335",
+      "summary": "The city secured the 10th national rank among urban centres with over 10 lakh population, while 148 of Rajasthan's 227 comparable towns improved their rankings in the 2025-26 survey.",
+      "publishedAt": "2026-12-25T08:50:15+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-25T14:02:24+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b73d8da185ed16f0",
+      "title": "Rajasthan shuts over 100 govt websites amid suspected ransomware attack",
+      "url": "https://government.economictimes.indiatimes.com/news/secure-india/rajasthan-shuts-over-100-govt-websites-amid-suspected-ransomware-attack/137035907",
+      "summary": "The precautionary shutdown disrupted key online public services, including property registration and e-filing, as the state cybersecurity team detected early indicators of a possible attack targeting Microsoft-based platforms.",
+      "publishedAt": "2026-12-25T08:21:54+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-25T14:02:24+00:00",
+      "industries": [
+        "AI & Technology",
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "a9015caf3ca62954",
+      "title": "Mizoram’s counter-insurgency centre has trained over 4.36 lakh defence, security personnel",
+      "url": "https://government.economictimes.indiatimes.com/news/defence/mizorams-counter-insurgency-centre-has-trained-over-4-36-lakh-defence-security-personnel/137034787",
+      "summary": "Mizoram's Counter Insurgency and Jungle Warfare School has trained over 436,000 personnel since its establishment. Located in Vairengte, the centre has trained 2,016 foreign students from 60 countries and hosts joint exercises. In November, it trained 600 Nigerian Army troops in a programme tailored to their operational requirements.",
+      "publishedAt": "2026-12-25T07:22:47+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-25T14:02:24+00:00",
+      "industries": [
+        "Defence"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "c9bb32047160a209",
+      "title": "Amit Shah touts BharatNet expansion, digital payment surge at Gwalior TMZ launch",
+      "url": "https://government.economictimes.indiatimes.com/news/digital-india/amit-shah-touts-bharatnet-expansion-digital-payment-surge-at-gwalior-tmz-launch/137034480",
+      "summary": "He also highlighted the role of the Jan Dhan-Aadhaar-Mobile (JAM) trinity in expanding digital financial inclusion across economic backgrounds, noting that even small-value purchases are now routinely carried out through digital payments.",
+      "publishedAt": "2026-12-25T06:42:15+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-25T14:02:24+00:00",
+      "industries": [
+        "AI & Technology",
+        "Finance"
+      ],
+      "signalTerms": [
+        "expansion",
+        "launch"
+      ],
+      "triageScore": 50,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "1a3269564f9c6a52",
+      "title": "India made UPI free, but who should pay the growing cost of its success?",
+      "url": "https://government.economictimes.indiatimes.com/blog/india-made-upi-free-but-who-should-pay-the-growing-cost-of-its-success/137034238",
+      "summary": "India removed UPI charges in 2020, and transactions grew as merchants adopted QR codes nationwide. Rules required businesses above turnover thresholds to accept electronic payments, while prohibiting MDR charges on transactions.",
+      "publishedAt": "2026-12-25T06:30:47+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-25T14:02:24+00:00",
+      "industries": [
+        "Finance"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "07603a3a1737d24b",
       "title": "Can Indian firms become global audit and consulting leaders without fair access to government tenders?",
@@ -524,6 +765,25 @@
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
     {
+      "id": "b10430b34f9e5d57",
+      "title": "Money Market Operations as on December 23, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,88,862.41 6.03 4.80-8.25 I. Call Money 13,564.58 6.15 4.80-6.30 II. Triparty Repo 4,91,382.25 6.00 5.60-6.17 III. Market Repo 1,75,167.38 6.08 5.00-6.25 IV. Repo in Corporate Bond 8,748.20 7.02 6.70-8.25 B. Term Segment I. Notice Money ** 352.00 6.40 5.55-7.25 II. Term Money @@ 125.00 - 6.10-6.95 III. Triparty Repo 1,578.60 6.02 5.85-6.15 IV. Market Repo 672.36 6.29 6.20-6.35 V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off R",
+      "publishedAt": "2026-12-24T09:00:00+00:00",
+      "publisher": "Reserve Bank of India",
+      "sourceType": "Regulator release",
+      "sourceTier": "primary",
+      "feedName": "RBI press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance"
+      ],
+      "signalTerms": [],
+      "triageScore": 54,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
       "id": "d24850a3558e9a23",
       "title": "FM introduces banking reforms bill to hike FDI in PSU banks; referred to Standing Committee",
       "url": "https://government.economictimes.indiatimes.com/news/economy/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-referred-to-standing-committee/137008561",
@@ -713,23 +973,6 @@
         "manufacturing"
       ],
       "triageScore": 38,
-      "reviewStatus": "needs_review",
-      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
-    },
-    {
-      "id": "b10430b34f9e5d57",
-      "title": "Treasury Bills: Full Auction Result",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
-      "summary": "(Amount in ₹ crore) Auction Results 91-Day* 182-Day 364-Day I. Notified Amount 8,000 8,000 7,000 II. Competitive Bids Received (i) Number 140 120 119 (ii) Amount 53,366.550 27,247.590 22,149.000 III. Cut-off price (₹) / Yield 98.5001 - - (YTM: 6.1077%) - - IV. Competitive Bids Accepted (i) Number 8 - - (ii) Amount 3,225.000 - - V. Partial Allotment Percentage of Competitive Bids - - - - - - VI. Weighted Average Price (₹)/Yield 98.5019 - - (WAY: 6.1003%) - - VII. Non-Competitive Bids Received (i) Number 11 4 4 (ii) Amount 12,432.137 1,224.300 1,171.728 VIII. Non-Competitive Bids Accepted (i) Number 11 - - (ii) Amount 12,400.000 - - (iii) Partial Allotment Percentage 92.5632 - - * Partial amou",
-      "publishedAt": "2026-12-23T15:40:00+00:00",
-      "publisher": "Reserve Bank of India",
-      "sourceType": "Regulator release",
-      "sourceTier": "primary",
-      "feedName": "RBI press releases",
-      "collectedAt": "2026-12-23T12:36:53+00:00",
-      "industries": [],
-      "signalTerms": [],
-      "triageScore": 18,
       "reviewStatus": "needs_review",
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
