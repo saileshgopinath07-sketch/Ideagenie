@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:55:06+00:00",
+  "generatedAt": "2026-12-26T00:09:01+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -11,9 +11,8 @@
     },
     {
       "feed": "PIB India · regional feed",
-      "status": "ok",
-      "itemsRead": 0,
-      "newItems": 0
+      "status": "error",
+      "error": "The read operation timed out"
     },
     {
       "feed": "RBI press releases",
