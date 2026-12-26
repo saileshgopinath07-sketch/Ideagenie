@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:09:01+00:00",
+  "generatedAt": "2026-12-26T06:03:25+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -11,8 +11,9 @@
     },
     {
       "feed": "PIB India · regional feed",
-      "status": "error",
-      "error": "The read operation timed out"
+      "status": "ok",
+      "itemsRead": 0,
+      "newItems": 0
     },
     {
       "feed": "RBI press releases",
@@ -47,7 +48,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 0
+      "newItems": 5
     },
     {
       "feed": "ET Government · policy",
@@ -87,6 +88,108 @@
     }
   ],
   "items": [
+    {
+      "id": "29777ac12714e6ea",
+      "title": "Railways Bill proposes ₹3,000 on-the-spot fine for linen theft",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/railways-bill-proposes-3000-on-the-spot-fine-for-linen-theft/137054699",
+      "summary": "The proposed Railways Amendment Bill would target theft and damage with penalties for stealing linen, stone-pelting, obstructing trains, setting fires, and placing objects or appliances near operations.",
+      "publishedAt": "2026-12-26T05:50:21+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-26T06:03:25+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "46148fc5f493fa3a",
+      "title": "Thirupparankundram dargah prepares for Santhanakoodu festival amid tight police security",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/thirupparankundram-dargah-prepares-for-santhanakoodu-festival-amid-tight-police-security/137054287",
+      "summary": "Police have established layered security in Thirupparankundram for the Santhanakoodu festival at the hilltop dargah. A procession will carry sandalwood paste through town for ceremonial application, followed by a fresh cloth covering the saint’s tomb, Urs prayers and Quranic recitations.",
+      "publishedAt": "2026-12-26T05:25:59+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-26T06:03:25+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ec841a0bc874bf8f",
+      "title": "Ayushman Bharat expansion to Bengal, HPV vaccination drive among health ministry's 2026 achievements",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/ayushman-bharat-expansion-to-bengal-hpv-vaccination-drive-among-health-ministrys-2026-achievements/137054094",
+      "summary": "In 2026, India broadened healthcare access through insurance, vaccination, screening and digital services. Ayushman Bharat issued 50 crore health cards, supporting more than 14 crore hospital admissions.",
+      "publishedAt": "2026-12-26T05:20:51+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-26T06:03:25+00:00",
+      "industries": [
+        "Healthcare",
+        "AI & Technology",
+        "Finance"
+      ],
+      "signalTerms": [
+        "expansion"
+      ],
+      "triageScore": 55,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3bc085653450322c",
+      "title": "Govt proposes messaging app interoperability, user verification to curb fake accounts",
+      "url": "https://government.economictimes.indiatimes.com/news/digital-india/govt-proposes-messaging-app-interoperability-user-verification-to-curb-fake-accounts/137054023",
+      "summary": "The government has proposed rules that could let users in India exchange messages across different apps and keep access when moving between providers.",
+      "publishedAt": "2026-12-26T05:08:27+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-26T06:03:25+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "18be639da91938cc",
+      "title": "Bangladesh’s J-10CE fighter deal with China: A new strategic challenge on India’s eastern flank",
+      "url": "https://government.economictimes.indiatimes.com/news/defence/bangladeshs-j-10ce-fighter-deal-with-china-a-new-strategic-challenge-on-indias-eastern-flank/137052124",
+      "summary": "Bangladesh’s procurement of Chinese J-10CE fighters amid domestic political instability deepens Beijing’s military influence and presents new strategic and security challenges for India’s eastern flank.",
+      "publishedAt": "2026-12-26T02:41:19+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-26T06:03:25+00:00",
+      "industries": [
+        "Defence",
+        "Government"
+      ],
+      "signalTerms": [
+        "procurement"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "a173200d0f083682",
       "title": "Cabinet approves revamped model bilateral investment treaty to boost foreign investment",
