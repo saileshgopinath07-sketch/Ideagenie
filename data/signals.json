@@ -1,19 +1,17 @@
 {
-  "generatedAt": "2026-12-26T06:03:25+00:00",
+  "generatedAt": "2026-12-26T13:17:26+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
     {
       "feed": "PIB India · English press releases",
-      "status": "ok",
-      "itemsRead": 0,
-      "newItems": 0
+      "status": "error",
+      "error": "not well-formed (invalid token): line 8, column 1359"
     },
     {
       "feed": "PIB India · regional feed",
-      "status": "ok",
-      "itemsRead": 0,
-      "newItems": 0
+      "status": "error",
+      "error": "not well-formed (invalid token): line 8, column 1359"
     },
     {
       "feed": "RBI press releases",
@@ -48,7 +46,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 5
+      "newItems": 8
     },
     {
       "feed": "ET Government · policy",
@@ -89,6 +87,153 @@
   ],
   "items": [
     {
+      "id": "298540252ec47aa5",
+      "title": "Tamil Nadu govt raises permissible paddy stock limit to six months for millers",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/tamil-nadu-govt-raises-permissible-paddy-stock-limit-to-six-months-for-millers/137057830",
+      "summary": "Tamil Nadu has increased the stock limit for millers holding fine and superfine Ponni paddy, allowing supplies equivalent to six months of production. The state review committee recommended the change, pointing to reliance on neighbouring states and limited storage during harvest.",
+      "publishedAt": "2026-12-26T08:57:26+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-26T13:17:26+00:00",
+      "industries": [
+        "Government",
+        "Manufacturing"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "6d96a7f4156e42ed",
+      "title": "Rahul Gandhi keen to visit Lakshadweep, meet protesting islanders: K C Venugopal",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/rahul-gandhi-keen-to-visit-lakshadweep-meet-protesting-islanders-k-c-venugopal/137057687",
+      "summary": "Rahul Gandhi is set to visit Lakshadweep and meet residents protesting reported limits on essential cargo movement. Congress leader K C Venugopal said the party would challenge Centre policies, alleging islanders were denied basic facilities.",
+      "publishedAt": "2026-12-26T08:51:28+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-26T13:17:26+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7d575895c2263864",
+      "title": "Sabarimala to step up measures for maximum pilgrim darshan: Minister",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/sabarimala-to-step-up-measures-for-maximum-pilgrim-darshan-minister/137057599",
+      "summary": "Muraleedharan said Kerala would add queue slots and guide pilgrims unaware that spot bookings had ended. Police would assist out-of-state visitors, with arrangements to process 80 pilgrims each minute.",
+      "publishedAt": "2026-12-26T08:45:02+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-26T13:17:26+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b4e2eee0d8ddd83a",
+      "title": "President Murmu confers Pradhan Mantri Rashtriya Bal Puraskar on 22 children",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/president-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-on-22-children/137055925",
+      "summary": "President Droupadi Murmu presented the Pradhan Mantri Rashtriya Bal Puraskar to 22 children in New Delhi. Three children from Uttar Pradesh, Bihar and Mizoram received posthumous bravery awards, while Shorabh was honoured for rescuing five children from drowning.",
+      "publishedAt": "2026-12-26T07:01:10+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-26T13:17:26+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ec2eb59671255853",
+      "title": "Nadda visits Kalighat temple ahead of Bengal BJP executive meet",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/nadda-visits-kalighat-temple-ahead-of-bengal-bjp-executive-meet/137055812",
+      "summary": "After arriving in Kolkata on Friday night, BJP leader Nadda visited the Kalighat temple on Saturday before joining the West Bengal BJP executive committee meeting. Chief Minister Suvendu Adhikari accompanied him.",
+      "publishedAt": "2026-12-26T06:56:58+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-26T13:17:26+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "217d2a7a3a8a467f",
+      "title": "Can Indian banks meet the 2027 quantum-readiness milestone when 84% lack crypto inventories?",
+      "url": "https://government.economictimes.indiatimes.com/blog/can-indian-banks-meet-the-2027-quantum-readiness-milestone-when-84-lack-crypto-inventories/137055440",
+      "summary": "RBI’s Q-SAFE framework sets deadlines for financial institutions to inventory cryptography and prepare for quantum risks. A survey of 80 found 84% lacked inventories and 61% had no formal impact assessment planned.",
+      "publishedAt": "2026-12-26T06:34:49+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-26T13:17:26+00:00",
+      "industries": [
+        "Finance"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "4c5b756396406bc6",
+      "title": "India-UK trade deal implementation strengthens bilateral ties in 2026",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/india-uk-trade-deal-implementation-strengthens-bilateral-ties-in-2026/137055012",
+      "summary": "In 2026, India and Britain strengthened trade ties even as policy and market-access challenges persisted. The CETA agreement took effect in July, allowing Indian goods to enter Britain duty-free.",
+      "publishedAt": "2026-12-26T06:16:20+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-26T13:17:26+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [
+        "policy"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "a4e26340cceeec03",
+      "title": "Vaishno Devi Yatra temporarily suspended due to inclement weather",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/vaishno-devi-yatra-temporarily-suspended-due-to-inclement-weather/137054717",
+      "summary": "Rain and snowfall across Jammu and Kashmir led authorities to suspend Vaishno Devi pilgrimage registration on Saturday. Pilgrims were told to stay in Katra and await official updates before travelling toward the shrine.",
+      "publishedAt": "2026-12-26T05:59:37+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-26T13:17:26+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
       "id": "29777ac12714e6ea",
       "title": "Railways Bill proposes ₹3,000 on-the-spot fine for linen theft",
       "url": "https://government.economictimes.indiatimes.com/news/policy/railways-bill-proposes-3000-on-the-spot-fine-for-linen-theft/137054699",
@@ -97,7 +242,7 @@
       "publisher": "ET Government",
       "sourceType": "Business and policy news",
       "sourceTier": "secondary",
-      "feedName": "ET Government · recent stories",
+      "feedName": "ET Government · policy",
       "collectedAt": "2026-12-26T06:03:25+00:00",
       "industries": [
         "Government"
