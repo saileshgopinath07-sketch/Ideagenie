@@ -1,17 +1,19 @@
 {
-  "generatedAt": "2026-12-26T13:17:26+00:00",
+  "generatedAt": "2026-12-26T18:55:03+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
     {
       "feed": "PIB India · English press releases",
-      "status": "error",
-      "error": "not well-formed (invalid token): line 8, column 1359"
+      "status": "ok",
+      "itemsRead": 0,
+      "newItems": 0
     },
     {
       "feed": "PIB India · regional feed",
-      "status": "error",
-      "error": "not well-formed (invalid token): line 8, column 1359"
+      "status": "ok",
+      "itemsRead": 0,
+      "newItems": 0
     },
     {
       "feed": "RBI press releases",
@@ -46,7 +48,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 8
+      "newItems": 0
     },
     {
       "feed": "ET Government · policy",
