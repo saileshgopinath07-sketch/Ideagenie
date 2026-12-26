@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:55:03+00:00",
+  "generatedAt": "2026-12-26T23:43:43+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
