@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:53:35+00:00",
+  "generatedAt": "2026-12-27T13:28:30+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -48,7 +48,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 3
+      "newItems": 12
     },
     {
       "feed": "ET Government · policy",
@@ -88,6 +88,237 @@
     }
   ],
   "items": [
+    {
+      "id": "6c43301a17a6e1f2",
+      "title": "Railway connectivity to reach Bilawar-Basohli-Bani-Bhaderwah belt of J&K soon? Jitendra Singh takes up proposal with Vaishnaw",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/railway-connectivity-to-reach-bilawar-basohli-bani-bhaderwah-belt-of-jk-soon-jitendra-singh-takes-up-proposal-with-vaishnaw/137082479",
+      "summary": "Final Location Surveys for two proposed railway lines in Jammu & Kashmir are being sanctioned, Dr. Jitendra Singh said.",
+      "publishedAt": "2026-12-27T12:49:44+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-27T13:28:30+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "193717a3afad3c26",
+      "title": "Winter tourism growing in Uttarakhand; life returning to villages abandoned after 1962 war: PM Modi",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/winter-tourism-growing-in-uttarakhand-life-returning-to-villages-abandoned-after-1962-war-pm-modi/137082363",
+      "summary": "Addressing his monthly radio broadcast Mann Ki Baat, Prime Minister Narendra Modi urged travellers to support the local economy by spending at least 5 per cent of their total travel budget on purchasing Uttarakhand's local products.",
+      "publishedAt": "2026-12-27T12:45:24+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-27T13:28:30+00:00",
+      "industries": [
+        "Infrastructure",
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d6f27381d1d50056",
+      "title": "UP has transformed from state of riots and fear to one of development, employment: Adityanath",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/up-has-transformed-from-state-of-riots-and-fear-to-one-of-development-employment-adityanath/137082013",
+      "summary": "Addressing a public gathering on the occasion of Jan Ashirwad Yatra, Uttar Pradesh Chief Minister Yogi Adityanath said that before 2017, the state was plagued by communal disturbances, fear and lawlessness, with women, traders and young people facing insecurity.",
+      "publishedAt": "2026-12-27T12:40:07+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-27T13:28:30+00:00",
+      "industries": [
+        "Labour"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7768b72175900cf4",
+      "title": "Indo-Bhutan NCC cycling expedition to boost bilateral ties: Bihar CM",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/indo-bhutan-ncc-cycling-expedition-to-boost-bilateral-ties-bihar-cm/137081989",
+      "summary": "The expedition, comprising around 40 participants, will cover nearly 2,100 km from Bhutan to New Delhi, passing through different parts of India, and reach the national capital on January 26, 2027, to participate in the Republic Day celebrations.",
+      "publishedAt": "2026-12-27T12:35:10+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-27T13:28:30+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "260028214ec47a11",
+      "title": "Delhi HC imposes ₹25,000 cost on DoPT for 'frivolous' case against disabled UPSC qualifier",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/delhi-hc-imposes-25000-cost-on-dopt-for-frivolous-case-against-disabled-upsc-qualifier/137081979",
+      "summary": "A division bench of Justices C Hari Shankar and Nivedita Anil Sharma described the case as \"extremely unfortunate\" and noted that 25-year-old Kunika Singh, a resident of Alwar in Rajasthan, was dragged to court into \"unnecessary litigation\".",
+      "publishedAt": "2026-12-27T12:28:03+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-27T13:28:30+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d7b654c126d34833",
+      "title": "India Inc's export push gathers steam in 2026 as electronics, engineering goods lead the charge",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/india-incs-export-push-gathers-steam-in-2026-as-electronics-engineering-goods-lead-the-charge/137079377",
+      "summary": "India's total exports reached $645.07 billion during April-November 2026-27, registering a growth of 15.26 per cent over $559.69 billion in the corresponding period of the previous financial year.",
+      "publishedAt": "2026-12-27T09:57:04+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-27T13:28:30+00:00",
+      "industries": [
+        "Logistics",
+        "Manufacturing"
+      ],
+      "signalTerms": [
+        "export"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8eee89127f560e71",
+      "title": "CM Shivakumar launches online TDR exchange platform in Karnataka",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/cm-shivakumar-launches-online-tdr-exchange-platform-in-karnataka/137078787",
+      "summary": "The initiative is expected to facilitate the transparent transfer and utilisation of development rights, while enabling property owners who surrender land for public infrastructure projects to receive compensation through TDR.",
+      "publishedAt": "2026-12-27T09:55:44+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-27T13:28:30+00:00",
+      "industries": [
+        "Infrastructure"
+      ],
+      "signalTerms": [
+        "launch"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "a187ccdd089584a2",
+      "title": "Meghalaya CM directs officials to identify those behind coal mine blast; police form SIT",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/meghalaya-cm-directs-officials-to-identify-those-behind-coal-mine-blast-police-form-sit/137078784",
+      "summary": "With the death toll in the Thursday blast having risen to 10, specialised rescuers of the National Disaster Response Force (NDRF) descended into the caverns of the mine on Sunday, the second day of their rescue operation, looking for survivors.",
+      "publishedAt": "2026-12-27T09:32:35+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-27T13:28:30+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "0f81e663fc2dc279",
+      "title": "NGT issues notice to MCD on plea alleging unauthorised religious structure in park",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/ngt-issues-notice-to-mcd-on-plea-alleging-unauthorised-religious-structure-in-park/137078779",
+      "summary": "A bench of NGT Chairperson Justice Prakash Shrivastava and Expert Member Afroz Ahmad, in an order dated December 15, noted that the plea was regarding Freedom Park, located in front of Pocket-B in Siddharth Extension, in Ward Number 143.",
+      "publishedAt": "2026-12-27T09:21:00+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-27T13:28:30+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 7,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b475133c9e1e928e",
+      "title": "Govt to draw up action plan to boost FTA utilisation, plans month-long outreach from Jan 5",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/govt-to-draw-up-action-plan-to-boost-fta-utilisation-plans-month-long-outreach-from-jan-5/137077425",
+      "summary": "Sessions will unpack tariffs, product eligibility, origin criteria, standards, certification, labelling and customs, supported by government bodies, diplomatic missions and industry groups.",
+      "publishedAt": "2026-12-27T07:34:17+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-27T13:28:30+00:00",
+      "industries": [
+        "Government",
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "194673456121fdbb",
+      "title": "Parliamentary panel warns about DGMS staff shortage two weeks after Chinakuri mine blast",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/parliamentary-panel-warns-about-dgms-staff-shortage-two-weeks-after-chinakuri-mine-blast/137077196",
+      "summary": "​In its report, the Standing Committee on Labour, Textiles and Skill Development said that \"vacancies in DGMS, particularly in technical and inspection cadres, adversely affect the frequency and quality of inspections and enforcement activities\".",
+      "publishedAt": "2026-12-27T07:24:04+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-27T13:28:30+00:00",
+      "industries": [
+        "Labour",
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "507dda22933af448",
+      "title": "Anbumani urges Tamil Nadu govt to announce Pongal gift package, procure sugarcane at ₹50 per stick",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/anbumani-urges-tamil-nadu-govt-to-announce-pongal-gift-package-procure-sugarcane-at-50-per-stick/137077028",
+      "summary": "Noting that sugarcane has been included in the Pongal gift package for the first time in 2013 and continuously since 2016, the PMK leader said thousands of farmers across the state have been cultivating panneer sugarcane, relying on government procurement.",
+      "publishedAt": "2026-12-27T07:12:21+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-27T13:28:30+00:00",
+      "industries": [
+        "Government",
+        "Agriculture"
+      ],
+      "signalTerms": [
+        "procurement"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "cb747b6ae4012a95",
       "title": "Does India need an AI law? MeitY opens debate on safety, accountability and innovation",
