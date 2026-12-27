@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:43:43+00:00",
+  "generatedAt": "2026-12-27T05:53:35+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -48,7 +48,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 0
+      "newItems": 3
     },
     {
       "feed": "ET Government · policy",
@@ -88,6 +88,66 @@
     }
   ],
   "items": [
+    {
+      "id": "cb747b6ae4012a95",
+      "title": "Does India need an AI law? MeitY opens debate on safety, accountability and innovation",
+      "url": "https://government.economictimes.indiatimes.com/news/digital-india/does-india-need-an-ai-law-meity-opens-debate-on-safety-accountability-and-innovation/137075751",
+      "summary": "MeitY’s consultation paper examines the need for dedicated AI legislation, developer accountability, autonomous agent safeguards and critical infrastructure protection while preserving innovation.",
+      "publishedAt": "2026-12-27T05:40:14+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-27T05:53:35+00:00",
+      "industries": [
+        "AI & Technology",
+        "Infrastructure",
+        "Packaging"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "9e588da4a59c0282",
+      "title": "Panel set up after Chhattisgarh Assembly violence holds first meeting; focuses on PESA, ST quota",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/panel-set-up-after-chhattisgarh-assembly-violence-holds-first-meeting-focuses-on-pesa-st-quota/137075460",
+      "summary": "The committee was constituted to address various demands of tribal communities following the December 15 Chhattisgarh Assembly violence during a protest under the banner of the Sarva Adivasi Samaj.",
+      "publishedAt": "2026-12-27T05:34:43+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-27T05:53:35+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8a430fcc4e8886f4",
+      "title": "After RBI's 50-basis-point hike, are India's interest rates closer to a peak than another rise?",
+      "url": "https://government.economictimes.indiatimes.com/blog/after-rbis-50-basis-point-hike-are-indias-interest-rates-closer-to-a-peak-than-another-rise/137075576",
+      "summary": "The Reserve Bank of India raised its repo rate by 50 basis points in December. It had raised rates in October, bringing tightening to 75 basis points within two months. Swap rates inverted as traders priced a pause, while the ten-year government bond yield declined. Inflation remained above target, while growth forecasts gave the bank room to continue tightening policy.",
+      "publishedAt": "2026-12-27T05:28:23+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-27T05:53:35+00:00",
+      "industries": [
+        "Finance",
+        "Government"
+      ],
+      "signalTerms": [
+        "policy"
+      ],
+      "triageScore": 43,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "298540252ec47aa5",
       "title": "Tamil Nadu govt raises permissible paddy stock limit to six months for millers",
