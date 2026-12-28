@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:58:58+00:00",
+  "generatedAt": "2026-12-28T06:48:36+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -48,7 +48,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 0
+      "newItems": 6
     },
     {
       "feed": "ET Government · policy",
@@ -88,6 +88,121 @@
     }
   ],
   "items": [
+    {
+      "id": "64e6bf8cc41942a1",
+      "title": "Trade topping on a turbulent year marked by US tariff threats, anti-India rhetoric",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/trade-topping-on-a-turbulent-year-marked-by-us-tariff-threats-anti-india-rhetoric/137098793",
+      "summary": "India and the United States announced an interim trade framework in 2026 after tariff disputes. Talks resumed when the Supreme Court invalidated tariff authority, prompting Washington to explore alternatives.",
+      "publishedAt": "2026-12-28T05:56:38+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T06:48:36+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7d75f7d23f617776",
+      "title": "PM Modi interacts with Bal Puraskar winners, urges them to learn about Sahibzadas' sacrifice",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/pm-modi-interacts-with-bal-puraskar-winners-urges-them-to-learn-about-sahibzadas-sacrifice/137098661",
+      "summary": "Modi shared highlights of an interaction with Pradhan Mantri Rashtriya Bal Puraskar recipients at his residence. He urged children to learn about Veer Bal Diwas and the Sahibzadas’ sacrifice. Awardees discussed music, seeds, millets, dance, food, sports and Olympic aspirations.",
+      "publishedAt": "2026-12-28T05:51:21+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T06:48:36+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "6506c577a1ea9774",
+      "title": "India-Argentina trade nears $7 billion in 2026 as ties deepen in lithium, energy and agriculture",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/india-argentina-trade-nears-7-billion-in-2026-as-ties-deepen-in-lithium-energy-and-agriculture/137098604",
+      "summary": "India and Argentina recorded $7 billion in trade in 2026, deepening ties in agriculture, energy and critical minerals. Ambassador Mariano Caucino cited complementary economies, shared values and growing alignment.",
+      "publishedAt": "2026-12-28T05:47:07+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T06:48:36+00:00",
+      "industries": [
+        "Agriculture",
+        "Energy"
+      ],
+      "signalTerms": [],
+      "triageScore": 48,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b30607e28f4c670c",
+      "title": "Will Sheikh Hasina’s planned return trigger fresh unrest in Bangladesh and security concerns for India?",
+      "url": "https://government.economictimes.indiatimes.com/blog/will-sheikh-hasinas-planned-return-trigger-fresh-unrest-in-bangladesh-and-security-concerns-for-india/137098475",
+      "summary": "Sheikh Hasina's return to Bangladesh on December 28, 2026, raises political, legal and security concerns. She faces death sentence in absentia, and officials say she would face arrest upon return. Her party remains barred from political activity, raising questions about accountability, representation and Bangladesh's stability.",
+      "publishedAt": "2026-12-28T05:42:12+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T06:48:36+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "06a135bf02724eb7",
+      "title": "AI's hidden gatekeepers: Selective answers and foreign dependence test India's digital sovereignty",
+      "url": "https://government.economictimes.indiatimes.com/blog/ais-hidden-gatekeepers-selective-answers-and-foreign-dependence-test-indias-digital-sovereignty/137096764",
+      "summary": "As AI guides more of the information people encounter, India’s net neutrality framework must account for its effects alongside network access.",
+      "publishedAt": "2026-12-28T04:24:52+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T06:48:36+00:00",
+      "industries": [
+        "AI & Technology"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f7ce7eb560e2620f",
+      "title": "Bilateral FTA could unlock untapped potential in India–Indonesia trade: Yudho Sasongko",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/bilateral-fta-could-unlock-untapped-potential-in-indiaindonesia-trade-yudho-sasongko/137094956",
+      "summary": "Yudho Sasongko, Indonesia’s Chargé d’Affaires in India, discusses bilateral FTA prospects, defence co-production, digital public infrastructure, maritime security and the evolving strategic partnership.",
+      "publishedAt": "2026-12-28T02:30:15+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T06:48:36+00:00",
+      "industries": [
+        "AI & Technology",
+        "Defence",
+        "Infrastructure"
+      ],
+      "signalTerms": [
+        "partnership"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "6c43301a17a6e1f2",
       "title": "Railway connectivity to reach Bilawar-Basohli-Bani-Bhaderwah belt of J&K soon? Jitendra Singh takes up proposal with Vaishnaw",
@@ -1142,6 +1257,25 @@
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
     {
+      "id": "b10430b34f9e5d57",
+      "title": "Government Stock - Auction Results: Cut-off",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
+      "summary": "6.20% GS 2029* 6.57% GS 2033 7.63% GS 2056 7.50% GOI SGrB 2056 I. Notified Amount ₹9,000 crore ₹12,000 crore ₹9,000 crore ₹3,000 crore II. Cut off Price (₹) / Implicit Yield at cut-off 98.23/6.9419% 96.59/7.2236% 98.86/7.7269% 97.69/7.6982% III. Amount accepted in the auction ₹2,619.957 crore ₹12,000 crore ₹9,000 crore ₹3,000 crore IV. Devolvement on Primary Dealers NIL NIL NIL NIL * Partial amount of ₹2,619.957 crore has been accepted Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1771",
+      "publishedAt": "2026-12-24T14:15:00+00:00",
+      "publisher": "Reserve Bank of India",
+      "sourceType": "Regulator release",
+      "sourceTier": "primary",
+      "feedName": "RBI press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 42,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
       "id": "cad6fbc3283156ed",
       "title": "'Paanch Ka Punch' to guide Delhi's development agenda in coming years: CM Rekha Gupta",
       "url": "https://government.economictimes.indiatimes.com/news/governance/paanch-ka-punch-to-guide-delhis-development-agenda-in-coming-years-cm-rekha-gupta/137017285",
@@ -1301,25 +1435,6 @@
         "order"
       ],
       "triageScore": 19,
-      "reviewStatus": "needs_review",
-      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
-    },
-    {
-      "id": "b10430b34f9e5d57",
-      "title": "Money Market Operations as on December 23, 2026",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,88,862.41 6.03 4.80-8.25 I. Call Money 13,564.58 6.15 4.80-6.30 II. Triparty Repo 4,91,382.25 6.00 5.60-6.17 III. Market Repo 1,75,167.38 6.08 5.00-6.25 IV. Repo in Corporate Bond 8,748.20 7.02 6.70-8.25 B. Term Segment I. Notice Money ** 352.00 6.40 5.55-7.25 II. Term Money @@ 125.00 - 6.10-6.95 III. Triparty Repo 1,578.60 6.02 5.85-6.15 IV. Market Repo 672.36 6.29 6.20-6.35 V. Repo in Corporate Bond 0.00 - - RBI OPERATIONS @ --> RBI OPERATIONS @ --> RBI Operations @ Auction Date Tenor (Days) Maturity Date Amount Current Rate / Cut off R",
-      "publishedAt": "2026-12-24T09:00:00+00:00",
-      "publisher": "Reserve Bank of India",
-      "sourceType": "Regulator release",
-      "sourceTier": "primary",
-      "feedName": "RBI press releases",
-      "collectedAt": "2026-12-23T12:36:53+00:00",
-      "industries": [
-        "Finance"
-      ],
-      "signalTerms": [],
-      "triageScore": 54,
       "reviewStatus": "needs_review",
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
