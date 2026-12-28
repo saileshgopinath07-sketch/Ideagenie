@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:48:36+00:00",
+  "generatedAt": "2026-12-28T19:09:42+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -48,7 +48,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 6
+      "newItems": 20
     },
     {
       "feed": "ET Government · policy",
@@ -88,6 +88,418 @@
     }
   ],
   "items": [
+    {
+      "id": "b10430b34f9e5d57",
+      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 - Innovative Co-operative Urban Bank Limited, New Delhi - Extension of Period",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
+      "summary": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Innovative Co-operative Urban Bank Limited, New Delhi vide Directive No. DEL.DOS.EXG_SSM.No.S143/12-10-005/2025-2026 dated July 03, 2025 for a period of 06 months from close of business on July 04, 2025 up to close of business on January 04, 2026, which was last extended vide Directive No. DOR.MON.D-40/12.28.123/2026-27 dated September 28, 2026. The Reserve Bank of India is satisfied that in the public interest, it is necessary to further extend the period of operation of the Directive beyond close of business on January 04, 2027. 2. Accordingly, the Reserve Bank of India",
+      "publishedAt": "2026-12-28T15:55:00+00:00",
+      "publisher": "Reserve Bank of India",
+      "sourceType": "Regulator release",
+      "sourceTier": "primary",
+      "feedName": "RBI press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance"
+      ],
+      "signalTerms": [],
+      "triageScore": 100,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "4e477482aa2380dd",
+      "title": "Personnel acted in accordance with law: CM Suvendu on truck driver's death in police firing",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/personnel-acted-in-accordance-with-law-cm-suvendu-on-truck-drivers-death-in-police-firing/137115123",
+      "summary": "\"As the police (Home) minister, I will say that whatever has happened was as per the law. Everything was done in accordance with the BNS, the police handbook, directions of the Supreme Court, the human rights commission and constitutional guidelines,\" West Bengal Chief Minister Suvendu Adhikari said.",
+      "publishedAt": "2026-12-28T15:27:00+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f1eabbde85f3ed1a",
+      "title": "New residential sectors in several Haryana cities, plans for Jind and Sirsa to materialise soon: CM Saini",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/new-residential-sectors-in-several-haryana-cities-plans-for-jind-and-sirsa-to-materialise-soon-cm-saini/137114812",
+      "summary": "Haryana Chief Minister Nayab Singh Saini was chairing the 130th meeting of the Board of Directors of the Haryana Shehri Vikas Pradhikaran (HSVP).",
+      "publishedAt": "2026-12-28T15:14:00+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f3753bb49e687fd9",
+      "title": "LG Manoj Sinha urges scouts, guides to become agents of social transformation in J&K",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/lg-manoj-sinha-urges-scouts-guides-to-become-agents-of-social-transformation-in-jk/137114559",
+      "summary": "Addressing the J&K Bharat Scouts and Guides Rajya Puraskar Ceremony 2024-25, Jammu and Kashmir Lieutenant Governor Manoj Sinha congratulated the award recipients and said the recognition reflected their hard work, dedication, discipline and commitment to community service.",
+      "publishedAt": "2026-12-28T15:03:21+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [
+        "Government",
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "601e4dde9d94b168",
+      "title": "Parliamentary panel asks food ministry to frame time-bound strategy for disposal of surplus grains from buffer",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/parliamentary-panel-asks-food-ministry-to-frame-time-bound-strategy-for-disposal-of-surplus-grains-from-buffer/137114211",
+      "summary": "A Standing Committee on Consumer Affairs, Food and Public Distribution, headed by Kanimozhi Rajathi Karunanidhi, presented on Monday a report in the Lok Sabha on 'Storage of Foodgrains: Existing Infrastructure and Future Strategy'.",
+      "publishedAt": "2026-12-28T14:55:02+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [
+        "FMCG",
+        "Government",
+        "Infrastructure"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "0405b448698e443b",
+      "title": "Andhra CM asks officials to prepare six-month plan to prevent fodder shortage",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/andhra-cm-asks-officials-to-prepare-six-month-plan-to-prevent-fodder-shortage/137114056",
+      "summary": "\"Officials should prepare a six-month plan to ensure adequate fodder availability across Andhra Pradesh and prevent any hardship to dairy farmers,\" Andhra Pradesh Chief Minister N Chandrababu Naidu said in an official release.",
+      "publishedAt": "2026-12-28T14:41:52+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [
+        "Agriculture"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "75f6307e387a59b1",
+      "title": "Gujarat govt unveils Tourism Policy 2026-30, aims to attract global events, boost investment",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/gujarat-govt-unveils-tourism-policy-2026-30-aims-to-attract-global-events-boost-investment/137113824",
+      "summary": "Chief Minister Bhupendra Patel and Deputy CM Harsh Sanghavi unveiled the policy at an event in Gandhinagar ahead of the Vibrant Gujarat Global Summit 2027, scheduled to be held in January.",
+      "publishedAt": "2026-12-28T14:33:05+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [
+        "investment",
+        "policy"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "6ebcb07e32c9445c",
+      "title": "Parliament approves 3 GST amendment bills",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/parliament-approves-3-gst-amendment-bills/137113387",
+      "summary": "The Rajya Sabha, after discussion, returned -- The Central Goods and Services Tax (Amendment) Bill, 2026, the Union Territory Goods and Services Tax (Amendment) Bill, 2026 and the Integrated Goods and Services Tax (Amendment) Bill, 2026 -- to the Lok Sabha, which had passed them on December 24.",
+      "publishedAt": "2026-12-28T14:22:54+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "01a7e6807797c9cc",
+      "title": "Bundelkhand to become defence manufacturing hub with focus on guns, missiles production, says UP CM Yogi",
+      "url": "https://government.economictimes.indiatimes.com/news/defence/bundelkhand-to-become-defence-manufacturing-hub-with-focus-on-guns-missiles-production-says-up-cm-yogi/137110705",
+      "summary": "Addressing a programme in Jhansi, Adityanath said the government is working to develop Bundelkhand as an industrial hub and will bring companies from across India and overseas to set up manufacturing units in the region.",
+      "publishedAt": "2026-12-28T12:36:16+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [
+        "Manufacturing",
+        "Defence",
+        "Government"
+      ],
+      "signalTerms": [
+        "manufacturing"
+      ],
+      "triageScore": 55,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d7163761babdcdd8",
+      "title": "Rajasthan Congress to organise two-day training camps to expand public outreach",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/rajasthan-congress-to-organise-two-day-training-camps-to-expand-public-outreach/137107891",
+      "summary": "Elected representatives and office-bearers will attend sessions on strengthening the party, expanding outreach, and communicating messages from Mallikarjun Kharge and Rahul Gandhi.",
+      "publishedAt": "2026-12-28T11:19:26+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "20751f7ed5b2b080",
+      "title": "Industrial production growth slips to 2.8% in Nov: Govt data",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/industrial-production-growth-slips-to-2-8-in-nov-govt-data/137107914",
+      "summary": "In the Manufacturing sector, 13 out of 23 industry groups have recorded positive growth in November 2026 over the same period last year.",
+      "publishedAt": "2026-12-28T11:12:27+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [
+        "Manufacturing"
+      ],
+      "signalTerms": [
+        "manufacturing"
+      ],
+      "triageScore": 43,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "507b75c366bdb1aa",
+      "title": "Manipur must contribute actively to Viksit Bharat 2047 vision: CM",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/manipur-must-contribute-actively-to-viksit-bharat-2047-vision-cm/137106923",
+      "summary": "Manipur Chief Minister Y Khemchand Singh observed that the government alone cannot provide employment to every household and stressed the need to develop different sectors of the economy to create sustainable livelihood opportunities and alternative sources of income.",
+      "publishedAt": "2026-12-28T10:48:53+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [
+        "Government",
+        "Labour",
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "758ae1d9706ec79a",
+      "title": "Tamil Nadu parties adopt resolution opposing Mekedatu dam project, delegation under CM Vijay to meet PM",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/tamil-nadu-parties-adopt-resolution-opposing-mekedatu-dam-project-delegation-under-cm-vijay-to-meet-pm/137106397",
+      "summary": "The resolution urged the Centre to immediately intervene and withdraw the National Board for Wildlife Standing Committee's conditional clearance allowing Karnataka to drill 20 boreholes inside the Cauvery Wildlife Sanctuary.",
+      "publishedAt": "2026-12-28T10:27:58+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "5dcb1031e3d155df",
+      "title": "CM Yogi calls youth \"charioteers of new India\", distributes over 50,000 tablets and 1,026 scooters in Jhansi",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/cm-yogi-calls-youth-charioteers-of-new-india-distributes-over-50000-tablets-and-1026-scooters-in-jhansi/137105656",
+      "summary": "Uttar Pradesh Chief Minister Yogi Adityanath on Monday distributed tablets to more than 50,000 students and trainees and scooters to 1,026 meritorious girl students in Jhansi, asserting that the double-engine government had ushered in a new chapter of development and security in Bundelkhand.",
+      "publishedAt": "2026-12-28T09:56:07+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "aeb2bd8d9050c14e",
+      "title": "J&K govt focusing on restoring electricity, clearing roads: Omar Abdullah",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/jk-govt-focusing-on-restoring-electricity-clearing-roads-omar-abdullah/137105355",
+      "summary": "Omar Abdullah said officials had restored power and road access after four days of snow and rain. Forecasts warned of snowfall, he said, but could not anticipate Sonamarg’s thirteen-foot accumulation.",
+      "publishedAt": "2026-12-28T09:45:27+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [
+        "Infrastructure",
+        "Energy"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "4864d2d9208a0b90",
+      "title": "Water budgeting should become part of development planning, just as financial budgeting: Murmu",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/water-budgeting-should-become-part-of-development-planning-just-as-financial-budgeting-murmu/137104798",
+      "summary": "President Droupadi Murmu called for water budgeting to align consumption with available supplies and build water prosperity.",
+      "publishedAt": "2026-12-28T09:34:28+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [
+        "Infrastructure",
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7061562b0f65113c",
+      "title": "Jharkhand govt to hold migratory bird census by mid-January",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/jharkhand-govt-to-hold-migratory-bird-census-by-mid-january/137103606",
+      "summary": "Jharkhand’s forest department will launch its migratory bird census by mid-January, surveying more than 70 locations as visitors from Central Asia, Siberia and Mongolia settle on local waters.",
+      "publishedAt": "2026-12-28T08:45:32+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [
+        "Infrastructure"
+      ],
+      "signalTerms": [
+        "launch"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8b4afc467e0eb9c1",
+      "title": "Govt accords highest priority to cybersecurity, be it financial, other sectors: IT Secretary",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary/137103480",
+      "summary": "IT Secretary S. Krishnan said cybersecurity remained a government priority across financial and other sectors, with resources promised. Recent cyber incidents at Indian banks raised concerns and sparked discussions at RBI meetings.",
+      "publishedAt": "2026-12-28T08:39:20+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [
+        "AI & Technology",
+        "Finance",
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ead8b48b9e346712",
+      "title": "UP CM urges people to draw inspiration from Sahibzadas' sacrifice, visit historic gurdwaras",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/up-cm-urges-people-to-draw-inspiration-from-sahibzadas-sacrifice-visit-historic-gurdwaras/137103158",
+      "summary": "In the latest edition of his open-letter series 'Yogi Ki Paati', the chief minister paid tribute to Baba Zorawar Singh and Baba Fateh Singh, who were martyred during the reign of Mughal emperor Aurangzeb after refusing to give up their faith and principles.",
+      "publishedAt": "2026-12-28T08:33:17+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7a06b78111fad92b",
+      "title": "Govt introduces Bill to modernise Tobacco Board, ease regulatory burden on farmers",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/govt-introduces-bill-to-modernise-tobacco-board-ease-regulatory-burden-on-farmers/137102930",
+      "summary": "The government introduced a bill in the Lok Sabha to amend the Tobacco Board Act, 1975, on Monday. The proposal sought to update regulation, improve governance, simplify compliance and address challenges faced by tobacco farmers.",
+      "publishedAt": "2026-12-28T08:23:00+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [
+        "Government",
+        "Agriculture"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3f10110d0892dad7",
+      "title": "Can India's digital banks withstand cyberattacks through vendors and shared cloud services?",
+      "url": "https://government.economictimes.indiatimes.com/blog/can-indias-digital-banks-withstand-cyberattacks-through-vendors-and-shared-cloud-services/137102778",
+      "summary": "Banks must secure vendors and shared systems, follow RBI six-hour breach reporting and CERT-In advisories, and rehearse recovery, payment checks, and AI oversight to protect customers.",
+      "publishedAt": "2026-12-28T08:16:32+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-28T19:09:42+00:00",
+      "industries": [
+        "AI & Technology",
+        "Finance",
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 48,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "64e6bf8cc41942a1",
       "title": "Trade topping on a turbulent year marked by US tariff threats, anti-India rhetoric",
@@ -1253,25 +1665,6 @@
         "order"
       ],
       "triageScore": 7,
-      "reviewStatus": "needs_review",
-      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
-    },
-    {
-      "id": "b10430b34f9e5d57",
-      "title": "Government Stock - Auction Results: Cut-off",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
-      "summary": "6.20% GS 2029* 6.57% GS 2033 7.63% GS 2056 7.50% GOI SGrB 2056 I. Notified Amount ₹9,000 crore ₹12,000 crore ₹9,000 crore ₹3,000 crore II. Cut off Price (₹) / Implicit Yield at cut-off 98.23/6.9419% 96.59/7.2236% 98.86/7.7269% 97.69/7.6982% III. Amount accepted in the auction ₹2,619.957 crore ₹12,000 crore ₹9,000 crore ₹3,000 crore IV. Devolvement on Primary Dealers NIL NIL NIL NIL * Partial amount of ₹2,619.957 crore has been accepted Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1771",
-      "publishedAt": "2026-12-24T14:15:00+00:00",
-      "publisher": "Reserve Bank of India",
-      "sourceType": "Regulator release",
-      "sourceTier": "primary",
-      "feedName": "RBI press releases",
-      "collectedAt": "2026-12-23T12:36:53+00:00",
-      "industries": [
-        "Government"
-      ],
-      "signalTerms": [],
-      "triageScore": 42,
       "reviewStatus": "needs_review",
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
