@@ -1,17 +1,19 @@
 {
-  "generatedAt": "2026-12-29T12:41:38+00:00",
+  "generatedAt": "2026-12-29T21:15:36+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
     {
       "feed": "PIB India · English press releases",
-      "status": "error",
-      "error": "not well-formed (invalid token): line 8, column 1359"
+      "status": "ok",
+      "itemsRead": 0,
+      "newItems": 0
     },
     {
       "feed": "PIB India · regional feed",
-      "status": "error",
-      "error": "not well-formed (invalid token): line 8, column 1359"
+      "status": "ok",
+      "itemsRead": 0,
+      "newItems": 0
     },
     {
       "feed": "RBI press releases",
@@ -29,7 +31,7 @@
       "feed": "SEBI releases, circulars and orders",
       "status": "ok",
       "itemsRead": 30,
-      "newItems": 6
+      "newItems": 1
     },
     {
       "feed": "Income Tax press releases",
@@ -46,7 +48,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 15
+      "newItems": 9
     },
     {
       "feed": "ET Government · policy",
@@ -87,6 +89,145 @@
   ],
   "items": [
     {
+      "id": "a107b751d4a90904",
+      "title": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html",
+      "summary": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-29T21:15:36+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b10430b34f9e5d57",
+      "title": "RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
+      "summary": "Under Section O.3, Chapter IV of the Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Directions, 2025 , Nominated banks are authorized to function as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX). 2. In light of the International Financial Services Centre Authority’s (IFSCA) recent directive dated October 26, 2026, reviewing the SCC framework, the Reserve Bank has issued the following Amendment. Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 . (Brij Raj) Chief General Manager Press Release: 2026-2027/1796",
+      "publishedAt": "2026-12-29T16:00:00+00:00",
+      "publisher": "Reserve Bank of India",
+      "sourceType": "Regulator release",
+      "sourceTier": "primary",
+      "feedName": "RBI press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance",
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 100,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "03b222ef71af5603",
+      "title": "Maharashtra govt transfers 21 senior officers in major bureaucratic reshuffle; planning, finance, civic bodies see key changes",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/maharashtra-govt-transfers-21-senior-officers-in-major-bureaucratic-reshuffle-planning-finance-civic-bodies-see-key-changes/137144818",
+      "summary": "Santosh Kumar appointed Additional Chief Secretary, Planning; Anshu Sinha gets Finance Department charge as the Fadnavis government realigns administrative responsibilities across key institutions.",
+      "publishedAt": "2026-12-29T15:19:45+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T21:15:36+00:00",
+      "industries": [
+        "Finance",
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "731d11194383aced",
+      "title": "Can Vibrant Gujarat Summit 2027 turn investment promises into jobs and a strong Viksit Bharat by 2047?",
+      "url": "https://government.economictimes.indiatimes.com/blog/can-vibrant-gujarat-summit-2027-turn-investment-promises-into-jobs-and-a-strong-viksit-bharat-by-2047/137144722",
+      "summary": "From its 2003 launch as a bid to revive investor confidence, Vibrant Gujarat has evolved into a global forum. In 2024, it welcomed more than 140 countries and outlined projects worth roughly ₹26.33 lakh crore, with 78.3 percent of MoUs materialised or in progress. Its 2027 agenda includes future sectors, participation, startups, MSMEs and workforce readiness.",
+      "publishedAt": "2026-12-29T15:11:30+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T21:15:36+00:00",
+      "industries": [
+        "Services",
+        "Labour"
+      ],
+      "signalTerms": [
+        "investment",
+        "launch",
+        "jobs"
+      ],
+      "triageScore": 45,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f317ae3b8bcaf7ca",
+      "title": "Himachal CM Sukhu disburses ₹6.6 lakh to 222 women under Sukhi Parivar scheme",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/himachal-cm-sukhu-disburses-6-6-lakh-to-222-women-under-sukhi-parivar-scheme/137144650",
+      "summary": "While ₹2.67 lakh was transferred to the beneficiaries in Nadaun, ₹3.99 lakh was credited to the accounts of women beneficiaries in Manali, with each receiving ₹3,000 as combined payouts for December-January, officials said.",
+      "publishedAt": "2026-12-29T15:09:11+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T21:15:36+00:00",
+      "industries": [
+        "Finance",
+        "Government"
+      ],
+      "signalTerms": [
+        "scheme"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "786b645b076974c1",
+      "title": "Hasina wanted to go back home but she was not allowed: MEA",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/hasina-wanted-to-go-back-home-but-she-was-not-allowed-mea/137144475",
+      "summary": "\"Former PM Sheikh Hasina came into India legally at the request of Bangladesh Government on a Bangladesh Air Force aircraft,\" External Affairs Ministry spokesperson Randhir Jaiswal said.",
+      "publishedAt": "2026-12-29T15:02:10+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T21:15:36+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "552334cffa5572cb",
+      "title": "Thrashed those who dared to challenge us, reduced mafias to dust: Adityanath in Azamgarh",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/thrashed-those-who-dared-to-challenge-us-reduced-mafias-to-dust-adityanath-in-azamgarh/137144107",
+      "summary": "Uttar Pradesh, that was once among the most backward states, has today become the country's third-largest economy and is progressing rapidly, he said, asking people of Azamgarh to become partners in building a developed UP and a developed India, Chief Minister Yogi Adityanath said.",
+      "publishedAt": "2026-12-29T14:46:11+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T21:15:36+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
       "id": "3662b42cb14a3646",
       "title": "Customer Service by Authorised Persons – Cross-border Transactions",
       "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx",
@@ -108,6 +249,88 @@
         "export"
       ],
       "triageScore": 99,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "90af765a998f2eb8",
+      "title": "Pitting Adivasis against Vanvaasis work of 'Dimaagi Naxals': Nadda",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/pitting-adivasis-against-vanvaasis-work-of-dimaagi-naxals-nadda/137143890",
+      "summary": "\"After 14 presidents, a tribal got the opportunity to become the President of India during Narendra Modi's time. They (Congress) opposed that too,\" Leader of the House in Rajya Sabha JP Nadda said, alleging that Congress always viewed tribals from the perspective of vote-bank politics.",
+      "publishedAt": "2026-12-29T14:34:52+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T21:15:36+00:00",
+      "industries": [
+        "Finance",
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "245fcf9f0a721b2e",
+      "title": "Allahabad HC stays declaration of results of LT grade teacher post exam over reservation roster",
+      "url": "https://government.economictimes.indiatimes.com/news/education/allahabad-hc-stays-declaration-of-results-of-lt-grade-teacher-post-exam-over-reservation-roster/137143531",
+      "summary": "The court said the UP Education Service Selection Commission (UPSSC) advertised the posts without identifying suitable posts for candidates with disabilities and preparing the mandatory reservation roster.",
+      "publishedAt": "2026-12-29T14:22:51+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T21:15:36+00:00",
+      "industries": [
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "bc825855f4d86e0b",
+      "title": "Delhi govt orders action on complaints of overcharging by auto-rickshaws",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/delhi-govt-orders-action-on-complaints-of-overcharging-by-auto-rickshaws/137143208",
+      "summary": "The Delhi Transport Department's Auto Rickshaw Unit (ARU) has issued an order to give this matter a \"top priority\" and directed all District Transport Officers (DTOs) to promptly act on complaints of overcharging.",
+      "publishedAt": "2026-12-29T14:11:30+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T21:15:36+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "60c6e7adf3753fd9",
+      "title": "CM Khandu launches infrastructure projects worth ₹237 crore in Arunachal's Tali",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/cm-khandu-launches-infrastructure-projects-worth-237-crore-in-arunachals-tali/137142598",
+      "summary": "Arunachal Pradesh Chief Minister Pema Khandu credited local MLA Jikke Tako, former legislators, community leaders, welfare organisations, panchayat representatives and residents for their contributions to the region's development.",
+      "publishedAt": "2026-12-29T13:44:01+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-29T21:15:36+00:00",
+      "industries": [
+        "Finance",
+        "Infrastructure"
+      ],
+      "signalTerms": [
+        "launch"
+      ],
+      "triageScore": 19,
       "reviewStatus": "needs_review",
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
@@ -573,29 +796,6 @@
         "policy"
       ],
       "triageScore": 55,
-      "reviewStatus": "needs_review",
-      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
-    },
-    {
-      "id": "b10430b34f9e5d57",
-      "title": "Reserve Bank of India imposes monetary penalty on Allahabad District Co-operative Bank Ltd., Uttar Pradesh",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
-      "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹5.05 lakh (Rupees Five Lakh Five Thousand only) on Allahabad District Co-operative Bank Ltd., Uttar Pradesh (the bank) for contravention of provisions of Section 26A read with Section 56 of the Banking Regulation Act, 1949 (BR Act) and for non-compliance with certain directions issued by RBI on 'Credit Information Reporting’. This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act and Section 25(1)(iii) read with Section 23(4) of Credit Information Companies (Regulation) Act, 2005. The ",
-      "publishedAt": "2026-12-28T17:35:00+00:00",
-      "publisher": "Reserve Bank of India",
-      "sourceType": "Regulator release",
-      "sourceTier": "primary",
-      "feedName": "RBI press releases",
-      "collectedAt": "2026-12-23T12:36:53+00:00",
-      "industries": [
-        "Finance",
-        "Energy",
-        "Government"
-      ],
-      "signalTerms": [
-        "order"
-      ],
-      "triageScore": 100,
       "reviewStatus": "needs_review",
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
