@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:09:42+00:00",
+  "generatedAt": "2026-12-29T03:01:23+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -11,9 +11,8 @@
     },
     {
       "feed": "PIB India · regional feed",
-      "status": "ok",
-      "itemsRead": 0,
-      "newItems": 0
+      "status": "error",
+      "error": "not well-formed (invalid token): line 8, column 1359"
     },
     {
       "feed": "RBI press releases",
@@ -48,7 +47,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 20
+      "newItems": 3
     },
     {
       "feed": "ET Government · policy",
@@ -88,6 +87,69 @@
     }
   ],
   "items": [
+    {
+      "id": "b90a088f0cb454f5",
+      "title": "What are RBI’s new digital payment protections? Refund deadlines, compensation, customer rights",
+      "url": "https://government.economictimes.indiatimes.com/news/digital-india/what-are-rbis-new-digital-payment-protections-refund-deadlines-compensation-customer-rights/137125851",
+      "summary": "RBI’s consolidated digital payment directions specify refund deadlines, automatic compensation of ₹100 per day for eligible delays, customer rights and grievance redressal obligations for payment providers.",
+      "publishedAt": "2026-12-29T02:35:19+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T03:01:23+00:00",
+      "industries": [
+        "Finance",
+        "AI & Technology"
+      ],
+      "signalTerms": [],
+      "triageScore": 60,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "da40c0a34254bfbb",
+      "title": "Energy law is now at the heart of constitutional governance and national security: Jay Cheema",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/energy-law-is-now-at-the-heart-of-constitutional-governance-and-national-security-jay-cheema/137115124",
+      "summary": "From contractual certainty and regulatory sovereignty to climate accountability and emerging technologies, Jay Cheema examines the legal and institutional foundations of India’s energy transition.",
+      "publishedAt": "2026-12-29T02:16:22+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T03:01:23+00:00",
+      "industries": [
+        "Energy"
+      ],
+      "signalTerms": [
+        "contract"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "a6fb107e0ee0cdb5",
+      "title": "From Good Samaritan Law to road engineering and trauma care: A roadmap for reducing road crash fatalities",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/from-good-samaritan-law-to-road-engineering-and-trauma-care-a-roadmap-for-reducing-road-crash-fatalities/137114845",
+      "summary": "An examination of India's road safety challenges, with insights into systemic reforms, zero fatality districts, institutional coordination, trauma care and evidence-based public policy interventions.",
+      "publishedAt": "2026-12-29T02:14:08+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-29T03:01:23+00:00",
+      "industries": [
+        "Infrastructure",
+        "Government"
+      ],
+      "signalTerms": [
+        "policy"
+      ],
+      "triageScore": 55,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "b10430b34f9e5d57",
       "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 - Innovative Co-operative Urban Bank Limited, New Delhi - Extension of Period",
