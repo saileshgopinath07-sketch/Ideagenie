@@ -1,13 +1,12 @@
 {
-  "generatedAt": "2026-12-29T03:01:23+00:00",
+  "generatedAt": "2026-12-29T12:41:38+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
     {
       "feed": "PIB India · English press releases",
-      "status": "ok",
-      "itemsRead": 0,
-      "newItems": 0
+      "status": "error",
+      "error": "not well-formed (invalid token): line 8, column 1359"
     },
     {
       "feed": "PIB India · regional feed",
@@ -30,7 +29,7 @@
       "feed": "SEBI releases, circulars and orders",
       "status": "ok",
       "itemsRead": 30,
-      "newItems": 0
+      "newItems": 6
     },
     {
       "feed": "Income Tax press releases",
@@ -47,7 +46,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 3
+      "newItems": 15
     },
     {
       "feed": "ET Government · policy",
@@ -87,6 +86,433 @@
     }
   ],
   "items": [
+    {
+      "id": "3662b42cb14a3646",
+      "title": "Customer Service by Authorised Persons – Cross-border Transactions",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx",
+      "summary": "RBI/2026-27/350 A.P. (DIR Series) Circular No. 32 December 29, 2026 To All Authorised Persons Madam / Sir, Customer Service by Authorised Persons – Cross-border Transactions Attention of Authorised Persons (APs) is invited to Regulation 19 of Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026 read with Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Directions, 2025 . 2. In order to promote transparency in Cross-border transactions, the Reserve Bank had issued a Press Release dated December 3, 2026 , stating that it had advised all Authorised Dealer (AD) Category I banks to display on their websites information on charges, document",
+      "publishedAt": "2026-12-29T14:40:00+00:00",
+      "publisher": "Reserve Bank of India",
+      "sourceType": "Regulator notification",
+      "sourceTier": "primary",
+      "feedName": "RBI notifications",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance",
+        "Services",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "order",
+        "import",
+        "export"
+      ],
+      "triageScore": 99,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "22bdb5dfe5c4d863",
+      "title": "General Remittance Advice against: Amesh Surajlal Jaiswal (PAN: AFZPJ0067Q) [Defaulter], in the matter of Market Manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9301 of 2026",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-amesh-surajlal-jaiswal-pan-afzpj0067q-defaulter-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-_106526.html",
+      "summary": "General Remittance Advice against: Amesh Surajlal Jaiswal (PAN: AFZPJ0067Q) [Defaulter], in the matter of Market Manipulation using social media in the scrip of Moksh Ornaments Limited: under Recovery Certificate No. 9301 of 2026",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "96affdd8331ed34a",
+      "title": "General Remittance Advice against: M.L. Nagda (PAN: AAOPN7420K), A.R.Shingewar (PAN: AABPS3329R) and Madangopal Murllidhar Mundhra (PAN: AKBPM2697N), jointly & severally, [Defaulters], in the matter of Liberty Phosphate Limited: under Recovery Certificate No. 3488 of 2021.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-m-l-nagda-pan-aaopn7420k-a-r-shingewar-pan-aabps3329r-and-madangopal-murllidhar-mundhra-pan-akbpm2697n-jointly-and-severally-defaulters-in-the-matter-o-_106524.html",
+      "summary": "General Remittance Advice against: M.L. Nagda (PAN: AAOPN7420K), A.R.Shingewar (PAN: AABPS3329R) and Madangopal Murllidhar Mundhra (PAN: AKBPM2697N), jointly & severally, [Defaulters], in the matter of Liberty Phosphate Limited: under Recovery Certificate No. 3488 of 2021.",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "493f50e618895bf2",
+      "title": "General Remittance Advice against: Phool Chand Bisay (PAN: AIQPB4211L), Vinayak Homes and Real Estate (PAN: AADCV4004B), Jitendra Bisay (PAN: AFZPB2659A) and Yogendra Bisay (PAN: AFQPB2353A), jointly & severally, [Defaulters], in the matter of Vinayak Homes and Real Estate Limited: under Recovery Certificate No. 3166 of 2020",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-phool-chand-bisay-pan-aiqpb4211l-vinayak-homes-and-real-estate-pan-aadcv4004b-jitendra-bisay-pan-afzpb2659a-and-yogendra-bisay-pan-afqpb2353a-jointly-_106522.html",
+      "summary": "General Remittance Advice against: Phool Chand Bisay (PAN: AIQPB4211L), Vinayak Homes and Real Estate (PAN: AADCV4004B), Jitendra Bisay (PAN: AFZPB2659A) and Yogendra Bisay (PAN: AFQPB2353A), jointly & severally, [Defaulters], in the matter of Vinayak Homes and Real Estate Limited: under Recovery Certificate No. 3166 of 2020",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7c5d0eab47a8262b",
+      "title": "General Remittance Advice against: Active Rural Development India Limited (PAN: AAJCA8863D), Dilip Kumar Diwakar (PAN: ABGPD2004E), Polanki Umashankar Rao (PAN: ATYPR9064L), Ganesh Kumar Singh (PAN: BMSPS6948C) and Vandana Saha (PAN: DFDPS3198A), jointly & severally, [Defaulters], in the matter of Active Rural Development Limited: under Recovery Certificate No. 4759 of 2022.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-active-rural-development-india-limited-pan-aajca8863d-dilip-kumar-diwakar-pan-abgpd2004e-polanki-umashankar-rao-pan-atypr9064l-ganesh-kumar-singh-pan-b-_106518.html",
+      "summary": "General Remittance Advice against: Active Rural Development India Limited (PAN: AAJCA8863D), Dilip Kumar Diwakar (PAN: ABGPD2004E), Polanki Umashankar Rao (PAN: ATYPR9064L), Ganesh Kumar Singh (PAN: BMSPS6948C) and Vandana Saha (PAN: DFDPS3198A), jointly & severally, [Defaulters], in the matter of Active Rural Development Limited: under Recovery Certificate No. 4759 of 2022.",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7d09dd2219821737",
+      "title": "SETTLEMENT ORDER IN RESPECT OF IN THE MATTER OF KOTAK INDIA VENTURE FUND II",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-in-the-matter-of-kotak-india-venture-fund-ii_106520.html",
+      "summary": "SETTLEMENT ORDER IN RESPECT OF IN THE MATTER OF KOTAK INDIA VENTURE FUND II",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "590808d4bf4b10d7",
+      "title": "Settlement order in respect of Summary Settlement Applications in the matter of Altacura AI Absolute Return Fund LLP",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-summary-settlement-applications-in-the-matter-of-altacura-ai-absolute-return-fund-llp_106516.html",
+      "summary": "Settlement order in respect of Summary Settlement Applications in the matter of Altacura AI Absolute Return Fund LLP",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [
+        "AI & Technology",
+        "Government"
+      ],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 49,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "2ace1d1fcc9e7320",
+      "title": "India’s electronics exports jump 30% to ₹4.24 lakh crore in FY26",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/indias-electronics-exports-jump-30-to-4-24-lakh-crore-in-fy26/137137896",
+      "summary": "Electronics exports have increased more than threefold from ₹1.17 lakh crore in FY22 to ₹4.24 lakh crore in FY26, while manufacturing output over the same period more than doubled, rising from ₹6.41 lakh crore to ₹13.11 lakh crore.",
+      "publishedAt": "2026-12-29T11:05:42+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [
+        "Manufacturing",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "manufacturing",
+        "export"
+      ],
+      "triageScore": 50,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d43559a143721c44",
+      "title": "Mizoram minister inaugurates ₹25.28 crore football ground in Aizawl",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/mizoram-minister-inaugurates-25-28-crore-football-ground-in-aizawl/137137665",
+      "summary": "Mizoram minister K. Sapdanga opened a ₹25.28 crore football ground in Zemabawk North, Aizawl, on Tuesday. Built through MUDAL, the venue features a 100-by-60-metre pitch and seating for 758 spectators.",
+      "publishedAt": "2026-12-29T11:02:42+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "27179c2754551893",
+      "title": "Aadhaar App crosses 10 crore downloads, marking a new phase in India’s digital public infrastructure",
+      "url": "https://government.economictimes.indiatimes.com/news/digital-india/aadhaar-app-crosses-10-crore-downloads-marking-a-new-phase-in-indias-digital-public-infrastructure/137137443",
+      "summary": "The Aadhaar App’s reported 10 crore downloads signal a shift towards citizen-centric digital identity management, with implications for public service delivery, cybersecurity, privacy and digital inclusion.",
+      "publishedAt": "2026-12-29T10:58:54+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [
+        "AI & Technology",
+        "Government",
+        "Infrastructure"
+      ],
+      "signalTerms": [],
+      "triageScore": 48,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "2903538a0fe599e8",
+      "title": "Bihar CM invites Akal Takht Jathedar to Guru Gobind Singh's 360th Parkash Gurpurab in Patna",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/bihar-cm-invites-akal-takht-jathedar-to-guru-gobind-singhs-360th-parkash-gurpurab-in-patna/137137103",
+      "summary": "Bihar Chief Minister Samrat Choudhary, who is on his visit to poll bound Punjab, offered prayers at the Golden Temple on Tuesday and met Gargajj at the secretariat of Sri Akal Takht Sahib, according to a statement.",
+      "publishedAt": "2026-12-29T10:48:13+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "bc116348b6646795",
+      "title": "Technical issues reported during digital Census 2027 being actively examined, resolved: Govt in LS",
+      "url": "https://government.economictimes.indiatimes.com/news/digital-india/technical-issues-reported-during-digital-census-2027-being-actively-examined-resolved-govt-in-ls/137137052",
+      "summary": "Officials told the Lok Sabha that technical problems affecting Census 2027’s digital enumeration are being addressed. House-listing has concluded nationwide except in Manipur, and population enumeration is complete in northern regions.",
+      "publishedAt": "2026-12-29T10:47:05+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [
+        "AI & Technology",
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "a338c1e93d12402b",
+      "title": "Tamil Nadu CM distributes welfare aid, interacts with artisans, inaugurates infra projects",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/tamil-nadu-cm-distributes-welfare-aid-interacts-with-artisans-inaugurates-infra-projects/137136452",
+      "summary": "During a visit to Ambasamudram, Vijay inaugurated 14 completed projects valued at ₹418.64 crore and launched 44 additional works across Tirunelveli district. He also distributed ₹171.37 crore in welfare assistance to 55,109 people.",
+      "publishedAt": "2026-12-29T10:26:27+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [],
+      "signalTerms": [
+        "launch"
+      ],
+      "triageScore": 7,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3537fc83c64ce7ee",
+      "title": "Rajasthan HC recommends law training for judge over non-compliance with order",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/rajasthan-hc-recommends-law-training-for-judge-over-non-compliance-with-order/137136308",
+      "summary": "In an order dated December 21, Justice Ashok Kumar Jain said the judicial officer's conduct was negligent and reckless, observing that a litigant had been deprived of money deposited in court in 2015 despite a decree in his favour and specific directions from the high court for its release.",
+      "publishedAt": "2026-12-29T10:26:10+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7c57b2302ec952dc",
+      "title": "India advises citizens in Cuba to exercise caution following US strikes",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/india-advises-citizens-in-cuba-to-exercise-caution-following-us-strikes/137135718",
+      "summary": "India urged citizens in Cuba to remain cautious and limit movement after strikes on December 28. The embassy advised Indians to avoid crowds, restrict travel, and follow local authorities’ guidance.",
+      "publishedAt": "2026-12-29T10:16:05+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3c10dc69d7dfea01",
+      "title": "Lucknow-based real estate developer SKYOM Group bags ‘Most Reliable Developer of 2026’ award",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/lucknow-based-real-estate-developer-skyom-group-bags-most-reliable-developer-of-2026-award/137135959",
+      "summary": "Union Minister for Road Transport and Highways Nitin Gadkari presented the award to the company’s director, Akash Singh.",
+      "publishedAt": "2026-12-29T10:08:39+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [
+        "Infrastructure",
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "04fea4fd46cefe56",
+      "title": "Gadkari's two amendment bills referred to standing committee",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/gadkaris-two-amendment-bills-referred-to-standing-committee/137133885",
+      "summary": "The Lok Sabha has sent two proposed bills on highways and motor vehicles to a parliamentary committee for review. Introduced by Minister Nitin Gadkari on Monday, the measures address land acquisition, compensation deadlines, and payment disputes.",
+      "publishedAt": "2026-12-29T08:53:39+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [
+        "Finance",
+        "Infrastructure"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "2f81b1ad3f5209b1",
+      "title": "Uttar Pradesh tops water resources management category at National Water Awards 2025",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/uttar-pradesh-tops-water-resources-management-category-at-national-water-awards-2025/137132808",
+      "summary": "The state attributed the recognition to rainwater harvesting, groundwater recharge, revival of traditional water bodies and technology-led monitoring.",
+      "publishedAt": "2026-12-29T08:16:06+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [
+        "Infrastructure",
+        "AI & Technology"
+      ],
+      "signalTerms": [
+        "technology"
+      ],
+      "triageScore": 67,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "25ae550644def89d",
+      "title": "President Murmu to begin 5-day Odisha visit from Tuesday, to attend varsity events, launch projects",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/president-murmu-to-begin-5-day-odisha-visit-from-tuesday-to-attend-varsity-events-launch-projects/137132444",
+      "summary": "President Droupadi Murmu will spend five days in Odisha, attending university convocations and meeting students across Rourkela, Berhampur, Bhubaneswar and Rairangpur.",
+      "publishedAt": "2026-12-29T07:55:23+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [],
+      "signalTerms": [
+        "launch"
+      ],
+      "triageScore": 7,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "e65e9b5bbd5e863b",
+      "title": "Ministry rules out Sports passport for OCI and PIO card-holders despite AIFF proposal",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/ministry-rules-out-sports-passport-for-oci-and-pio-card-holders-despite-aiff-proposal/137131779",
+      "summary": "The Sports Ministry has rejected the AIFF’s request to allow OCI and PIO cardholders to represent India nationally. After consulting the Home and External Affairs ministries, it kept the citizenship requirement for national-team players.",
+      "publishedAt": "2026-12-29T07:30:26+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [
+        "Logistics",
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3c9b5fa465a63186",
+      "title": "Mahanadi water-sharing talks with Odisha progressing, farmers' interests key: Chhattisgarh CM",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/mahanadi-water-sharing-talks-with-odisha-progressing-farmers-interests-key-chhattisgarh-cm/137131636",
+      "summary": "Sai said Chhattisgarh and Odisha were pursuing Mahanadi water-sharing talks through dialogue, with farmers’ interests in focus. Following Monday’s New Delhi meeting, he reaffirmed confidence in the Mahanadi Water Disputes Tribunal.",
+      "publishedAt": "2026-12-29T07:20:10+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [
+        "Infrastructure",
+        "Agriculture"
+      ],
+      "signalTerms": [],
+      "triageScore": 36,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ec13402c1989bca4",
+      "title": "\"Every single tribal MP completely exposed Congress in Lok Sabha debate\": Kiren Rijiju",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/every-single-tribal-mp-completely-exposed-congress-in-lok-sabha-debate-kiren-rijiju/137129930",
+      "summary": "Union Parliamentary Affairs Minister Kiren Rijiju on Tuesday argued that ruling-party tribal lawmakers exposed the Congress party's record with facts and figures.",
+      "publishedAt": "2026-12-29T06:26:52+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-29T12:41:38+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "b90a088f0cb454f5",
       "title": "What are RBI’s new digital payment protections? Refund deadlines, compensation, customer rights",
@@ -152,19 +578,23 @@
     },
     {
       "id": "b10430b34f9e5d57",
-      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 - Innovative Co-operative Urban Bank Limited, New Delhi - Extension of Period",
+      "title": "Reserve Bank of India imposes monetary penalty on Allahabad District Co-operative Bank Ltd., Uttar Pradesh",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
-      "summary": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Innovative Co-operative Urban Bank Limited, New Delhi vide Directive No. DEL.DOS.EXG_SSM.No.S143/12-10-005/2025-2026 dated July 03, 2025 for a period of 06 months from close of business on July 04, 2025 up to close of business on January 04, 2026, which was last extended vide Directive No. DOR.MON.D-40/12.28.123/2026-27 dated September 28, 2026. The Reserve Bank of India is satisfied that in the public interest, it is necessary to further extend the period of operation of the Directive beyond close of business on January 04, 2027. 2. Accordingly, the Reserve Bank of India",
-      "publishedAt": "2026-12-28T15:55:00+00:00",
+      "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹5.05 lakh (Rupees Five Lakh Five Thousand only) on Allahabad District Co-operative Bank Ltd., Uttar Pradesh (the bank) for contravention of provisions of Section 26A read with Section 56 of the Banking Regulation Act, 1949 (BR Act) and for non-compliance with certain directions issued by RBI on 'Credit Information Reporting’. This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act and Section 25(1)(iii) read with Section 23(4) of Credit Information Companies (Regulation) Act, 2005. The ",
+      "publishedAt": "2026-12-28T17:35:00+00:00",
       "publisher": "Reserve Bank of India",
       "sourceType": "Regulator release",
       "sourceTier": "primary",
       "feedName": "RBI press releases",
       "collectedAt": "2026-12-23T12:36:53+00:00",
       "industries": [
-        "Finance"
+        "Finance",
+        "Energy",
+        "Government"
       ],
-      "signalTerms": [],
+      "signalTerms": [
+        "order"
+      ],
       "triageScore": 100,
       "reviewStatus": "needs_review",
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
@@ -3138,26 +3568,6 @@
       ],
       "signalTerms": [],
       "triageScore": 36,
-      "reviewStatus": "needs_review",
-      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
-    },
-    {
-      "id": "3662b42cb14a3646",
-      "title": "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx",
-      "summary": "RBI/DOR/2026-27/343 DOR.HGG.GOV.No.287/29.67.001/2026-27 December 22, 2026 Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026 The Reserve Bank had issued Reserve Bank of India (Regional Rural Banks - Governance) Directions, 2025 on November 28, 2025 . 2. At present, the regulatory instructions with respect to control functions viz. risk management, compliance and internal audit are contained in various directions. With a view to strengthening the governance framework for these functions and ensuring greater clarity, consistency and harmonisation in the instructions pertaining to these functions, it has been decided to review and consolidate them under these ",
-      "publishedAt": "2026-12-22T15:35:00+00:00",
-      "publisher": "Reserve Bank of India",
-      "sourceType": "Regulator notification",
-      "sourceTier": "primary",
-      "feedName": "RBI notifications",
-      "collectedAt": "2026-12-23T12:36:53+00:00",
-      "industries": [
-        "Finance",
-        "Government"
-      ],
-      "signalTerms": [],
-      "triageScore": 100,
       "reviewStatus": "needs_review",
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
