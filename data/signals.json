@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:56:55+00:00",
+  "generatedAt": "2026-12-30T23:31:41+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -31,7 +31,7 @@
       "feed": "SEBI releases, circulars and orders",
       "status": "ok",
       "itemsRead": 30,
-      "newItems": 3
+      "newItems": 6
     },
     {
       "feed": "Income Tax press releases",
@@ -48,7 +48,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 14
+      "newItems": 9
     },
     {
       "feed": "ET Government · policy",
@@ -88,6 +88,307 @@
     }
   ],
   "items": [
+    {
+      "id": "35c9ea4eb02c342e",
+      "title": "SEBI Order for Compliance - Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106549.html",
+      "summary": "SEBI Order for Compliance - Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-30T23:31:41+00:00",
+      "industries": [
+        "Finance",
+        "Government"
+      ],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 49,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b5c445af707772a8",
+      "title": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html",
+      "summary": "SEBI Order for Compliance - Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-30T23:31:41+00:00",
+      "industries": [
+        "Finance",
+        "Government"
+      ],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 49,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f553db49e3bdd418",
+      "title": "Order in Respect of Wealth Factor Proprietor Mr. Snehil Sharma",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-wealth-factor-proprietor-mr-snehil-sharma_106538.html",
+      "summary": "Order in Respect of Wealth Factor Proprietor Mr. Snehil Sharma",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-30T23:31:41+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7d577216ea099171",
+      "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 2019 [Last amended on December 29, 2026]",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-regulations-2019-last-amended-on-december-29-2026-_106543.html",
+      "summary": "Securities and Exchange Board of India (Foreign Portfolio Investors) Regulations, 2019 [Last amended on December 29, 2026]",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-30T23:31:41+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 42,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "246c187940420ed6",
+      "title": "Notice of Attachment of Demat Accounts and Mutual Fund Folios issued against Naresh Mitta (PAN:AOVPM1682H) under RC No. 9332 of 2026 drawn in the matter of Shares Bazaar Pvt Ltd.- Research Analyst",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-accounts-and-mutual-fund-folios-issued-against-naresh-mitta-pan-aovpm1682h-under-rc-no-9332-of-2026-drawn-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106542.html",
+      "summary": "Notice of Attachment of Demat Accounts and Mutual Fund Folios issued against Naresh Mitta (PAN:AOVPM1682H) under RC No. 9332 of 2026 drawn in the matter of Shares Bazaar Pvt Ltd.- Research Analyst",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-30T23:31:41+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "938e1f1ce198e3d6",
+      "title": "Notice of Attachment of Bank Accounts issued against Naresh Mitta (PAN:AOVPM1682H) under RC No. 9332 of 2026 drawn in the matter of Shares Bazaar Pvt Ltd.- Research Analyst",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-issued-against-naresh-mitta-pan-aovpm1682h-under-rc-no-9332-of-2026-drawn-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106540.html",
+      "summary": "Notice of Attachment of Bank Accounts issued against Naresh Mitta (PAN:AOVPM1682H) under RC No. 9332 of 2026 drawn in the matter of Shares Bazaar Pvt Ltd.- Research Analyst",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-30T23:31:41+00:00",
+      "industries": [
+        "Finance"
+      ],
+      "signalTerms": [],
+      "triageScore": 42,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d14e4af056d727d7",
+      "title": "Jaishankar likely to visit Israel in January",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/jaishankar-likely-to-visit-israel-in-january/137175213",
+      "summary": "As the new Israeli government works toward the \"renewal and deepening\" of its diplomatic relations around the world, several high-level visits are planned for the coming month, the Israeli foreign ministry said in a statement on Wednesday.",
+      "publishedAt": "2026-12-30T15:11:26+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T23:31:41+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "15af6f0b4ca47647",
+      "title": "Maharashtra to begin Census 2027 enumeration from January 25; 40 questions to be asked",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/maharashtra-to-begin-census-2027-enumeration-from-january-25-40-questions-to-be-asked/137175006",
+      "summary": "The house-to-house enumeration will continue till February 28, while the reference date for the population census is midnight of March 1, 2027, a state government release said.",
+      "publishedAt": "2026-12-30T15:04:35+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T23:31:41+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ed523e490f7d742d",
+      "title": "PM Modi to disburse ₹3,900 crore incentives under PM-VBRY on January 2",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/pm-modi-to-disburse-3900-crore-incentives-under-pm-vbry-on-january-2/137174714",
+      "summary": "More than 16 lakh first-time employees and over 1 lakh employers will benefit, and these employers have created more than 47 lakh jobs, said Union Labour & Employment Minister Mansukh Mandaviya in a media briefing on Wednesday.",
+      "publishedAt": "2026-12-30T14:58:13+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T23:31:41+00:00",
+      "industries": [
+        "Labour",
+        "Government"
+      ],
+      "signalTerms": [
+        "incentive",
+        "jobs"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "39c73d7f43d0e42d",
+      "title": "Parliament's winter session ends; Rijiju accuses Congress of abandoning parliamentary democracy",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/parliaments-winter-session-ends-rijiju-accuses-congress-of-abandoning-parliamentary-democracy/137174443",
+      "summary": "The Lok Sabha and the Rajya Sabha were adjourned sine die (for an indefinite period) after seven sittings each. While the Lower House functioned for around 52 hours and passed seven bills, the Upper House transacted business for around 42 hours and passed eight bills.",
+      "publishedAt": "2026-12-30T14:45:17+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T23:31:41+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "5cc2bb5386c6773f",
+      "title": "Nadda announces patient attendant facilities across all AIIMS, institutes of national importance",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/nadda-announces-patient-attendant-facilities-across-all-aiims-institutes-of-national-importance/137174233",
+      "summary": "Union Health Minister J P Nadda noted that providing accommodation and food for patient attendants would allow them to stay close to their family members during treatment, thereby supporting their care.",
+      "publishedAt": "2026-12-30T14:34:33+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-30T23:31:41+00:00",
+      "industries": [
+        "Logistics",
+        "Healthcare"
+      ],
+      "signalTerms": [
+        "import"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "cda21ad2378f03b5",
+      "title": "Calcutta HC forms medical team to examine post-mortem report of Nadia truck driver",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/calcutta-hc-forms-medical-team-to-examine-post-mortem-report-of-nadia-truck-driver/137173828",
+      "summary": "The team will comprise the heads of the departments of forensic medicine at three state-run hospitals -- SSKM, NRS and Calcutta Medical College.",
+      "publishedAt": "2026-12-30T14:22:11+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T23:31:41+00:00",
+      "industries": [
+        "Healthcare",
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "bc08a291754a2611",
+      "title": "Electronics component scheme to generate ₹5.73 lakh crore in production, create over 81,700 jobs: Jitin Prasada",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/electronics-component-scheme-to-generate-5-73-lakh-crore-in-production-create-over-81700-jobs-jitin-prasada/137175431",
+      "summary": "In a written reply, Minister of State for Electronics and Information Technology Jitin Prasada said the scheme had received strong industry participation, with the government expanding its financial outlay to ₹40,000 crore from the earlier ₹22,919 crore in the Union Budget 2026-27.",
+      "publishedAt": "2026-12-30T14:17:25+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-30T23:31:41+00:00",
+      "industries": [
+        "Manufacturing",
+        "Government",
+        "AI & Technology"
+      ],
+      "signalTerms": [
+        "scheme",
+        "technology",
+        "jobs"
+      ],
+      "triageScore": 69,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "4f20daf23d1443cd",
+      "title": "17,000 non-AC coaches planned, Amrit Bharat Express to make long-distance travel affordable, says Vaishnaw",
+      "url": "https://government.economictimes.indiatimes.com/news/smart-infra/17000-non-ac-coaches-planned-amrit-bharat-express-to-make-long-distance-travel-affordable-says-vaishnaw/137172598",
+      "summary": "Railway Minister Ashwini Vaishnaw reiterates focus on poor and middle-class families, says passengers can travel 1,000 km for ₹450–500 aboard Amrit Bharat Express.",
+      "publishedAt": "2026-12-30T13:30:32+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and infrastructure news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · smart infrastructure",
+      "collectedAt": "2026-12-30T23:31:41+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "904713b663866c7e",
+      "title": "Rajasthan exports nearly double to ₹1 lakh crore in FY26 from FY20",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/rajasthan-exports-nearly-double-to-1-lakh-crore-in-fy26-from-fy20/137170184",
+      "summary": "CM Bhajan Lal Sharma says India's recent free trade agreements will open up new international market opportunities for the state's exporters across sectors.",
+      "publishedAt": "2026-12-30T12:16:30+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T23:31:41+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [
+        "export"
+      ],
+      "triageScore": 43,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "3a689a93df1b6eaa",
       "title": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
@@ -152,9 +453,9 @@
       "summary": "Four proposals are currently under consideration, while the IN-SPACe Venture Capital Fund has committed nearly ₹120 crore to two domestic space startups, Union Minister Jitendra Singh informed Lok Sabha.",
       "publishedAt": "2026-12-30T11:45:00+00:00",
       "publisher": "ET Government",
-      "sourceType": "Business and policy news",
+      "sourceType": "Business and technology news",
       "sourceTier": "secondary",
-      "feedName": "ET Government · recent stories",
+      "feedName": "ET Government · technology",
       "collectedAt": "2026-12-30T11:56:55+00:00",
       "industries": [
         "Government",
