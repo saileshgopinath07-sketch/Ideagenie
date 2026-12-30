@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:44:38+00:00",
+  "generatedAt": "2026-12-30T11:56:55+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -31,7 +31,7 @@
       "feed": "SEBI releases, circulars and orders",
       "status": "ok",
       "itemsRead": 30,
-      "newItems": 0
+      "newItems": 3
     },
     {
       "feed": "Income Tax press releases",
@@ -48,7 +48,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 1
+      "newItems": 14
     },
     {
       "feed": "ET Government · policy",
@@ -89,6 +89,346 @@
   ],
   "items": [
     {
+      "id": "3a689a93df1b6eaa",
+      "title": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html",
+      "summary": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 42,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d71ac782d25556cf",
+      "title": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-foreign-portfolio-investors-second-amendment-regulations-2026_106533.html",
+      "summary": "Securities and Exchange Board of India (Foreign Portfolio Investors) (Second Amendment) Regulations, 2026",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 42,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "c7777084072e7aa8",
+      "title": "Securities and Exchange Board of India (Employees' Service) Regulations, 2001 [Last amended on December 29, 2026]",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-regulations-2001-last-amended-on-december-29-2026-_106530.html",
+      "summary": "Securities and Exchange Board of India (Employees' Service) Regulations, 2001 [Last amended on December 29, 2026]",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 42,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "c64aeadc73e1f36c",
+      "title": "India approves 10 of 22 FDI proposals in space sector since 2024 policy liberalisation",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/india-approves-10-of-22-fdi-proposals-in-space-sector-since-2024-policy-liberalisation/137169482",
+      "summary": "Four proposals are currently under consideration, while the IN-SPACe Venture Capital Fund has committed nearly ₹120 crore to two domestic space startups, Union Minister Jitendra Singh informed Lok Sabha.",
+      "publishedAt": "2026-12-30T11:45:00+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [
+        "Government",
+        "Services"
+      ],
+      "signalTerms": [
+        "policy"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8440e383e25e2997",
+      "title": "Governor Parnaik calls for greater use of AI in governance, better digital connectivity in Arunachal",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/governor-parnaik-calls-for-greater-use-of-ai-in-governance-better-digital-connectivity-in-arunachal/137167714",
+      "summary": "Governor Parnaik urged departments to use AI and geospatial technology for better governance and public services, while expanding internet access in remote villages and securely linking databases.",
+      "publishedAt": "2026-12-30T10:57:49+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [
+        "AI & Technology",
+        "Services"
+      ],
+      "signalTerms": [
+        "technology"
+      ],
+      "triageScore": 55,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3caef80f526e7363",
+      "title": "No attempt to shield Ajith Kumar: CM Satheesan",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/no-attempt-to-shield-ajith-kumar-cm-satheesan/137166254",
+      "summary": "Kerala Chief Minister Satheesan rejected claims that his government showed favour to ADGP M R Ajith Kumar. He said a service-rules review committee had advised revoking Kumar’s suspension, but officials acted only after 51 days, following legal scrutiny and a further SIT report.",
+      "publishedAt": "2026-12-30T10:06:13+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [
+        "Government",
+        "Logistics",
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "c1a329688ece53ec",
+      "title": "West Bengal to introduce 'One Class, One Teacher' system in primary schools from next session",
+      "url": "https://government.economictimes.indiatimes.com/news/education/west-bengal-to-introduce-one-class-one-teacher-system-in-primary-schools-from-next-session/137165965",
+      "summary": "Under the system, one teacher will teach all subjects, manage classroom activities and monitor learning outcomes of students in a particular class for the entire academic year.",
+      "publishedAt": "2026-12-30T10:01:55+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "c3bb72b429947fb1",
+      "title": "'We have to co-exist, learn to forgive': Manipur's ex-CM Biren Singh on ethnic conflict",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/we-have-to-co-exist-learn-to-forgive-manipurs-ex-cm-biren-singh-on-ethnic-conflict/137165805",
+      "summary": "More than 300 people have been killed and thousands rendered homeless in ethnic violence between Imphal Valley-based Meiteis and adjoining hills-based Kukis in the state since May 3, 2023.",
+      "publishedAt": "2026-12-30T09:49:41+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "afde8d6a0c9356a7",
+      "title": "RoDTEP, RoSCTL export benefits set to expire on December 31, government yet to decide",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/rodtep-rosctl-export-benefits-set-to-expire-on-december-31-government-yet-to-decide/137164916",
+      "summary": "Ministries are weighing whether to replace RoDTEP and RoSCTL with separate schemes or combine them. Extended through December 2026, both refund unreimbursed taxes and levies on exports.",
+      "publishedAt": "2026-12-30T09:25:44+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [
+        "Government",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "export",
+        "scheme"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "c0f3afa0fc80808c",
+      "title": "Maharashtra makes online application must for educational institutions seeking minority status",
+      "url": "https://government.economictimes.indiatimes.com/news/education/maharashtra-makes-online-application-must-for-educational-institutions-seeking-minority-status/137162980",
+      "summary": "Maharashtra has tightened its process for granting religious and linguistic minority status to institutions. Applicants must apply through Aaple Sarkar, pay ₹10,000, and submit certified trust records and domicile documents.",
+      "publishedAt": "2026-12-30T07:56:18+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [
+        "grant"
+      ],
+      "triageScore": 43,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "5214ae2fe236b459",
+      "title": "Akhilesh joins LS speaker's customary tea after Rijiju's invitation; Rahul, Priyanka stay away",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/akhilesh-joins-ls-speakers-customary-tea-after-rijijus-invitation-rahul-priyanka-stay-away/137162925",
+      "summary": "After Parliament adjourned sine die, leaders from the NCPI, NCP-SCP and other parties attended Speaker Om Birla’s customary tea gathering. Sudip Bandyopadhyay, Shatabdi Roy and Supriya Sule were among those present.",
+      "publishedAt": "2026-12-30T07:52:09+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "712278d458fa8906",
+      "title": "Atal Pension Yojana crosses 10 crore enrolments, adds 1 crore subscribers at record pace in FY27",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/atal-pension-yojana-crosses-10-crore-enrolments-adds-1-crore-subscribers-at-record-pace-in-fy27/137162310",
+      "summary": "Atal Pension Yojana (APY) has crossed 10 crore gross enrolments, with the government recording its fastest-ever addition of one crore subscribers in a financial year since the scheme's launch, the Ministry of Finance said on Tuesday.",
+      "publishedAt": "2026-12-30T07:28:36+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [
+        "Government",
+        "Finance"
+      ],
+      "signalTerms": [
+        "launch",
+        "scheme"
+      ],
+      "triageScore": 50,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "9f0732fef8a6ac99",
+      "title": "Satheesan vows to make Sivagiri Keralam's largest pilgrimage centre",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/satheesan-vows-to-make-sivagiri-keralams-largest-pilgrimage-centre/137162089",
+      "summary": "Kerala Chief Minister V D Satheesan pledged support for developing Sivagiri into Keralam’s pilgrimage centre. He promised to complete unfinished projects, including the Sivagiri canal, which requires ₹120 crore more.",
+      "publishedAt": "2026-12-30T07:18:38+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "fa39a257bbd96030",
+      "title": "Govt preparing guidelines for ₹2,814 cr scheme to promote critical mineral processing: Reddy",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/govt-preparing-guidelines-for-2814-cr-scheme-to-promote-critical-mineral-processing-reddy/137161948",
+      "summary": "The government is drafting guidelines for a ₹2,814 crore, five-year programme to support critical mineral processing, proposing two lithium and two nickel plants.",
+      "publishedAt": "2026-12-30T07:13:08+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [
+        "Government",
+        "Logistics",
+        "Manufacturing"
+      ],
+      "signalTerms": [
+        "plant",
+        "scheme"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "32191af6e49f5ccb",
+      "title": "PM Modi lauds Union ministers, BJP MPs for their speeches in Parliament on tribal issues",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/pm-modi-lauds-union-ministers-bjp-mps-for-their-speeches-in-parliament-on-tribal-issues/137160148",
+      "summary": "Prime Minister Narendra Modi commended BJP ministers and MPs for their Parliament speeches on tribal issues, saying they outlined welfare measures, community aspirations, contributions and needs.",
+      "publishedAt": "2026-12-30T06:06:57+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "44722e5bb7ec7c4c",
+      "title": "Yogi visits Kashi Vishwanath, Kalbhairav temples during two-day Varanasi trip",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/yogi-visits-kashi-vishwanath-kalbhairav-temples-during-two-day-varanasi-trip/137158576",
+      "summary": "During a two-day visit to Varanasi, Yogi Adityanath offered prayers at Baba Kalbhairav temple before visiting Shri Kashi Vishwanath Dham. He performed rituals and abhishek in the sanctum as Vedic mantras were chanted.",
+      "publishedAt": "2026-12-30T04:52:04+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8376178bc87caf6b",
+      "title": "Parliament passes Railways Amendment Bill; no question of privatisation, asserts Vaishnaw",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/parliament-passes-railways-amendment-bill-no-question-of-privatisation-asserts-vaishnaw/137158412",
+      "summary": "Parliament passed the 2026 Railways Amendment Bill after approval in both Houses, despite opposition calls for committee scrutiny. Vaishnaw defended the notified provisions as support for rail technology, rejecting claims of privatisation.",
+      "publishedAt": "2026-12-30T04:44:58+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T11:56:55+00:00",
+      "industries": [
+        "AI & Technology",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "approval",
+        "technology"
+      ],
+      "triageScore": 26,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
       "id": "9638e9b5f41950ad",
       "title": "Guatemala–India ties at 55: Ambassador Omar Castañeda Solares on the next phase of cooperation",
       "url": "https://government.economictimes.indiatimes.com/news/governance/guatemalaindia-ties-at-55-ambassador-omar-castaeda-solares-on-the-next-phase-of-cooperation/137148624",
@@ -128,10 +468,10 @@
     },
     {
       "id": "b10430b34f9e5d57",
-      "title": "RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026",
+      "title": "RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
-      "summary": "Under Section O.3, Chapter IV of the Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Directions, 2025 , Nominated banks are authorized to function as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX). 2. In light of the International Financial Services Centre Authority’s (IFSCA) recent directive dated October 26, 2026, reviewing the SCC framework, the Reserve Bank has issued the following Amendment. Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 . (Brij Raj) Chief General Manager Press Release: 2026-2027/1796",
-      "publishedAt": "2026-12-29T16:00:00+00:00",
+      "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹35 lakh (Rupees Thirty five lakh only) on The Belagavi District Central Co-operative Bank Ltd., Karnataka (the bank) for contravention of provisions of Section 20 read with Section 56 of the Banking Regulation Act, 1949 (BR Act) and non-compliance with certain directions issued by RBI on ‘Exposure to Commercial Real Estate’. This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act. The statutory inspection of the bank was conducted by National Bank for Agriculture and Rural Development (",
+      "publishedAt": "2026-12-29T18:50:00+00:00",
       "publisher": "Reserve Bank of India",
       "sourceType": "Regulator release",
       "sourceTier": "primary",
@@ -139,9 +479,12 @@
       "collectedAt": "2026-12-23T12:36:53+00:00",
       "industries": [
         "Finance",
-        "Services"
+        "Agriculture",
+        "Energy"
       ],
-      "signalTerms": [],
+      "signalTerms": [
+        "order"
+      ],
       "triageScore": 100,
       "reviewStatus": "needs_review",
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
