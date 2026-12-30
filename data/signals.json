@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:15:36+00:00",
+  "generatedAt": "2026-12-30T02:44:38+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -31,7 +31,7 @@
       "feed": "SEBI releases, circulars and orders",
       "status": "ok",
       "itemsRead": 30,
-      "newItems": 1
+      "newItems": 0
     },
     {
       "feed": "Income Tax press releases",
@@ -48,7 +48,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 9
+      "newItems": 1
     },
     {
       "feed": "ET Government · policy",
@@ -88,6 +88,27 @@
     }
   ],
   "items": [
+    {
+      "id": "9638e9b5f41950ad",
+      "title": "Guatemala–India ties at 55: Ambassador Omar Castañeda Solares on the next phase of cooperation",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/guatemalaindia-ties-at-55-ambassador-omar-castaeda-solares-on-the-next-phase-of-cooperation/137148624",
+      "summary": "Ambassador Omar Lisandro Castañeda Solares discusses Guatemala’s nearshoring strategy, proposed trade and investment agreements, technological cooperation and India’s growing engagement with Central America.",
+      "publishedAt": "2026-12-30T02:27:44+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-30T02:44:38+00:00",
+      "industries": [
+        "Energy"
+      ],
+      "signalTerms": [
+        "investment"
+      ],
+      "triageScore": 31,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "a107b751d4a90904",
       "title": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
