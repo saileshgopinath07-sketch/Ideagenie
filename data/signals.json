@@ -1,19 +1,17 @@
 {
-  "generatedAt": "2026-12-31T01:06:06+00:00",
+  "generatedAt": "2026-12-31T09:31:07+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
     {
       "feed": "PIB India · English press releases",
-      "status": "ok",
-      "itemsRead": 0,
-      "newItems": 0
+      "status": "error",
+      "error": "not well-formed (invalid token): line 8, column 1359"
     },
     {
       "feed": "PIB India · regional feed",
-      "status": "ok",
-      "itemsRead": 0,
-      "newItems": 0
+      "status": "error",
+      "error": "not well-formed (invalid token): line 8, column 1359"
     },
     {
       "feed": "RBI press releases",
@@ -31,7 +29,7 @@
       "feed": "SEBI releases, circulars and orders",
       "status": "ok",
       "itemsRead": 30,
-      "newItems": 0
+      "newItems": 6
     },
     {
       "feed": "Income Tax press releases",
@@ -48,7 +46,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 0
+      "newItems": 10
     },
     {
       "feed": "ET Government · policy",
@@ -88,6 +86,314 @@
     }
   ],
   "items": [
+    {
+      "id": "d3d157fde2a68426",
+      "title": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html",
+      "summary": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T09:31:07+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "740309f83d40bbcd",
+      "title": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-fourth-amendment-regulations-2026_106562.html",
+      "summary": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T09:31:07+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "558856e3d4328a1d",
+      "title": "Securities and Exchange Board of India (Alternative Investment Funds) (Fourth Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-alternative-investment-funds-fourth-amendment-regulations-2026_106555.html",
+      "summary": "Securities and Exchange Board of India (Alternative Investment Funds) (Fourth Amendment) Regulations, 2026",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T09:31:07+00:00",
+      "industries": [],
+      "signalTerms": [
+        "investment"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8bb8905071a48c91",
+      "title": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
+      "summary": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T09:31:07+00:00",
+      "industries": [],
+      "signalTerms": [
+        "contract"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ea77002f4d1e52d6",
+      "title": "Securities and Exchange Board of India (Custodian) (Second Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-custodian-second-amendment-regulations-2026_106551.html",
+      "summary": "Securities and Exchange Board of India (Custodian) (Second Amendment) Regulations, 2026",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T09:31:07+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "e9ebed159e0f237e",
+      "title": "Securities and Exchange Board of India (Depositories and Participants) (Amendment) Regulations, 2026​",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-depositories-and-participants-amendment-regulations-2026-_106550.html",
+      "summary": "Securities and Exchange Board of India (Depositories and Participants) (Amendment) Regulations, 2026​",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T09:31:07+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "2925cd5d9f86dbe5",
+      "title": "Centre sanctions ₹131 crore for Sivagiri development: Union Minister Shekhawat",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/centre-sanctions-131-crore-for-sivagiri-development-union-minister-shekhawat/137194233",
+      "summary": "The Centre approved Rs 90 crore for Sivagiri projects and Rs 41 crore for infrastructure. At the pilgrimage’s 94th edition, Minister Gajendra Singh Shekhawat announced the allocations and unveiled a stamp commemorating Mahatma Gandhi’s 1925 meeting with Sree Narayana Guru.",
+      "publishedAt": "2026-12-31T08:51:48+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-31T09:31:07+00:00",
+      "industries": [
+        "Infrastructure"
+      ],
+      "signalTerms": [
+        "approved"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "50e0841a820e2e38",
+      "title": "Former SC judge Satish Chandra Sharma takes charge as head of Delimitation Commission",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/former-sc-judge-satish-chandra-sharma-takes-charge-as-head-of-delimitation-commission/137193576",
+      "summary": "Retired Supreme Court judge Satish Chandra Sharma assumed charge as chairperson of the Delimitation Commission at Nirvachan Sadan on Thursday, with Chief Election Commissioner Gyanesh Kumar in attendance.",
+      "publishedAt": "2026-12-31T08:32:56+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-31T09:31:07+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "84c8a4f7cf0a6b30",
+      "title": "Serving CEC on delimitation panel has been norm since Independence: Govt sources",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/serving-cec-on-delimitation-panel-has-been-norm-since-independence-govt-sources/137192016",
+      "summary": "Government sources said chief election commissioners have served on all three nationwide delimitation commissions formed since Independence.",
+      "publishedAt": "2026-12-31T07:22:36+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-31T09:31:07+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3a490d7cb948598d",
+      "title": "The efficiency-first economy is running on depleted reserves—and taxpayers are left carrying the risk",
+      "url": "https://government.economictimes.indiatimes.com/blog/the-efficiency-first-economy-is-running-on-depleted-reservesand-taxpayers-are-left-carrying-the-risk/137191163",
+      "summary": "Governments should treat resilience as an economic priority: supply shocks reveal vulnerabilities that efficiency can conceal. Although global growth has endured conflict, depleted inventories and shrinking fiscal capacity leave countries exposed.",
+      "publishedAt": "2026-12-31T06:55:14+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-31T09:31:07+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [
+        "capacity"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "af2ba68ea9e4246d",
+      "title": "Allahabad HC directs UP govt to implement reservation order for MBBS admissions in four medical colleges",
+      "url": "https://government.economictimes.indiatimes.com/news/education/allahabad-hc-directs-up-govt-to-implement-reservation-order-for-mbbs-admissions-in-four-medical-colleges/137189739",
+      "summary": "The Allahabad High Court directed Uttar Pradesh to implement its ruling on MBBS reservations at four government medical colleges.",
+      "publishedAt": "2026-12-31T05:58:30+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-31T09:31:07+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "5008b512dcd82a55",
+      "title": "India highlights seafarer safety, Global South concerns at UN in 2026",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/india-highlights-seafarer-safety-global-south-concerns-at-un-in-2026/137189272",
+      "summary": "India’s 2026 Security Council campaign stressed Global South representation, multilateral reform and peacekeeping. Attacks killed 20 Indian seafarers in West Asia and the Black Sea, prompting calls for safe navigation.",
+      "publishedAt": "2026-12-31T05:37:12+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-31T09:31:07+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "86871706e456d566",
+      "title": "Chhattisgarh cabinet approves proposed Mahanadi river water sharing agreement with Odisha",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/chhattisgarh-cabinet-approves-proposed-mahanadi-river-water-sharing-agreement-with-odisha/137188671",
+      "summary": "After talks between state chief ministers chaired by Union Home Minister Amit Shah on December 28, the documents will go to the Mahanadi tribunal in an affidavit filed by Chhattisgarh’s chief secretary.",
+      "publishedAt": "2026-12-31T05:12:33+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-31T09:31:07+00:00",
+      "industries": [
+        "Infrastructure"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "5aa9c09a1a78c6a0",
+      "title": "Private capex showing signs of revival, envisaged spends jump to ₹3.2 lakh cr in FY27: RBI",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/private-capex-showing-signs-of-revival-envisaged-spends-jump-to-3-2-lakh-cr-in-fy27-rbi/137188504",
+      "summary": "The RBI reported signs of revival in private investment, while gross fixed capital formation grew in Q2. Manufacturing capacity utilisation reached 76.3 per cent in Q1 FY27, up from 75.2 per cent in March.",
+      "publishedAt": "2026-12-31T04:59:19+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-31T09:31:07+00:00",
+      "industries": [
+        "Finance",
+        "Logistics",
+        "Manufacturing"
+      ],
+      "signalTerms": [
+        "investment",
+        "capacity",
+        "manufacturing"
+      ],
+      "triageScore": 45,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "1c89455b17ba3825",
+      "title": "Govt forms Delimitation Commission to redraw constituencies for implementing women's quota in 2029",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/govt-forms-delimitation-commission-to-redraw-constituencies-for-implementing-womens-quota-in-2029/137187069",
+      "summary": "The government formed a Delimitation Commission on December 30, 2026, with retired judge Satish Chandra Sharma as chair. Gyanesh Kumar and state election commissioners will join as ex-officio members.",
+      "publishedAt": "2026-12-31T04:54:01+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-31T09:31:07+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "59b86ee852b5d0b2",
+      "title": "From bullet trains to Hyperloop: How the Railways Amendment Bill could reshape Indian transport",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/from-bullet-trains-to-hyperloop-how-the-railways-amendment-bill-could-reshape-indian-transport/137174153",
+      "summary": "The Railways Amendment Bill 2026 seeks to modernise railway governance, enable emerging transport technologies, attract private investment and integrate infrastructure expansion with urban development.",
+      "publishedAt": "2026-12-31T02:15:11+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-31T09:31:07+00:00",
+      "industries": [
+        "Infrastructure",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "investment",
+        "expansion"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "35c9ea4eb02c342e",
       "title": "SEBI Order for Compliance - Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
@@ -348,6 +654,25 @@
         "jobs"
       ],
       "triageScore": 69,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b10430b34f9e5d57",
+      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
+      "summary": "T-Bill 91-Day 182-Day 364-Day I. Total Face Value Notified ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore II. Cut-off Price (₹) and Implicit Yield at Cut-Off Price 98.5051 (YTM: 6.0870%) 96.8049 (YTM: 6.6192%) 93.7292 (YTM: 6.7087%) III. Total Face Value Accepted ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1808",
+      "publishedAt": "2026-12-30T14:00:00+00:00",
+      "publisher": "Reserve Bank of India",
+      "sourceType": "Regulator release",
+      "sourceTier": "primary",
+      "feedName": "RBI press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 30,
       "reviewStatus": "needs_review",
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
@@ -768,24 +1093,21 @@
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
     {
-      "id": "b10430b34f9e5d57",
-      "title": "RBI imposes monetary penalty on The Belagavi District Central Co-operative Bank Ltd., Karnataka",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
-      "summary": "The Reserve Bank of India (RBI) has, by an order dated December 24, 2026, imposed a monetary penalty of ₹35 lakh (Rupees Thirty five lakh only) on The Belagavi District Central Co-operative Bank Ltd., Karnataka (the bank) for contravention of provisions of Section 20 read with Section 56 of the Banking Regulation Act, 1949 (BR Act) and non-compliance with certain directions issued by RBI on ‘Exposure to Commercial Real Estate’. This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the BR Act. The statutory inspection of the bank was conducted by National Bank for Agriculture and Rural Development (",
-      "publishedAt": "2026-12-29T18:50:00+00:00",
+      "id": "3662b42cb14a3646",
+      "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx",
+      "summary": "RBI/DOR/2026-27/351 DOR.RAUG.AUT.REC.No.294/24.01.041/2026-27 December 29, 2026 Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 Reserve Bank has issued Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Directions, 2025 (hereinafter referred to as the ‘Directions’ which allows banks to operate as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX). Pursuant to circular IFSCA-PMTS/10/2023-Precious Metals/2026/7 dated October 27, 2026, issued by International Financial Services Centres Authority (IFSCA) reviewing the SCC framework for trading on IIBX, the extant Directions hav",
+      "publishedAt": "2026-12-29T16:00:00+00:00",
       "publisher": "Reserve Bank of India",
-      "sourceType": "Regulator release",
+      "sourceType": "Regulator notification",
       "sourceTier": "primary",
-      "feedName": "RBI press releases",
+      "feedName": "RBI notifications",
       "collectedAt": "2026-12-23T12:36:53+00:00",
       "industries": [
         "Finance",
-        "Agriculture",
-        "Energy"
+        "Services"
       ],
-      "signalTerms": [
-        "order"
-      ],
+      "signalTerms": [],
       "triageScore": 100,
       "reviewStatus": "needs_review",
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
@@ -889,31 +1211,6 @@
       "industries": [],
       "signalTerms": [],
       "triageScore": 0,
-      "reviewStatus": "needs_review",
-      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
-    },
-    {
-      "id": "3662b42cb14a3646",
-      "title": "Customer Service by Authorised Persons – Cross-border Transactions",
-      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx",
-      "summary": "RBI/2026-27/350 A.P. (DIR Series) Circular No. 32 December 29, 2026 To All Authorised Persons Madam / Sir, Customer Service by Authorised Persons – Cross-border Transactions Attention of Authorised Persons (APs) is invited to Regulation 19 of Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026 read with Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Directions, 2025 . 2. In order to promote transparency in Cross-border transactions, the Reserve Bank had issued a Press Release dated December 3, 2026 , stating that it had advised all Authorised Dealer (AD) Category I banks to display on their websites information on charges, document",
-      "publishedAt": "2026-12-29T14:40:00+00:00",
-      "publisher": "Reserve Bank of India",
-      "sourceType": "Regulator notification",
-      "sourceTier": "primary",
-      "feedName": "RBI notifications",
-      "collectedAt": "2026-12-23T12:36:53+00:00",
-      "industries": [
-        "Finance",
-        "Services",
-        "Logistics"
-      ],
-      "signalTerms": [
-        "order",
-        "import",
-        "export"
-      ],
-      "triageScore": 99,
       "reviewStatus": "needs_review",
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
