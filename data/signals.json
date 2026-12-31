@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:31:07+00:00",
+  "generatedAt": "2026-12-31T17:56:17+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -11,7 +11,7 @@
     {
       "feed": "PIB India · regional feed",
       "status": "error",
-      "error": "not well-formed (invalid token): line 8, column 1359"
+      "error": "The read operation timed out"
     },
     {
       "feed": "RBI press releases",
@@ -23,13 +23,13 @@
       "feed": "RBI notifications",
       "status": "ok",
       "itemsRead": 10,
-      "newItems": 0
+      "newItems": 1
     },
     {
       "feed": "SEBI releases, circulars and orders",
       "status": "ok",
       "itemsRead": 30,
-      "newItems": 6
+      "newItems": 18
     },
     {
       "feed": "Income Tax press releases",
@@ -46,7 +46,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 10
+      "newItems": 14
     },
     {
       "feed": "ET Government · policy",
@@ -86,6 +86,602 @@
     }
   ],
   "items": [
+    {
+      "id": "3f4d0c64bdc9f2ed",
+      "title": "Final order in the matter of inspection of Mr. Sumit Kumar Waghmare",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-the-matter-of-inspection-of-mr-sumit-kumar-waghmare_106596.html",
+      "summary": "Final order in the matter of inspection of Mr. Sumit Kumar Waghmare",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "1d8379627db0d463",
+      "title": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-jhp-securities-private-limited_106590.html",
+      "summary": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "35fef2bce7f988fd",
+      "title": "Settlement Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of Mr. Hemang Shah",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-mr-hemang-shah_106588.html",
+      "summary": "Settlement Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of Mr. Hemang Shah",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "07cfda3cd54dd42d",
+      "title": "General Remittance dated 31.12.2026 against Ms. Arihant Securities (Proprietor Pravin Kumar Jain) (PAN: ADFPJ0754L) [\"Defaulter\"] in the matter of Betala Global Securities Limited under Recovery Certificate No. 9309 of 2026",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-31-12-2026-against-ms-arihant-securities-proprietor-pravin-kumar-jain-pan-adfpj0754l-defaulter-in-the-matter-of-betala-global-securities-limited-under-recovery-certi-_106587.html",
+      "summary": "General Remittance dated 31.12.2026 against Ms. Arihant Securities (Proprietor Pravin Kumar Jain) (PAN: ADFPJ0754L) [\"Defaulter\"] in the matter of Betala Global Securities Limited under Recovery Certificate No. 9309 of 2026",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "9450dada7ae4caac",
+      "title": "Appeal No. 7214 of 2026 filed by Sushant Kadam",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7214-of-2026-filed-by-sushant-kadam_106586.html",
+      "summary": "Appeal No. 7214 of 2026 filed by Sushant Kadam",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "5976bcf325fceac4",
+      "title": "Appeal No. 7213 of 2026 filed by Tushar Mittal",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7213-of-2026-filed-by-tushar-mittal_106584.html",
+      "summary": "Appeal No. 7213 of 2026 filed by Tushar Mittal",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "03f581604ab79604",
+      "title": "Appeal No. 7212 of 2026 filed by Ajay Singh",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7212-of-2026-filed-by-ajay-singh_106583.html",
+      "summary": "Appeal No. 7212 of 2026 filed by Ajay Singh",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "c2d8444f96f475b1",
+      "title": "Appeal No. 7209 of 2026 filed by Savita Pathak",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7209-of-2026-filed-by-savita-pathak_106581.html",
+      "summary": "Appeal No. 7209 of 2026 filed by Savita Pathak",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "d0c1f24345ecc776",
+      "title": "Appeal No. 7206 of 2026 filed by Anang Manubhai Shah",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7206-of-2026-filed-by-anang-manubhai-shah_106580.html",
+      "summary": "Appeal No. 7206 of 2026 filed by Anang Manubhai Shah",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "2414ef15f6f98b4e",
+      "title": "Appeal No. 7218 of 2026 filed by Heera Lal Khatri",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7218-of-2026-filed-by-heera-lal-khatri_106578.html",
+      "summary": "Appeal No. 7218 of 2026 filed by Heera Lal Khatri",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "2c52ca6728bc3778",
+      "title": "Appeal No. 7217 of 2026 filed by A Palaniappan",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7217-of-2026-filed-by-a-palaniappan_106576.html",
+      "summary": "Appeal No. 7217 of 2026 filed by A Palaniappan",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "eabf4667f932b82a",
+      "title": "Appeal No. 7216 of 2026 filed by Pawan Kumar Choudhary",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7216-of-2026-filed-by-pawan-kumar-choudhary_106574.html",
+      "summary": "Appeal No. 7216 of 2026 filed by Pawan Kumar Choudhary",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8f53e47190f6a32e",
+      "title": "Appeal No. 7211 of 2026 filed by Shambhunath Yadav",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7211-of-2026-filed-by-shambhunath-yadav_106572.html",
+      "summary": "Appeal No. 7211 of 2026 filed by Shambhunath Yadav",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "bdbc0813e71854b6",
+      "title": "Appeal No. 7210 of 2026 filed by Shubham Kumar Singh",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7210-of-2026-filed-by-shubham-kumar-singh_106571.html",
+      "summary": "Appeal No. 7210 of 2026 filed by Shubham Kumar Singh",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "013a1639fd92eab5",
+      "title": "Appeal No. 7208 of 2026 filed by Jameel Akhatar",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7208-of-2026-filed-by-jameel-akhatar_106569.html",
+      "summary": "Appeal No. 7208 of 2026 filed by Jameel Akhatar",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "7b6abe50b09be633",
+      "title": "Appeal No. 7207 of 2026 filed by Yogesh Maan",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7207-of-2026-filed-by-yogesh-maan_106568.html",
+      "summary": "Appeal No. 7207 of 2026 filed by Yogesh Maan",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "c09a43e9f24d63cf",
+      "title": "Notice of Attachment of Demat Accounts with AP No. 15944 issued under RC No. 9335 of 2026 drawn against-- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-accounts-with-ap-no-15944-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-of-shares-bazaar-pvt-lt-_106593.html",
+      "summary": "Notice of Attachment of Demat Accounts with AP No. 15944 issued under RC No. 9335 of 2026 drawn against-- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "2c9864f52e05e190",
+      "title": "Notice of Attachment of Bank Accounts and Post-Office Accounts with AP No. 15943 issued under RC No. 9335 of 2026 drawn against-- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-post-office-accounts-with-ap-no-15943-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-o-_106591.html",
+      "summary": "Notice of Attachment of Bank Accounts and Post-Office Accounts with AP No. 15943 issued under RC No. 9335 of 2026 drawn against-- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [
+        "Finance"
+      ],
+      "signalTerms": [],
+      "triageScore": 42,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "08b65f011e1f6eee",
+      "title": "Odisha to deny Subhadra Yojana benefits to families indulging in child marriage: Deputy CM",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/odisha-to-deny-subhadra-yojana-benefits-to-families-indulging-in-child-marriage-deputy-cm/137204117",
+      "summary": "Odisha Deputy Chief Minister Pravati Parida said child marriage is not merely a social evil but a serious violation of children's rights, dignity, health and education, stressing that women's empowerment must begin in childhood.",
+      "publishedAt": "2026-12-31T15:03:36+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [
+        "Energy",
+        "Healthcare"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "4b91906ee95f5648",
+      "title": "Governor Parnaik calls for collective efforts to build prosperous, drug-free Arunachal",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/governor-parnaik-calls-for-collective-efforts-to-build-prosperous-drug-free-arunachal/137204012",
+      "summary": "In his New Year message to the people, the governor said the vision could not be achieved by the government alone and required a strong spirit of 'Team Arunachal', guided by the principles of 'Sabka Saath, Sabka Vikas, Sabka Vishwas and Sabka Prayas'.",
+      "publishedAt": "2026-12-31T14:56:10+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "49d8ca9e53466977",
+      "title": "Manipur cabinet approves ₹5.5 crore welfare scheme for sportspersons",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/manipur-cabinet-approves-5-5-crore-welfare-scheme-for-sportspersons/137203816",
+      "summary": "The cabinet also approved a 4 per cent hike in Dearness Allowance (DA) for state government employees and Dearness Relief (DR) for pensioners, taking it from 45 per cent to 49 per cent with effect from January 1, 2027.",
+      "publishedAt": "2026-12-31T14:49:27+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [
+        "Government",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "approved",
+        "scheme"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "41a9dc2bbc47dc2a",
+      "title": "Nadda calls for multi-sectoral approach to achieve Nasha Mukt Bharat by 2029",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/nadda-calls-for-multi-sectoral-approach-to-achieve-nasha-mukt-bharat-by-2029/137203627",
+      "summary": "Union Health Minister J P Nadda called for expanding the capacity of existing de-addiction facilities, increasing bed strength and strengthening outpatient department (OPD) services to ensure timely treatment and follow-up care.",
+      "publishedAt": "2026-12-31T14:41:55+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [
+        "Healthcare",
+        "Services"
+      ],
+      "signalTerms": [
+        "capacity"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "634e104d1a4d2306",
+      "title": "National security must be regarded as indispensable component of development planning: Rajnath Singh",
+      "url": "https://government.economictimes.indiatimes.com/news/defence/national-security-must-be-regarded-as-indispensable-component-of-development-planning-rajnath-singh/137203438",
+      "summary": "Emphasising the strong interlinkage between national security and national development, Defence Minister Rajnath Singh said the two are not alternatives but \"complementary pillars\" of nation-building.",
+      "publishedAt": "2026-12-31T14:31:48+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [
+        "Defence",
+        "Manufacturing"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "446e5839e7b66f14",
+      "title": "Arunachal CM Khandu inspects India-Myanmar border fencing work at Pangsau Pass",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/arunachal-cm-khandu-inspects-india-myanmar-border-fencing-work-at-pangsau-pass/137203291",
+      "summary": "Arunachal Pradesh Chief Minister Pema Khandu visited the border area along with MLAs Laisam Simai, Zingnu Namchoom and Mohesh Chai, besides senior officials, and reviewed the progress of the fencing work.",
+      "publishedAt": "2026-12-31T14:23:53+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 7,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "e5a103dd45956bf8",
+      "title": "Girls' retention rate higher than boys' at all school levels: Govt",
+      "url": "https://government.economictimes.indiatimes.com/news/education/girls-retention-rate-higher-than-boys-at-all-school-levels-govt/137202789",
+      "summary": "In a written reply to a question in the Rajya Sabha, Minister of State for Education Jayant Chaudhary has said bridging gender- and social-category gaps at all levels of school education is one of the major objectives of the Samagra Shiksha scheme.",
+      "publishedAt": "2026-12-31T14:06:43+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [
+        "scheme"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "c4ebeecf678b9cd8",
+      "title": "Tamil Nadu CM Vijay flags off 1,402 vehicles worth ₹144.97 crore for police, forensic departments",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/tamil-nadu-cm-vijay-flags-off-1402-vehicles-worth-144-97-crore-for-police-forensic-departments/137202488",
+      "summary": "The Emergency Response Support System (ERSS) was augmented with 500 emergency response vehicles at an outlay of ₹54.91 crore, while the Forensic Sciences Department received 47 mobile forensic vehicles procured at ₹30.55 crore.",
+      "publishedAt": "2026-12-31T13:53:53+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "a640e119331a3ffa",
+      "title": "Children’s literature can build emotional resilience and bridge cultures: Dr. Julia Theresa Kanhai",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/childrens-literature-can-build-emotional-resilience-and-bridge-cultures-dr-julia-theresa-kanhai/137200219",
+      "summary": "Guyanese author Dr. Julia Theresa Kanhai discusses childhood emotional wellbeing, the Hindi and Malayalam editions of her Salah Series, and literature’s role in strengthening India–Guyana cultural ties.",
+      "publishedAt": "2026-12-31T12:36:09+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "a762cdf755340329",
+      "title": "India's April-November fiscal deficit at 63.2% of 2026-27 target",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/indias-april-november-fiscal-deficit-at-63-2-of-2026-27-target/137197523",
+      "summary": "India's fiscal deficit for April to November was at ₹10.7 lakh crore ($114.45 billion), or 63.2 per cent of the target for the financial year ending March 2027, government data showed on Thursday. The deficit stood at ₹9.76 lakh crore in the same period last year.",
+      "publishedAt": "2026-12-31T11:14:16+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "0cabdbd32b9d5784",
+      "title": "FM Sitharaman releases special 'My Stamp' to mark golden jubilee of Indian Civil Accounts Service",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/fm-sitharaman-releases-special-my-stamp-to-mark-golden-jubilee-of-indian-civil-accounts-service/137197052",
+      "summary": "Over the past 50 years, Indian Civil Accounts Service (ICAS) has evolved from traditional bookkeeping practices to pioneering digital financial management systems, ushering in transformative reforms in government accounting, budgeting and payments, the finance ministry said in a statement.",
+      "publishedAt": "2026-12-31T10:53:55+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [
+        "Finance",
+        "Government",
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "40d7fcf0cb1784ff",
+      "title": "US decision to impose phased tariffs on refined copper to have minimal impact on India: GTRI",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/us-decision-to-impose-phased-tariffs-on-refined-copper-to-have-minimal-impact-on-india-gtri/137196841",
+      "summary": "The United States will raise tariffs on refined copper imports by 15 per cent from January 2027. The rate will reach 30 per cent in January 2028, in addition to the existing 1 per cent duty.",
+      "publishedAt": "2026-12-31T10:44:08+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [
+        "import"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ae5f2c3693819c7a",
+      "title": "Our capacity limited, private entities needed in space sector to meet growing demands: ISRO chief",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/our-capacity-limited-private-entities-needed-in-space-sector-to-meet-growing-demands-isro-chief/137195844",
+      "summary": "Explaining the reason behind such a move, Indian Space Research Organisation (ISRO) chairman V Narayanan said, \"We have a capacity to build a maximum of five to seven satellites a year. So far, 57 satellites have been sent to space. But our country is huge. We need at least 1,000 satellites to be built and launched in the next decade.\"",
+      "publishedAt": "2026-12-31T10:17:18+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [],
+      "signalTerms": [
+        "capacity",
+        "launch"
+      ],
+      "triageScore": 14,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "99d7a5ba7dd7fcc1",
+      "title": "Delhi to implement Uniform Civil Code in 2027: CM Rekha Gupta",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/delhi-to-implement-uniform-civil-code-in-2027-cm-rekha-gupta/137195641",
+      "summary": "Delhi Chief Minister Rekha Gupta says Delhi will implement the Uniform Civil Code in 2027, declaring the year Nari Shakti Vandan year and promising to bring women-focused schemes to every household.",
+      "publishedAt": "2026-12-31T09:58:02+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [
+        "scheme"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "d3d157fde2a68426",
       "title": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
@@ -658,25 +1254,6 @@
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
     {
-      "id": "b10430b34f9e5d57",
-      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
-      "summary": "T-Bill 91-Day 182-Day 364-Day I. Total Face Value Notified ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore II. Cut-off Price (₹) and Implicit Yield at Cut-Off Price 98.5051 (YTM: 6.0870%) 96.8049 (YTM: 6.6192%) 93.7292 (YTM: 6.7087%) III. Total Face Value Accepted ₹8,000 Crore ₹8,000 Crore ₹7,000 Crore Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1808",
-      "publishedAt": "2026-12-30T14:00:00+00:00",
-      "publisher": "Reserve Bank of India",
-      "sourceType": "Regulator release",
-      "sourceTier": "primary",
-      "feedName": "RBI press releases",
-      "collectedAt": "2026-12-23T12:36:53+00:00",
-      "industries": [
-        "Government"
-      ],
-      "signalTerms": [],
-      "triageScore": 30,
-      "reviewStatus": "needs_review",
-      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
-    },
-    {
       "id": "4f20daf23d1443cd",
       "title": "17,000 non-AC coaches planned, Amrit Bharat Express to make long-distance travel affordable, says Vaishnaw",
       "url": "https://government.economictimes.indiatimes.com/news/smart-infra/17000-non-ac-coaches-planned-amrit-bharat-express-to-make-long-distance-travel-affordable-says-vaishnaw/137172598",
@@ -1103,6 +1680,26 @@
       "sourceTier": "primary",
       "feedName": "RBI notifications",
       "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [
+        "Finance",
+        "Services"
+      ],
+      "signalTerms": [],
+      "triageScore": 100,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "736566de8ea9da02",
+      "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
+      "url": "http://www.rbi.org.in/scripts/NotificationUser.aspx",
+      "summary": "RBI/DOR/2026-27/351 DOR.RAUG.AUT.REC.No.294/24.01.041/2026-27 December 29, 2026 Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 Reserve Bank has issued Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Directions, 2025 (hereinafter referred to as the ‘Directions’ which allows banks to operate as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX). Pursuant to circular IFSCA-PMTS/10/2023-Precious Metals/2026/7 dated October 27, 2026, issued by International Financial Services Centres Authority (IFSCA) reviewing the SCC framework for trading on IIBX, the extant Directions hav",
+      "publishedAt": "2026-12-29T16:00:00+00:00",
+      "publisher": "Reserve Bank of India",
+      "sourceType": "Regulator notification",
+      "sourceTier": "primary",
+      "feedName": "RBI notifications",
+      "collectedAt": "2026-12-31T17:56:17+00:00",
       "industries": [
         "Finance",
         "Services"
@@ -6424,6 +7021,23 @@
         "technology"
       ],
       "triageScore": 43,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b10430b34f9e5d57",
+      "title": "Result of the 2-day Variable Rate Repo (VRR) auction held on November 23, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx",
+      "summary": "Tenor 2-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 1,37,612 Amount allotted (in ₹ crore) 50,003 Cut off Rate (%) 5.64 Weighted Average Rate (%) 5.65 Partial Allotment Percentage of bids received at cut off rate (%) 89.95 Ajit Prasad Deputy General Manager (Communications) Press Release: 2026-2027/1543",
+      "publishedAt": "2026-11-23T11:35:00+00:00",
+      "publisher": "Reserve Bank of India",
+      "sourceType": "Regulator release",
+      "sourceTier": "primary",
+      "feedName": "RBI press releases",
+      "collectedAt": "2026-12-23T12:36:53+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
       "reviewStatus": "needs_review",
       "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
     },
