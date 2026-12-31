@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-31T17:56:17+00:00",
+  "generatedAt": "2026-12-31T23:40:33+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
     {
       "feed": "PIB India · English press releases",
-      "status": "error",
-      "error": "not well-formed (invalid token): line 8, column 1359"
-    },
-    {
-      "feed": "PIB India · regional feed",
-      "status": "error",
-      "error": "The read operation timed out"
-    },
-    {
-      "feed": "RBI press releases",
       "status": "ok",
-      "itemsRead": 10,
+      "itemsRead": 0,
       "newItems": 0
     },
     {
-      "feed": "RBI notifications",
+      "feed": "PIB India · regional feed",
       "status": "ok",
-      "itemsRead": 10,
-      "newItems": 1
+      "itemsRead": 0,
+      "newItems": 0
+    },
+    {
+      "feed": "RBI press releases",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "feed": "RBI notifications",
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "feed": "SEBI releases, circulars and orders",
       "status": "ok",
       "itemsRead": 30,
-      "newItems": 18
+      "newItems": 0
     },
     {
       "feed": "Income Tax press releases",
@@ -46,7 +46,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 14
+      "newItems": 0
     },
     {
       "feed": "ET Government · policy",
