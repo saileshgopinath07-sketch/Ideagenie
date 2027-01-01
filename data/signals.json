@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:04:37+00:00",
+  "generatedAt": "2027-01-01T16:46:04+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -18,18 +18,18 @@
     {
       "feed": "RBI press releases",
       "status": "error",
-      "error": "HTTP Error 404: Not Found"
+      "error": "not well-formed (invalid token): line 1, column 54"
     },
     {
       "feed": "RBI notifications",
       "status": "error",
-      "error": "HTTP Error 404: Not Found"
+      "error": "not well-formed (invalid token): line 1, column 54"
     },
     {
       "feed": "SEBI releases, circulars and orders",
       "status": "ok",
       "itemsRead": 30,
-      "newItems": 0
+      "newItems": 7
     },
     {
       "feed": "Income Tax press releases",
@@ -46,7 +46,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 4
+      "newItems": 16
     },
     {
       "feed": "ET Government · policy",
@@ -86,6 +86,458 @@
     }
   ],
   "items": [
+    {
+      "id": "a604f93b21a2074a",
+      "title": "Conviction by the Special Court in the prosecution cases",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html",
+      "summary": "Conviction by the Special Court in the prosecution cases",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "c25c3c7841c57cc7",
+      "title": "Removal of Additional Disclosure Framework",
+      "url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+      "summary": "Removal of Additional Disclosure Framework",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "3131114b7645f9a0",
+      "title": "Settlement Order in the matter of delay in intimation change by FPI QSF",
+      "url": "https://www.sebi.gov.in/enforcement/orders/jan-2027/settlement-order-in-the-matter-of-delay-in-intimation-change-by-fpi-qsf_106605.html",
+      "summary": "Settlement Order in the matter of delay in intimation change by FPI QSF",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "c0aee11880a42167",
+      "title": "Adjudication Order in the matter of Thematic Inspection of Finvasia Securities Private Limited",
+      "url": "https://www.sebi.gov.in/enforcement/orders/jan-2027/adjudication-order-in-the-matter-of-thematic-inspection-of-finvasia-securities-private-limited_106603.html",
+      "summary": "Adjudication Order in the matter of Thematic Inspection of Finvasia Securities Private Limited",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 25,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "2f636102b0214bd4",
+      "title": "Appeal No. 7215 of 2026 filed by Dhiraj Pal",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7215-of-2026-filed-by-dhiraj-pal_106600.html",
+      "summary": "Appeal No. 7215 of 2026 filed by Dhiraj Pal",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 18,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "bf396c18e252727f",
+      "title": "SEBI order for compliance - Release Order dated December 30, 2026 issued under RC No. 7754 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-30-2026-issued-under-rc-no-7754-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106607.html",
+      "summary": "SEBI order for compliance - Release Order dated December 30, 2026 issued under RC No. 7754 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [
+        "Finance",
+        "Government",
+        "Services"
+      ],
+      "signalTerms": [
+        "investment",
+        "order"
+      ],
+      "triageScore": 56,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "b5944d8b48b8e255",
+      "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7754 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7754-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106601.html",
+      "summary": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7754 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+      "publishedAt": "",
+      "publisher": "Securities and Exchange Board of India",
+      "sourceType": "Regulator update",
+      "sourceTier": "primary",
+      "feedName": "SEBI releases, circulars and orders",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [
+        "Finance",
+        "Government",
+        "Services"
+      ],
+      "signalTerms": [
+        "investment",
+        "order"
+      ],
+      "triageScore": 56,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ce2d06e9da69326f",
+      "title": "Himachal CM Sukhu launches cashless health cover for 10 lakh families",
+      "url": "https://government.economictimes.indiatimes.com/news/healthcare/himachal-cm-sukhu-launches-cashless-health-cover-for-10-lakh-families/137228028",
+      "summary": "The Mukhyamantri Sukh Swasthya Bima Yojana will initially cover five lakh families. Himachal Pradesh Chief Minister Sukhvinder Singh Sukhu announced that another five lakh families would be brought under its ambit, while government employees would also be included with their consent.",
+      "publishedAt": "2027-01-01T15:19:15+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and healthcare news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · healthcare",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [
+        "Government",
+        "Healthcare"
+      ],
+      "signalTerms": [
+        "launch"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "fffa171588e9d09e",
+      "title": "Will move apex court against HC order on Mawan Dheeyan Satkar Yojana: Punjab CM Mann",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/will-move-apex-court-against-hc-order-on-mawan-dheeyan-satkar-yojana-punjab-cm-mann/137227892",
+      "summary": "\"You have to just wait for a few days more... The Supreme Court is having holidays till January 3. We will approach the Supreme Court on January 4...,\" Punjab Chief Minister Bhagwant Mann said.",
+      "publishedAt": "2027-01-01T15:08:29+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [],
+      "signalTerms": [
+        "order"
+      ],
+      "triageScore": 7,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "dc033e43e69d1a66",
+      "title": "President gave nod to UCC, will implement it in 2027: Assam CM",
+      "url": "https://government.economictimes.indiatimes.com/news/policy/president-gave-nod-to-ucc-will-implement-it-in-2027-assam-cm/137227716",
+      "summary": "With this, Assam would be the third state in the country to implement the UCC after Uttarakhand and Gujarat. Goa has a common civil law that continued from its erstwhile Portuguese colonial period.",
+      "publishedAt": "2027-01-01T14:59:10+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · policy",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "88eeca8b0cde71b4",
+      "title": "Amit Shah reviews dashboard designed to enable real-time monitoring of home ministry's schemes",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/amit-shah-reviews-dashboard-designed-to-enable-real-time-monitoring-of-home-ministrys-schemes/137227503",
+      "summary": "The dashboard brings on one platform more than 60 operational portals of the ministry which are being mapped on it. Forty of these portals have already been integrated for real-time monitoring, the statement said.",
+      "publishedAt": "2027-01-01T14:49:46+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [
+        "Government",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "scheme"
+      ],
+      "triageScore": 43,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "58bc2c364ca51557",
+      "title": "Lok Sabha MP Engineer Rashid writes to PM over Gurez avalanche, seeks judicial probe",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/lok-sabha-mp-engineer-rashid-writes-to-pm-over-gurez-avalanche-seeks-judicial-probe/137227358",
+      "summary": "Taking serious note of reports alleging \"administrative and technical lapses in handling the calamity\", the MP called for a judicial probe into the entire incident to establish the circumstances surrounding the tragedy and fix responsibility wherever negligence is found.",
+      "publishedAt": "2027-01-01T14:43:05+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "000e7d2dc53f9e3c",
+      "title": "CM Tamang calls for collective efforts to build peaceful, prosperous Sikkim in 2027",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/cm-tamang-calls-for-collective-efforts-to-build-peaceful-prosperous-sikkim-in-2027/137227215",
+      "summary": "\"As we welcome the New Year 2027, let us embrace the opportunities that lie ahead with renewed optimism, greater determination, and a shared commitment to building a brighter future for all,\" Sikkim Chief Minister Prem Singh Tamang said.",
+      "publishedAt": "2027-01-01T14:36:09+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "2797a96f6430f93d",
+      "title": "India to get own mobile brand in 2027; Asia's largest ATMP chip plant in Assam in H1: Vaishnaw",
+      "url": "https://government.economictimes.indiatimes.com/news/technology/india-to-get-own-mobile-brand-in-2027-asias-largest-atmp-chip-plant-in-assam-in-h1-vaishnaw/137224579",
+      "summary": "India plans to launch its own mobile phone brand in 2027, with manufacturers responsible for branding. Tata's ATMP facility in Assam is set for inauguration in the first half of this year.",
+      "publishedAt": "2027-01-01T11:12:19+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and technology news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · technology",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [
+        "Manufacturing"
+      ],
+      "signalTerms": [
+        "plant",
+        "launch"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "4613f6f44bd636f8",
+      "title": "Shah to visit Odisha for three days from Jan 3, to attend Eastern Zonal Council meet",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/shah-to-visit-odisha-for-three-days-from-jan-3-to-attend-eastern-zonal-council-meet/137221858",
+      "summary": "Amit Shah is set to visit Odisha for three days from January 3, state BJP president Manmohan Samal announced. In Puri, he will attend the Eastern Zonal Council meeting with representatives from four states.",
+      "publishedAt": "2027-01-01T10:33:59+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "aa7038425530ee80",
+      "title": "Tamil Nadu CM seeks over ₹8,000 crore advance central aid to tackle drought in all 38 districts",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/tamil-nadu-cm-seeks-over-8000-crore-advance-central-aid-to-tackle-drought-in-all-38-districts/137221747",
+      "summary": "In a letter addressed to Prime Minister Narendra Modi, Tamil Nadu Chief Minister C Joseph Vijay sought the initial advance to address the severe drought, including drinking water shortages, crop losses, and the impact on rural livelihoods in the state.",
+      "publishedAt": "2027-01-01T10:33:46+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [
+        "Infrastructure"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "62f210a110a9f304",
+      "title": "UP has provided 10.25 lakh govt jobs since 2017, more than any other state: CM Adityanath",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/up-has-provided-10-25-lakh-govt-jobs-since-2017-more-than-any-other-state-cm-adityanath/137221776",
+      "summary": "Adityanath said Uttar Pradesh had provided nearly 10.25 lakh jobs since the BJP took office in 2017. He announced appointment letters for 32,000 police recruits on January 3, alongside tablet and scooter distribution events.",
+      "publishedAt": "2027-01-01T10:29:59+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [],
+      "signalTerms": [
+        "jobs"
+      ],
+      "triageScore": 7,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "fdaf031df80151cf",
+      "title": "Odisha leaders welcome 2027, reaffirm commitment to state's development",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/odisha-leaders-welcome-2027-reaffirm-commitment-to-states-development/137220633",
+      "summary": "Odisha welcomed 2027 with Chief Minister Mohan Charan Majhi pledging continued public service and development, pointing to 2026 gains in women’s empowerment, industry, education, healthcare, farmers’ welfare, jobs and social security.",
+      "publishedAt": "2027-01-01T09:24:49+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [
+        "Agriculture",
+        "Energy",
+        "Healthcare"
+      ],
+      "signalTerms": [
+        "jobs"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8d1580a996ef248d",
+      "title": "Karnataka to explore all options, including legal action, over inadequate drought relief from Centre: CM",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/karnataka-to-explore-all-options-including-legal-action-over-inadequate-drought-relief-from-centre-cm/137220398",
+      "summary": "Shivakumar criticised the Centre after it released ₹2,760 crore in drought aid, against Karnataka’s request for ₹22,400 crore. He said the package included routine disaster-fund allocations and ministers may consider legal action, public appeals or another Delhi visit.",
+      "publishedAt": "2027-01-01T09:18:28+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f8ad26756f33206c",
+      "title": "Haryana CM releases over ₹820 crore in development funds to panchayati raj institutions",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/haryana-cm-releases-over-820-crore-in-development-funds-to-panchayati-raj-institutions/137220237",
+      "summary": "Nayab Singh Saini transferred ₹821 crore to Haryana’s Panchayati Raj Institutions on New Year’s Day through the third stamp-duty instalment, covering 23 districts for August 2025 to March 2026.",
+      "publishedAt": "2027-01-01T09:03:54+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "5c66652c78218f66",
+      "title": "Financial system resilient to rising cyber-threats: RBI governor Sanjay Malhotra",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/financial-system-resilient-to-rising-cyber-threats-rbi-governor-sanjay-malhotra/137219707",
+      "summary": "The governor said in the new year, RBI will maintain focus on price stability and aligning inflation close to the 4 per cent target, while supporting growth. Inflation breached 6 per cent in November, prompting RBI to raise policy rates .",
+      "publishedAt": "2027-01-01T08:38:33+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [
+        "Finance",
+        "AI & Technology",
+        "Government"
+      ],
+      "signalTerms": [
+        "policy"
+      ],
+      "triageScore": 43,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "ec8d677eacbc6b22",
+      "title": "Gross GST collections up 24% to over ₹2.16 lakh crore in December",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/gross-gst-collections-up-24-to-over-2-16-lakh-crore-in-december/137219150",
+      "summary": "The gross GST collections include revenues from domestic transactions, which increased 18 per cent to approximately ₹1.44 lakh crore, alongside import revenue of ₹71,887 crore, reflecting growth of about 38 per cent.",
+      "publishedAt": "2027-01-01T08:00:42+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [
+        "Logistics"
+      ],
+      "signalTerms": [
+        "import"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "a87f81034eda8c4d",
+      "title": "Chandni Chowk MP urges Delhi CM to initiate process to rename capital as 'Indraprastha'",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/chandni-chowk-mp-urges-delhi-cm-to-initiate-process-to-rename-capital-as-indraprastha/137218582",
+      "summary": "MP Praveen Khandelwal has asked Chief Minister Rekha Gupta to initiate the process of renaming Delhi as Indraprastha. He suggested that the Delhi Assembly pass a resolution and forward it to the Centre.",
+      "publishedAt": "2027-01-01T07:25:03+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T16:46:04+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "41021972d436a394",
       "title": "UPI transactions hit record high of ₹32.4 lakh crore in December",
