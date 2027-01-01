@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:40:33+00:00",
+  "generatedAt": "2027-01-01T07:04:37+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -46,7 +46,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 0
+      "newItems": 4
     },
     {
       "feed": "ET Government · policy",
@@ -86,6 +86,90 @@
     }
   ],
   "items": [
+    {
+      "id": "41021972d436a394",
+      "title": "UPI transactions hit record high of ₹32.4 lakh crore in December",
+      "url": "https://government.economictimes.indiatimes.com/news/digital-payments/upi-transactions-hit-record-high-of-32-4-lakh-crore-in-december/137217283",
+      "summary": "UPI reached December records, processing 25.85 billion transactions worth ₹32.4 lakh crore in 2026. Volume rose 20 per cent year-on-year, while value increased 16 per cent, amid year-end shopping.",
+      "publishedAt": "2027-01-01T06:09:38+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T07:04:37+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f47636a980be1bce",
+      "title": "Indian economy to sail with 7% growth on demand, policy push, trade deal benefits in 2027",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/indian-economy-to-sail-with-7-growth-on-demand-policy-push-trade-deal-benefits-in-2027/137216419",
+      "summary": "India could grow around seven per cent in 2027, supported by resilient demand and trade agreements. Inflation may remain elevated as food costs and weather risks strain household budgets.",
+      "publishedAt": "2027-01-01T05:29:28+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T07:04:37+00:00",
+      "industries": [
+        "Government",
+        "Logistics"
+      ],
+      "signalTerms": [
+        "policy"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "9138fe3c53576a2d",
+      "title": "US trade representative lists India trade deal negotiations among 2026 achievements",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/us-trade-representative-lists-india-trade-deal-negotiations-among-2026-achievements/137216294",
+      "summary": "USTR Jamieson Greer praised deals advancing President Donald Trump's America First policy. The US signed reciprocal deals with ten countries, and concluded talks with India, Vietnam and Thailand.",
+      "publishedAt": "2027-01-01T05:19:24+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T07:04:37+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [
+        "policy"
+      ],
+      "triageScore": 19,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "f475878a1124de1b",
+      "title": "Energy, technology, defence are the pillars of India–Guyana ties: High Commissioner Dharamkumar Seeraj",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/energy-technology-defence-are-the-pillars-of-indiaguyana-ties-high-commissioner-dharamkumar-seeraj/137207066",
+      "summary": "Guyana’s High Commissioner Dharamkumar Seeraj discusses Indian investments in oil and gas, UPI-style digital payments, infrastructure development, defence cooperation and India’s growing geopolitical influence.",
+      "publishedAt": "2027-01-01T02:15:14+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-01T07:04:37+00:00",
+      "industries": [
+        "AI & Technology",
+        "Defence",
+        "Energy"
+      ],
+      "signalTerms": [
+        "investment",
+        "technology"
+      ],
+      "triageScore": 38,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "3f4d0c64bdc9f2ed",
       "title": "Final order in the matter of inspection of Mr. Sumit Kumar Waghmare",
