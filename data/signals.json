@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:46:54+00:00",
+  "generatedAt": "2027-01-02T06:35:28+00:00",
   "runMode": "scheduled-rss-collection",
   "coverageNote": "Only configured public RSS feeds are monitored. Social platforms, paywalled sources and sources without public feeds are not covered.",
   "fetchLog": [
@@ -46,7 +46,7 @@
       "feed": "ET Government · recent stories",
       "status": "ok",
       "itemsRead": 20,
-      "newItems": 0
+      "newItems": 6
     },
     {
       "feed": "ET Government · policy",
@@ -86,6 +86,121 @@
     }
   ],
   "items": [
+    {
+      "id": "c4256deb4db4ba9d",
+      "title": "Himachal's fish production at 13,469 tonne till Dec FY27, trout output up 44%",
+      "url": "https://government.economictimes.indiatimes.com/news/economy/himachals-fish-production-at-13469-tonne-till-dec-fy27-trout-output-up-44/137240892",
+      "summary": "By December 31 of the 2026–27 financial year, Himachal Pradesh had produced 13,469.52 tonnes of fish. Trout output rose 44.6% to 1,258.90 tonnes, compared with 870.72 tonnes in 2025–26. Reservoirs contributed 684.22 tonnes, including 262.34 from Pong Dam and 367.43 from Gobind Sagar.",
+      "publishedAt": "2027-01-02T06:15:52+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-02T06:35:28+00:00",
+      "industries": [
+        "Manufacturing"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "8711222f9f9d0f15",
+      "title": "Tamil Nadu CM Vijay to visit Keezhadi excavation site, distribute welfare assistance in Sivaganga",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/tamil-nadu-cm-vijay-to-visit-keezhadi-excavation-site-distribute-welfare-assistance-in-sivaganga/137240374",
+      "summary": "Tamil Nadu Chief Minister C Joseph Vijay will travel to Sivaganga on Sunday to mark Velu Nachiyar’s birth anniversary. He will pay tribute to Kuyili and the Marudhu brothers before distributing welfare assistance at a government event.",
+      "publishedAt": "2027-01-02T05:45:52+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-02T06:35:28+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "a84e8cd1308d5c90",
+      "title": "Uttar Pradesh CM promises prompt assistance to about 150 people for various issues at Janta Darshan",
+      "url": "https://government.economictimes.indiatimes.com/news/governance/uttar-pradesh-cm-promises-prompt-assistance-to-about-150-people-for-various-issues-at-janta-darshan/137240253",
+      "summary": "During Saturday’s Janata Darshan at Gorakhnath Temple, Yogi Adityanath met around 150 visitors. Many sought medical help, prompting him to direct officials to handle complaints promptly and compassionately.",
+      "publishedAt": "2027-01-02T05:40:54+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-02T06:35:28+00:00",
+      "industries": [],
+      "signalTerms": [],
+      "triageScore": 0,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "33a614df59df1225",
+      "title": "Could India's patent reforms delay generic medicines and weaken public health safeguards?",
+      "url": "https://government.economictimes.indiatimes.com/blog/could-indias-patent-reforms-delay-generic-medicines-and-weaken-public-health-safeguards/137228020",
+      "summary": "Proposed patent reforms and persistent demands for data exclusivity threaten to undermine India’s public health safeguards, affordable medicines, agricultural interests and industrial self-reliance.",
+      "publishedAt": "2027-01-02T02:48:13+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-02T06:35:28+00:00",
+      "industries": [
+        "Healthcare",
+        "Agriculture",
+        "Manufacturing"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "57a35daee31bfd3e",
+      "title": "AI won't seize power by force—We will surrender our minds one delegated task at a time",
+      "url": "https://government.economictimes.indiatimes.com/blog/ai-wont-seize-power-by-forcewe-will-surrender-our-minds-one-delegated-task-at-a-time/137227707",
+      "summary": "AI's real threat isn't rebellion—it's cognitive atrophy. Delegating entry-level work, thinking, and medical judgment risks eroding human skill, leaving us too passive to oversee the machines we depend on.",
+      "publishedAt": "2027-01-02T02:47:40+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-02T06:35:28+00:00",
+      "industries": [
+        "AI & Technology",
+        "Energy"
+      ],
+      "signalTerms": [],
+      "triageScore": 12,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
+    {
+      "id": "94b46d3b14a2efba",
+      "title": "MHA’s e-Samanvay: Towards a data-driven framework for cooperative federalism, accountability",
+      "url": "https://government.economictimes.indiatimes.com/news/digital-india/mhas-e-samanvay-towards-a-data-driven-framework-for-cooperative-federalism-accountability/137237728",
+      "summary": "The Home Ministry’s e-Samanvay dashboard seeks to strengthen Centre–state coordination, institutionalise administrative accountability and bridge the gap between government decisions and their implementation.",
+      "publishedAt": "2027-01-02T02:46:55+00:00",
+      "publisher": "ET Government",
+      "sourceType": "Business and policy news",
+      "sourceTier": "secondary",
+      "feedName": "ET Government · recent stories",
+      "collectedAt": "2027-01-02T06:35:28+00:00",
+      "industries": [
+        "Government"
+      ],
+      "signalTerms": [],
+      "triageScore": 24,
+      "reviewStatus": "needs_review",
+      "notice": "Raw public-source signal only. Not a validated business opportunity or investment recommendation."
+    },
     {
       "id": "a604f93b21a2074a",
       "title": "Conviction by the Special Court in the prosecution cases",
